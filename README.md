@@ -38,6 +38,9 @@ PYTHONPATH=src python -m macauba_saf.run --set prices.saf_usd_t=2600 \
 # one-at-a-time sensitivity analysis and land scenarios (24 cases, both Pareto extremes)
 PYTHONPATH=src python tools/sensitivity.py
 
+# Figs. 1-4 of the paper (downloads Brazilian state outlines once for Fig. 3)
+python tools/paper_figures.py
+
 # tests
 PYTHONPATH=src python -m pytest -q tests
 ```
@@ -70,6 +73,7 @@ tools/
   prepare_regions_microrregiao.py  aggregates municipal pasture data to IBGE microregions
   build_regions_aptidao.py         applies Legal Amazon, protected-area, Indigenous-land, slope, soil, stoniness and ZARC filters
   sensitivity.py                   sensitivity analysis of the paper
+  paper_figures.py                 reproduces Figs. 1-4 of the paper into figures/
 tests/test_model.py      checks the MILP against the rebuilt yearly cash flow
 ```
 

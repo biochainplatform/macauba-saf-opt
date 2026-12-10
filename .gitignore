@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 results/*/
 !results/demo_uf/
+data/raw/geo/
