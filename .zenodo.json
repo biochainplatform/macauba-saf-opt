@@ -1,0 +1,20 @@
+{
+  "upload_type": "software",
+  "title": "MacaubaSAF-Opt: bi-objective optimisation of SAF-HEFA supply chains from macaúba on degraded pastures in Brazil",
+  "description": "<p>Open-source Python tool (Pyomo + HiGHS) that designs the macaúba (<i>Acrocomia aculeata</i>) to sustainable aviation fuel (SAF) chain on degraded pastures in Brazil: where to plant, where to place oil mills and HEFA refineries, which hydrogen route and heat source to use, and how to supply jet fuel demand at airports. Net present value and life-cycle greenhouse gas emissions are traded off with the augmented ε-constraint method (AUGMECON). Includes input data, scripts and results that reproduce all figures and tables of the article “Multi-objective optimisation of sustainable aviation fuel from macaúba pulp oil on degraded pastures in Brazil” (Ribeiro et al., submitted to Energy Conversion and Management).</p>",
+  "creators": [
+    {"name": "Ribeiro, Tainara Mendes", "affiliation": "Federal University of Lavras"},
+    {"name": "Khalid, Halima", "affiliation": "Federal University of Lavras"},
+    {"name": "Infante Cuan, Jorge Eduardo", "affiliation": "Federal University of Lavras"},
+    {"name": "Palacios, Reynaldo", "affiliation": "Federal University of ABC"},
+    {"name": "Ensinas, Adriano Viana", "affiliation": "Federal University of Lavras", "orcid": "0000-0002-8354-4948"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["sustainable aviation fuel", "macaúba", "Acrocomia aculeata", "HEFA", "degraded pasture", "supply chain optimisation", "multi-objective optimisation", "Brazil"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/biochainplatform/macauba-saf-opt", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "notes": "Funding: FAPEMIG (APQ-02805-24), CAPES, and CNPq (405602/2023-5, 442025/2023-8, 313613/2023-0).",
+  "language": "eng"
+}

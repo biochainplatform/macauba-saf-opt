@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "MacaubaSAF-Opt: bi-objective optimisation of SAF-HEFA supply chains from macaúba on degraded pastures in Brazil"
-version: 0.6.0
+version: 1.0.0
 date-released: 2026-12-10
 license: MIT
 repository-code: "https://github.com/biochainplatform/macauba-saf-opt"
