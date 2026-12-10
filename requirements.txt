@@ -1,0 +1,8 @@
+pyomo>=6.7
+highspy>=1.7
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pyyaml>=6.0
+openpyxl>=3.1
+pytest>=7

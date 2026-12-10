@@ -1,0 +1,125 @@
+# =====================================================================
+# MacaubaSAF-Opt — parâmetros do modelo
+# Cada parâmetro: value, unit, source, status
+#   status: "fonte"      -> valor tirado diretamente da referência citada
+#           "derivado"   -> calculado a partir de fonte(s) (ver nota)
+#           "premissa"   -> premissa provisória, a confirmar na Etapa 2
+# Moeda: US$ (valores reais, base 2025). Câmbio para conversões: ver economics.brl_per_usd
+# =====================================================================
+
+scenario:
+  name: base
+  saf_share_target: {value: 0.50, unit: "-", source: "Definição do autor (50% da demanda de 2050 nos aeroportos)", status: fonte}
+  supply_mode: {value: "equal", unit: "-", source: "equal = atende exatamente a fração; upto = até a fração", status: premissa}
+  horizon_years: {value: 30, unit: "ano", source: "Ciclo da macaúba definido no projeto", status: fonte}
+  allow_oil_sale: {value: false, unit: "-", source: "false = todo óleo de polpa vai ao HEFA (cadeia dedicada ao SAF); true = excedente vendido ao mercado de óleos", status: premissa}
+  max_share_degraded_area: {value: 0.30, unit: "-", source: "Fração máxima da pastagem degradada apta convertida em macaúba por região (salvaguarda social/pecuária)", status: premissa}
+
+demand:
+  aviation_fuel_2050_PJ: {value: 535.0, unit: "PJ/ano", source: "Fiorini et al. 2023, ERL 18:014036 (BLUES). Substituir por projeção ANAC quando disponível", status: fonte}
+  saf_lhv_MJ_per_kg: {value: 43.2, unit: "MJ/kg", source: "Jet A-1 / SAF HEFA-SPK, valor típico", status: premissa}
+
+agro:
+  plants_per_ha: {value: 400, unit: "plantas/ha", source: "Colombo et al. 2018, OCL 25:D108", status: fonte}
+  fruit_yield_mature_t_ha: {value: 20.0, unit: "t fruto fresco/ha·ano", source: "Faixa 20–24 t/ha citada por Giraldo Montoya et al. 2021; 25 t/ha no projeto próprio de 10 ha", status: premissa}
+  # Curva de rampa produtiva (fração da produção madura) por ano após o plantio (ano 0 = plantio)
+  ramp: {value: [0, 0, 0, 0, 0.15, 0.30, 0.50, 0.70, 0.85, 1.0], unit: "-", source: "Premissa; anos 10–30 = 1,0. Revisar com dados de plantios comerciais", status: premissa}
+  fruit_fractions:
+    husk: {value: 0.226, unit: "t/t fruto", source: "Colombo et al. 2018", status: fonte}
+    pulp: {value: 0.426, unit: "t/t fruto", source: "Colombo et al. 2018", status: fonte}
+    endocarp: {value: 0.284, unit: "t/t fruto", source: "Colombo et al. 2018", status: fonte}
+    kernel: {value: 0.064, unit: "t/t fruto", source: "Colombo et al. 2018", status: fonte}
+  pulp_oil_per_t_fruit: {value: 0.120, unit: "t óleo/t fruto", source: "Derivado: 20 t/ha x 0,12 = 2,4 t/ha, coerente com 2,5 t/ha (Colombo 2018, cenário conservador) e 2,9 t/ha (Evaristo 2016a via Vargas-Carpintero 2021)", status: derivado}
+  kernel_oil_per_t_fruit: {value: 0.025, unit: "t óleo/t fruto", source: "Derivado: 0,5 t/ha (Evaristo 2016a via Vargas-Carpintero 2021)", status: derivado}
+  # Custos agrícolas
+  implantation_cost_usd_ha: {value: 2900.0, unit: "US$/ha (anos 0–4)", source: "~R$ 16.000/ha nos 5 primeiros anos (Souza & Payer, SIA-UFV 2021) / 5,5 R$/US$", status: derivado}
+  implantation_profile: {value: [0.40, 0.15, 0.15, 0.15, 0.15], unit: "-", source: "Distribuição temporal do custo de implantação", status: premissa}
+  maintenance_cost_usd_ha_yr: {value: 450.0, unit: "US$/ha·ano (ano>=5)", source: "Tratos culturais, adubação de produção", status: premissa}
+  harvest_cost_usd_t_fruit: {value: 18.0, unit: "US$/t fruto", source: "Colheita + transporte interno; refinar com modelo de colheita do grupo", status: premissa}
+  land_rent_usd_ha_yr: {value: 110.0, unit: "US$/ha·ano", source: "Arrendamento de pastagem degradada (~R$ 600/ha·ano)", status: premissa}
+  # Emissões agrícolas
+  implantation_ghg_kg_ha: {value: 1500.0, unit: "kg CO2e/ha (ano 0)", source: "Calcário, mudas, preparo do solo", status: premissa}
+  annual_ghg_kg_ha_mature: {value: 960.0, unit: "kg CO2e/ha·ano", source: "N 80 kg (produção 4,0 kg CO2e/kg N + N2O direto 1% IPCC), P2O5 30, K2O 60, diesel 40 L; a confirmar com Fernández-Coppel et al. 2018", status: premissa}
+  harvest_diesel_L_t_fruit: {value: 2.0, unit: "L/t fruto", source: "Colheita mecanizada/semimecanizada", status: premissa}
+  diesel_ghg_kg_L: {value: 3.2, unit: "kg CO2e/L", source: "Combustão 2,68 + produção ~0,5", status: premissa}
+
+carbon:
+  # Biomassa (curva logística do estoque de C da palmeira)
+  biomass_C_max_t_ha: {value: 60.0, unit: "t C/ha", source: "Derivado conservador de 0,22 t C/planta (19,51 Mg C/ha com 89 plantas/ha, Embrapa) x 400 plantas = 88 t C/ha", status: derivado}
+  biomass_k: {value: 0.25, unit: "1/ano", source: "Taxa logística", status: premissa}
+  biomass_t0: {value: 12.0, unit: "ano", source: "Ponto de inflexão", status: premissa}
+  pasture_biomass_C_t_ha: {value: 2.0, unit: "t C/ha", source: "Biomassa de pastagem degradada (IPCC grassland tropical)", status: premissa}
+  biomass_accounting: {value: "time_averaged", unit: "-", source: "time_averaged (estoque médio no ciclo) ou end_of_horizon", status: premissa}
+  # Solo — IPCC 2019 Tier 1
+  SOC_ref_t_ha: {value: 47.0, unit: "t C/ha (0–30 cm)", source: "IPCC 2019, tropical úmido, solos LAC", status: premissa}
+  F_MG_severe: {value: 0.70, unit: "-", source: "IPCC 2019, pastagem severamente degradada", status: premissa}
+  F_MG_intermediate: {value: 0.97, unit: "-", source: "IPCC 2019, pastagem moderadamente degradada", status: premissa}
+  F_MG_macauba: {value: 1.00, unit: "-", source: "Perene com manejo nominal (IPCC 2019)", status: premissa}
+  soil_transition_years: {value: 20, unit: "ano", source: "IPCC (D = 20 anos)", status: fonte}
+
+mill:   # Unidade de extração de óleo (na microrregião produtora)
+  capex_usd_per_t_fruit_yr: {value: 120.0, unit: "US$/(t fruto/ano)", source: "Secagem, despolpa, prensagem, quebra do endocarpo", status: premissa}
+  opex_usd_t_fruit: {value: 10.0, unit: "US$/t fruto", source: "Mão de obra, manutenção, insumos", status: premissa}
+  electricity_kWh_t_fruit: {value: 35.0, unit: "kWh/t fruto", source: "Prensagem e movimentação", status: premissa}
+  heat_GJ_t_fruit: {value: 1.20, unit: "GJ/t fruto", source: "Secagem do fruto; suprido por casca/endocarpo", status: premissa}
+  LHV_endocarp_MJ_kg: {value: 18.0, unit: "MJ/kg", source: "Faixa de Evaristo et al. 2016 (a confirmar)", status: premissa}
+  LHV_husk_MJ_kg: {value: 15.0, unit: "MJ/kg", source: "Casca (epicarpo) seca ao ar", status: premissa}
+  boiler_eff_biomass: {value: 0.80, unit: "-", source: "Caldeira de biomassa", status: premissa}
+  cake_per_t_fruit: {value: 0.30, unit: "t/t fruto", source: "Tortas de polpa e amêndoa (balanço: polpa+amêndoa−óleos, com perda de umidade)", status: derivado}
+
+hefa:   # Refinaria HEFA (base: óleo de palma em Capaz et al. 2021 — perfil oleico semelhante)
+  saf_per_t_oil: {value: 0.4930, unit: "t/t óleo", source: "Capaz et al. 2021, Tab. 1 (AJF 493 kg/t óleo)", status: fonte}
+  rd_per_t_oil: {value: 0.2330, unit: "t/t óleo", source: "Capaz et al. 2021, Tab. 1 (diesel 233 kg/t óleo)", status: fonte}
+  naphtha_per_t_oil: {value: 0.0605, unit: "t/t óleo", source: "Capaz et al. 2021, Tab. 1 (nafta 60,5 kg/t óleo)", status: fonte}
+  h2_kg_t_oil: {value: 37.2, unit: "kg H2/t óleo", source: "Capaz et al. 2021 (óleo de palma)", status: fonte}
+  heat_GJ_t_oil: {value: 1.50, unit: "GJ/t óleo", source: "Calor externo de processo (sem queima das correntes leves)", status: premissa}
+  electricity_kWh_t_oil: {value: 120.0, unit: "kWh/t óleo", source: "Compressão/PSA (sem excedente de cogeração)", status: premissa}
+  pretreatment_usd_t_oil: {value: 25.0, unit: "US$/t óleo", source: "Pré-tratamento (óleo de polpa de alta acidez)", status: premissa}
+  var_opex_usd_t_oil: {value: 35.0, unit: "US$/t óleo", source: "Catalisadores, químicos, utilidades (exceto H2, calor, eletricidade)", status: premissa}
+  capex_ref_musd: {value: 470.0, unit: "MUS$", source: "Tao et al. 2017: 341–354 MUS$ (2016) para 788 t/d de óleo; atualizado x1,35 (CEPCI)", status: derivado}
+  capex_ref_cap_kt_oil: {value: 235.0, unit: "kt óleo/ano", source: "Tao et al. 2017: 788 short ton/d x 0,907 x 365 x 0,9", status: derivado}
+  capex_scale_exp: {value: 0.65, unit: "-", source: "Fator de escala típico", status: premissa}
+  module_sizes_kt_oil: {value: [250, 500, 1000], unit: "kt óleo/ano", source: "Módulos discretos (Acelen: ~1 bi L/ano ~ 1 Mt óleo)", status: premissa}
+  fixed_opex_frac_capex: {value: 0.04, unit: "1/ano", source: "Manutenção, seguros, pessoal", status: premissa}
+  build_year: {value: 3, unit: "ano", source: "Construção antes da 1ª safra (ano 4)", status: premissa}
+
+hydrogen:   # rotas de H2 disponíveis na refinaria
+  grey_SMR:   {cost_usd_kg: 2.0, ghg_kg_kg: 10.8, renewable: false, source: "GHG: Spath & Mann 2001 via Capaz et al. 2021; custo: premissa", status: premissa}
+  blue_SMR_CCS: {cost_usd_kg: 2.6, ghg_kg_kg: 3.5, renewable: false, source: "premissa", status: premissa}
+  green_electrolysis: {cost_usd_kg: 4.0, ghg_kg_kg: 1.0, renewable: true, source: "Eletrólise com PPA renovável (custo 2035+); premissa", status: premissa}
+
+heat:   # combustível para calor da refinaria
+  natural_gas: {cost_usd_GJ: 11.0, ghg_kg_GJ: 66.0, renewable: false, eff: 0.90, source: "Combustão 56,1 (IPCC) + upstream ~10", status: premissa}
+  macauba_residue: {cost_usd_GJ: 0.0, ghg_kg_GJ: 1.5, renewable: true, eff: 0.80, source: "Endocarpo/casca excedente das extratoras (custo = transporte, calculado no modelo); CH4/N2O da combustão", status: premissa}
+  purchased_biomass: {cost_usd_GJ: 4.5, ghg_kg_GJ: 5.0, renewable: true, eff: 0.80, source: "Cavaco de eucalipto entregue", status: premissa}
+
+utilities:
+  electricity_cost_usd_kWh: {value: 0.08, unit: "US$/kWh", source: "Tarifa industrial", status: premissa}
+  electricity_ghg_kg_kWh: {value: 0.06, unit: "kg CO2e/kWh", source: "Fator médio SIN", status: premissa}
+
+transport:
+  road_tortuosity: {value: 1.30, unit: "-", source: "Razão distância rodoviária / geodésica", status: premissa}
+  cost_usd_tkm: {value: 0.045, unit: "US$/t·km", source: "Frete rodoviário granel líquido/sólido (~R$ 0,25/t·km)", status: premissa}
+  fixed_cost_usd_t: {value: 3.0, unit: "US$/t", source: "Carga/descarga", status: premissa}
+  ghg_kg_tkm: {value: 0.085, unit: "kg CO2e/t·km", source: "Caminhão >32 t (ordem de grandeza Ecoinvent)", status: premissa}
+
+prices:
+  saf_usd_t: {value: 2300.0, unit: "US$/t", source: "Preço de SAF (~2x QAV fóssil)", status: premissa}
+  rd_usd_t: {value: 1600.0, unit: "US$/t", source: "Diesel renovável (HVO)", status: premissa}
+  naphtha_usd_t: {value: 750.0, unit: "US$/t", source: "Nafta renovável", status: premissa}
+  kernel_oil_usd_t: {value: 1300.0, unit: "US$/t", source: "Óleo láurico (referência óleo de palmiste)", status: premissa}
+  pulp_oil_usd_t: {value: 950.0, unit: "US$/t", source: "Venda de óleo de polpa excedente (mercado de óleos)", status: premissa}
+  cake_usd_t: {value: 80.0, unit: "US$/t", source: "Torta para ração", status: premissa}
+  residue_usd_t: {value: 30.0, unit: "US$/t", source: "Venda de endocarpo/casca excedente na porteira", status: premissa}
+
+lca:
+  fossil_jet_ghg_g_MJ: {value: 89.0, unit: "g CO2e/MJ", source: "CORSIA / Capaz et al. 2021", status: fonte}
+  LHV_rd_MJ_kg: {value: 44.0, unit: "MJ/kg", source: "HVO", status: premissa}
+  LHV_naphtha_MJ_kg: {value: 44.0, unit: "MJ/kg", source: "Nafta", status: premissa}
+  GWP: {value: "AR5", unit: "-", source: "CH4 28, N2O 265 (IPCC AR5), como em Capaz et al. 2021", status: fonte}
+
+economics:
+  discount_rate: {value: 0.10, unit: "1/ano", source: "Tao et al. 2017 (TIR-alvo 10%)", status: fonte}
+  tax_rate: {value: 0.34, unit: "-", source: "IRPJ + CSLL (Brasil)", status: premissa}
+  depreciation_years: {value: 10, unit: "ano", source: "Linear", status: premissa}
+  brl_per_usd: {value: 5.5, unit: "R$/US$", source: "Câmbio de referência", status: premissa}

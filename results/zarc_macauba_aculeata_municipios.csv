@@ -1,0 +1,4190 @@
+geocodigo,UF,municipio,implantacao,producao,apto_20,apto_30
+1100015,RO,Alta Floresta D'Oeste,20,20,True,True
+1100023,RO,Ariquemes,20,20,True,True
+1100031,RO,Cabixi,20,20,True,True
+1100049,RO,Cacoal,20,20,True,True
+1100056,RO,Cerejeiras,20,20,True,True
+1100064,RO,Colorado do Oeste,20,20,True,True
+1100072,RO,Corumbiara,20,20,True,True
+1100080,RO,Costa Marques,20,20,True,True
+1100098,RO,Espigão D'Oeste,20,20,True,True
+1100106,RO,Guajará-Mirim,20,20,True,True
+1100114,RO,Jaru,20,20,True,True
+1100122,RO,Ji-Paraná,20,20,True,True
+1100130,RO,Machadinho D'Oeste,20,20,True,True
+1100148,RO,Nova Brasilândia D'Oeste,20,20,True,True
+1100155,RO,Ouro Preto do Oeste,20,20,True,True
+1100189,RO,Pimenta Bueno,20,20,True,True
+1100205,RO,Porto Velho,20,20,True,True
+1100254,RO,Presidente Médici,20,20,True,True
+1100262,RO,Rio Crespo,20,20,True,True
+1100288,RO,Rolim de Moura,20,20,True,True
+1100296,RO,Santa Luzia D'Oeste,20,20,True,True
+1100304,RO,Vilhena,20,20,True,True
+1100320,RO,São Miguel do Guaporé,20,20,True,True
+1100338,RO,Nova Mamoré,20,20,True,True
+1100346,RO,Alvorada D'Oeste,20,20,True,True
+1100379,RO,Alto Alegre dos Parecis,20,20,True,True
+1100403,RO,Alto Paraíso,20,20,True,True
+1100452,RO,Buritis,20,20,True,True
+1100502,RO,Novo Horizonte do Oeste,20,20,True,True
+1100601,RO,Cacaulândia,20,20,True,True
+1100700,RO,Campo Novo de Rondônia,20,20,True,True
+1100809,RO,Candeias do Jamari,20,20,True,True
+1100908,RO,Castanheiras,20,20,True,True
+1100924,RO,Chupinguaia,20,20,True,True
+1100940,RO,Cujubim,20,20,True,True
+1101005,RO,Governador Jorge Teixeira,20,20,True,True
+1101104,RO,Itapuã do Oeste,20,20,True,True
+1101203,RO,Ministro Andreazza,20,20,True,True
+1101302,RO,Mirante da Serra,20,20,True,True
+1101401,RO,Monte Negro,20,20,True,True
+1101435,RO,Nova União,20,20,True,True
+1101450,RO,Parecis,20,20,True,True
+1101468,RO,Pimenteiras do Oeste,20,20,True,True
+1101476,RO,Primavera de Rondônia,20,20,True,True
+1101484,RO,São Felipe D'Oeste,20,20,True,True
+1101492,RO,São Francisco do Guaporé,20,20,True,True
+1101500,RO,Seringueiras,20,20,True,True
+1101559,RO,Teixeirópolis,20,20,True,True
+1101609,RO,Theobroma,20,20,True,True
+1101708,RO,Urupá,20,20,True,True
+1101757,RO,Vale do Anari,20,20,True,True
+1101807,RO,Vale do Paraíso,20,20,True,True
+1200013,AC,Acrelândia,20,20,True,True
+1200054,AC,Assis Brasil,20,20,True,True
+1200104,AC,Brasiléia,20,20,True,True
+1200138,AC,Bujari,20,20,True,True
+1200179,AC,Capixaba,20,20,True,True
+1200203,AC,Cruzeiro do Sul,20,20,True,True
+1200252,AC,Epitaciolândia,20,20,True,True
+1200302,AC,Feijó,20,20,True,True
+1200328,AC,Jordão,20,20,True,True
+1200336,AC,Mâncio Lima,20,20,True,True
+1200344,AC,Manoel Urbano,20,20,True,True
+1200351,AC,Marechal Thaumaturgo,20,20,True,True
+1200385,AC,Plácido de Castro,20,20,True,True
+1200393,AC,Porto Walter,20,20,True,True
+1200401,AC,Rio Branco,20,20,True,True
+1200427,AC,Rodrigues Alves,20,20,True,True
+1200435,AC,Santa Rosa do Purus,20,20,True,True
+1200450,AC,Senador Guiomard,20,20,True,True
+1200500,AC,Sena Madureira,20,20,True,True
+1200609,AC,Tarauacá,20,20,True,True
+1200708,AC,Xapuri,20,20,True,True
+1200807,AC,Porto Acre,20,20,True,True
+1300029,AM,Alvarães,20,20,True,True
+1300060,AM,Amaturá,20,20,True,True
+1300086,AM,Anamã,20,20,True,True
+1300102,AM,Anori,20,20,True,True
+1300144,AM,Apuí,20,20,True,True
+1300201,AM,Atalaia do Norte,20,20,True,True
+1300300,AM,Autazes,20,20,True,True
+1300409,AM,Barcelos,20,20,True,True
+1300508,AM,Barreirinha,20,20,True,True
+1300607,AM,Benjamin Constant,20,20,True,True
+1300631,AM,Beruri,20,20,True,True
+1300680,AM,Boa Vista do Ramos,20,20,True,True
+1300706,AM,Boca do Acre,20,20,True,True
+1300805,AM,Borba,20,20,True,True
+1300839,AM,Caapiranga,20,20,True,True
+1300904,AM,Canutama,20,20,True,True
+1301001,AM,Carauari,20,20,True,True
+1301100,AM,Careiro,20,20,True,True
+1301159,AM,Careiro da Várzea,20,20,True,True
+1301209,AM,Coari,20,20,True,True
+1301308,AM,Codajás,20,20,True,True
+1301407,AM,Eirunepé,20,20,True,True
+1301506,AM,Envira,20,20,True,True
+1301605,AM,Fonte Boa,20,20,True,True
+1301654,AM,Guajará,20,20,True,True
+1301704,AM,Humaitá,20,20,True,True
+1301803,AM,Ipixuna,20,20,True,True
+1301852,AM,Iranduba,20,20,True,True
+1301902,AM,Itacoatiara,20,20,True,True
+1301951,AM,Itamarati,20,20,True,True
+1302009,AM,Itapiranga,20,20,True,True
+1302108,AM,Japurá,20,20,True,True
+1302207,AM,Juruá,20,20,True,True
+1302306,AM,Jutaí,20,20,True,True
+1302405,AM,Lábrea,20,20,True,True
+1302504,AM,Manacapuru,20,20,True,True
+1302553,AM,Manaquiri,20,20,True,True
+1302603,AM,Manaus,20,20,True,True
+1302702,AM,Manicoré,20,20,True,True
+1302801,AM,Maraã,20,20,True,True
+1302900,AM,Maués,20,20,True,True
+1303007,AM,Nhamundá,20,20,True,True
+1303106,AM,Nova Olinda do Norte,20,20,True,True
+1303205,AM,Novo Airão,20,20,True,True
+1303304,AM,Novo Aripuanã,20,20,True,True
+1303403,AM,Parintins,20,20,True,True
+1303502,AM,Pauini,20,20,True,True
+1303536,AM,Presidente Figueiredo,20,20,True,True
+1303569,AM,Rio Preto da Eva,20,20,True,True
+1303601,AM,Santa Isabel do Rio Negro,20,20,True,True
+1303700,AM,Santo Antônio do Içá,20,20,True,True
+1303809,AM,São Gabriel da Cachoeira,20,20,True,True
+1303908,AM,São Paulo de Olivença,20,20,True,True
+1303957,AM,São Sebastião do Uatumã,20,20,True,True
+1304005,AM,Silves,20,20,True,True
+1304062,AM,Tabatinga,20,20,True,True
+1304104,AM,Tapauá,20,20,True,True
+1304203,AM,Tefé,20,20,True,True
+1304237,AM,Tonantins,20,20,True,True
+1304260,AM,Uarini,20,20,True,True
+1304302,AM,Urucará,20,20,True,True
+1304401,AM,Urucurituba,20,20,True,True
+1400027,RR,Amajari,20,20,True,True
+1400050,RR,Alto Alegre,20,20,True,True
+1400100,RR,Boa Vista,20,20,True,True
+1400159,RR,Bonfim,20,20,True,True
+1400175,RR,Cantá,20,20,True,True
+1400209,RR,Caracaraí,20,20,True,True
+1400233,RR,Caroebe,20,20,True,True
+1400282,RR,Iracema,20,20,True,True
+1400308,RR,Mucajaí,20,20,True,True
+1400407,RR,Normandia,20,20,True,True
+1400456,RR,Pacaraima,20,20,True,True
+1400472,RR,Rorainópolis,20,20,True,True
+1400506,RR,São João da Baliza,20,20,True,True
+1400605,RR,São Luiz,20,20,True,True
+1400704,RR,Uiramutã,20,20,True,True
+1500107,PA,Abaetetuba,20,20,True,True
+1500131,PA,Abel Figueiredo,20,20,True,True
+1500206,PA,Acará,20,20,True,True
+1500305,PA,Afuá,20,20,True,True
+1500347,PA,Água Azul do Norte,20,20,True,True
+1500404,PA,Alenquer,20,20,True,True
+1500503,PA,Almeirim,20,20,True,True
+1500602,PA,Altamira,20,20,True,True
+1500701,PA,Anajás,20,20,True,True
+1500800,PA,Ananindeua,20,20,True,True
+1500859,PA,Anapu,20,20,True,True
+1500909,PA,Augusto Corrêa,20,20,True,True
+1500958,PA,Aurora do Pará,20,20,True,True
+1501006,PA,Aveiro,20,20,True,True
+1501105,PA,Bagre,20,20,True,True
+1501204,PA,Baião,20,20,True,True
+1501253,PA,Bannach,20,20,True,True
+1501303,PA,Barcarena,20,20,True,True
+1501402,PA,Belém,20,20,True,True
+1501451,PA,Belterra,20,20,True,True
+1501501,PA,Benevides,20,20,True,True
+1501576,PA,Bom Jesus do Tocantins,20,20,True,True
+1501600,PA,Bonito,20,20,True,True
+1501709,PA,Bragança,20,20,True,True
+1501725,PA,Brasil Novo,20,20,True,True
+1501758,PA,Brejo Grande do Araguaia,20,20,True,True
+1501782,PA,Breu Branco,20,20,True,True
+1501808,PA,Breves,20,20,True,True
+1501907,PA,Bujaru,20,20,True,True
+1501956,PA,Cachoeira do Piriá,20,20,True,True
+1502004,PA,Cachoeira do Arari,20,20,True,True
+1502103,PA,Cametá,20,20,True,True
+1502152,PA,Canaã dos Carajás,20,20,True,True
+1502202,PA,Capanema,20,20,True,True
+1502301,PA,Capitão Poço,20,20,True,True
+1502400,PA,Castanhal,20,20,True,True
+1502509,PA,Chaves,20,20,True,True
+1502608,PA,Colares,20,20,True,True
+1502707,PA,Conceição do Araguaia,20,20,True,True
+1502756,PA,Concórdia do Pará,20,20,True,True
+1502764,PA,Cumaru do Norte,20,20,True,True
+1502772,PA,Curionópolis,20,20,True,True
+1502806,PA,Curralinho,20,20,True,True
+1502855,PA,Curuá,20,20,True,True
+1502905,PA,Curuçá,20,20,True,True
+1502939,PA,Dom Eliseu,20,20,True,True
+1502954,PA,Eldorado do Carajás,20,20,True,True
+1503002,PA,Faro,20,20,True,True
+1503044,PA,Floresta do Araguaia,20,20,True,True
+1503077,PA,Garrafão do Norte,20,20,True,True
+1503093,PA,Goianésia do Pará,20,20,True,True
+1503101,PA,Gurupá,20,20,True,True
+1503200,PA,Igarapé-Açu,20,20,True,True
+1503309,PA,Igarapé-Miri,20,20,True,True
+1503408,PA,Inhangapi,20,20,True,True
+1503457,PA,Ipixuna do Pará,20,20,True,True
+1503507,PA,Irituia,20,20,True,True
+1503606,PA,Itaituba,20,20,True,True
+1503705,PA,Itupiranga,20,20,True,True
+1503754,PA,Jacareacanga,20,20,True,True
+1503804,PA,Jacundá,20,20,True,True
+1503903,PA,Juruti,20,20,True,True
+1504000,PA,Limoeiro do Ajuru,20,20,True,True
+1504059,PA,Mãe do Rio,20,20,True,True
+1504109,PA,Magalhães Barata,20,20,True,True
+1504208,PA,Marabá,20,20,True,True
+1504307,PA,Maracanã,20,20,True,True
+1504406,PA,Marapanim,20,20,True,True
+1504422,PA,Marituba,20,20,True,True
+1504455,PA,Medicilândia,20,20,True,True
+1504505,PA,Melgaço,20,20,True,True
+1504604,PA,Mocajuba,20,20,True,True
+1504703,PA,Moju,20,20,True,True
+1504752,PA,Mojuí dos Campos,20,20,True,True
+1504802,PA,Monte Alegre,20,20,True,True
+1504901,PA,Muaná,20,20,True,True
+1504950,PA,Nova Esperança do Piriá,20,20,True,True
+1504976,PA,Nova Ipixuna,20,20,True,True
+1505007,PA,Nova Timboteua,20,20,True,True
+1505031,PA,Novo Progresso,20,20,True,True
+1505064,PA,Novo Repartimento,20,20,True,True
+1505106,PA,Óbidos,20,20,True,True
+1505205,PA,Oeiras do Pará,20,20,True,True
+1505304,PA,Oriximiná,20,20,True,True
+1505403,PA,Ourém,20,20,True,True
+1505437,PA,Ourilândia do Norte,20,20,True,True
+1505486,PA,Pacajá,20,20,True,True
+1505494,PA,Palestina do Pará,20,20,True,True
+1505502,PA,Paragominas,20,20,True,True
+1505536,PA,Parauapebas,20,20,True,True
+1505551,PA,Pau D'Arco,20,20,True,True
+1505601,PA,Peixe-Boi,20,20,True,True
+1505635,PA,Piçarra,20,20,True,True
+1505650,PA,Placas,20,20,True,True
+1505700,PA,Ponta de Pedras,20,20,True,True
+1505809,PA,Portel,20,20,True,True
+1505908,PA,Porto de Moz,20,20,True,True
+1506005,PA,Prainha,20,20,True,True
+1506104,PA,Primavera,20,20,True,True
+1506112,PA,Quatipuru,20,20,True,True
+1506138,PA,Redenção,20,20,True,True
+1506161,PA,Rio Maria,20,20,True,True
+1506187,PA,Rondon do Pará,20,20,True,True
+1506195,PA,Rurópolis,20,20,True,True
+1506203,PA,Salinópolis,20,20,True,True
+1506302,PA,Salvaterra,20,20,True,True
+1506351,PA,Santa Bárbara do Pará,20,20,True,True
+1506401,PA,Santa Cruz do Arari,20,20,True,True
+1506500,PA,Santa Izabel do Pará,20,20,True,True
+1506559,PA,Santa Luzia do Pará,20,20,True,True
+1506583,PA,Santa Maria das Barreiras,20,20,True,True
+1506609,PA,Santa Maria do Pará,20,20,True,True
+1506708,PA,Santana do Araguaia,20,20,True,True
+1506807,PA,Santarém,20,20,True,True
+1506906,PA,Santarém Novo,20,20,True,True
+1507003,PA,Santo Antônio do Tauá,20,20,True,True
+1507102,PA,São Caetano de Odivelas,20,20,True,True
+1507151,PA,São Domingos do Araguaia,20,20,True,True
+1507201,PA,São Domingos do Capim,20,20,True,True
+1507300,PA,São Félix do Xingu,20,20,True,True
+1507409,PA,São Francisco do Pará,20,20,True,True
+1507458,PA,São Geraldo do Araguaia,20,20,True,True
+1507466,PA,São João da Ponta,20,20,True,True
+1507474,PA,São João de Pirabas,20,20,True,True
+1507508,PA,São João do Araguaia,20,20,True,True
+1507607,PA,São Miguel do Guamá,20,20,True,True
+1507706,PA,São Sebastião da Boa Vista,20,20,True,True
+1507755,PA,Sapucaia,20,20,True,True
+1507805,PA,Senador José Porfírio,20,20,True,True
+1507904,PA,Soure,20,20,True,True
+1507953,PA,Tailândia,20,20,True,True
+1507961,PA,Terra Alta,20,20,True,True
+1507979,PA,Terra Santa,20,20,True,True
+1508001,PA,Tomé-Açu,20,20,True,True
+1508035,PA,Tracuateua,20,20,True,True
+1508050,PA,Trairão,20,20,True,True
+1508084,PA,Tucumã,20,20,True,True
+1508100,PA,Tucuruí,20,20,True,True
+1508126,PA,Ulianópolis,20,20,True,True
+1508159,PA,Uruará,20,20,True,True
+1508209,PA,Vigia,20,20,True,True
+1508308,PA,Viseu,20,20,True,True
+1508357,PA,Vitória do Xingu,20,20,True,True
+1508407,PA,Xinguara,20,20,True,True
+1600055,AP,Serra do Navio,20,20,True,True
+1600105,AP,Amapá,20,20,True,True
+1600154,AP,Pedra Branca do Amaparí,20,20,True,True
+1600204,AP,Calçoene,20,20,True,True
+1600212,AP,Cutias,20,20,True,True
+1600238,AP,Ferreira Gomes,20,20,True,True
+1600253,AP,Itaubal,20,20,True,True
+1600279,AP,Laranjal do Jari,20,20,True,True
+1600303,AP,Macapá,20,20,True,True
+1600402,AP,Mazagão,20,20,True,True
+1600501,AP,Oiapoque,20,20,True,True
+1600535,AP,Porto Grande,20,20,True,True
+1600550,AP,Pracuúba,20,20,True,True
+1600600,AP,Santana,20,20,True,True
+1600709,AP,Tartarugalzinho,20,20,True,True
+1600808,AP,Vitória do Jari,20,20,True,True
+1700251,TO,Abreulândia,20,20,True,True
+1700301,TO,Aguiarnópolis,20,20,True,True
+1700350,TO,Aliança do Tocantins,20,20,True,True
+1700400,TO,Almas,20,20,True,True
+1700707,TO,Alvorada,20,20,True,True
+1701002,TO,Ananás,20,20,True,True
+1701051,TO,Angico,20,20,True,True
+1701101,TO,Aparecida do Rio Negro,20,20,True,True
+1701309,TO,Aragominas,20,20,True,True
+1701903,TO,Araguacema,20,20,True,True
+1702000,TO,Araguaçu,20,20,True,True
+1702109,TO,Araguaína,20,20,True,True
+1702158,TO,Araguanã,20,20,True,True
+1702208,TO,Araguatins,20,20,True,True
+1702307,TO,Arapoema,20,20,True,True
+1702406,TO,Arraias,20,20,True,True
+1702554,TO,Augustinópolis,20,20,True,True
+1702703,TO,Aurora do Tocantins,20,20,True,True
+1702901,TO,Axixá do Tocantins,20,20,True,True
+1703008,TO,Babaçulândia,20,20,True,True
+1703057,TO,Bandeirantes do Tocantins,20,20,True,True
+1703073,TO,Barra do Ouro,20,20,True,True
+1703107,TO,Barrolândia,20,20,True,True
+1703206,TO,Bernardo Sayão,20,20,True,True
+1703305,TO,Bom Jesus do Tocantins,20,20,True,True
+1703602,TO,Brasilândia do Tocantins,20,20,True,True
+1703701,TO,Brejinho de Nazaré,20,20,True,True
+1703800,TO,Buriti do Tocantins,20,20,True,True
+1703826,TO,Cachoeirinha,20,20,True,True
+1703842,TO,Campos Lindos,20,20,True,True
+1703867,TO,Cariri do Tocantins,20,20,True,True
+1703883,TO,Carmolândia,20,20,True,True
+1703891,TO,Carrasco Bonito,20,20,True,True
+1703909,TO,Caseara,20,20,True,True
+1704105,TO,Centenário,20,20,True,True
+1704600,TO,Chapada de Areia,20,20,True,True
+1705102,TO,Chapada da Natividade,20,20,True,True
+1705508,TO,Colinas do Tocantins,20,20,True,True
+1705557,TO,Combinado,20,20,True,True
+1705607,TO,Conceição do Tocantins,20,20,True,True
+1706001,TO,Couto de Magalhães,20,20,True,True
+1706100,TO,Cristalândia,20,20,True,True
+1706258,TO,Crixás do Tocantins,20,20,True,True
+1706506,TO,Darcinópolis,20,20,True,True
+1707009,TO,Dianópolis,20,20,True,True
+1707108,TO,Divinópolis do Tocantins,20,20,True,True
+1707207,TO,Dois Irmãos do Tocantins,20,20,True,True
+1707306,TO,Duerê,20,20,True,True
+1707405,TO,Esperantina,20,20,True,True
+1707553,TO,Fátima,20,20,True,True
+1707652,TO,Figueirópolis,20,20,True,True
+1707702,TO,Filadélfia,20,20,True,True
+1708205,TO,Formoso do Araguaia,20,20,True,True
+1708254,TO,Tabocão,20,20,True,True
+1708304,TO,Goianorte,20,20,True,True
+1709005,TO,Goiatins,20,20,True,True
+1709302,TO,Guaraí,20,20,True,True
+1709500,TO,Gurupi,20,20,True,True
+1709807,TO,Ipueiras,20,20,True,True
+1710508,TO,Itacajá,20,20,True,True
+1710706,TO,Itaguatins,20,20,True,True
+1710904,TO,Itapiratins,20,20,True,True
+1711100,TO,Itaporã do Tocantins,20,20,True,True
+1711506,TO,Jaú do Tocantins,20,20,True,True
+1711803,TO,Juarina,20,20,True,True
+1711902,TO,Lagoa da Confusão,20,20,True,True
+1711951,TO,Lagoa do Tocantins,20,20,True,True
+1712009,TO,Lajeado,20,20,True,True
+1712157,TO,Lavandeira,20,20,True,True
+1712405,TO,Lizarda,20,20,True,True
+1712454,TO,Luzinópolis,20,20,True,True
+1712504,TO,Marianópolis do Tocantins,20,20,True,True
+1712702,TO,Mateiros,20,20,True,True
+1712801,TO,Maurilândia do Tocantins,20,20,True,True
+1713205,TO,Miracema do Tocantins,20,20,True,True
+1713304,TO,Miranorte,20,20,True,True
+1713601,TO,Monte do Carmo,20,20,True,True
+1713700,TO,Monte Santo do Tocantins,20,20,True,True
+1713809,TO,Palmeiras do Tocantins,20,20,True,True
+1713957,TO,Muricilândia,20,20,True,True
+1714203,TO,Natividade,20,20,True,True
+1714302,TO,Nazaré,20,20,True,True
+1714880,TO,Nova Olinda,20,20,True,True
+1715002,TO,Nova Rosalândia,20,20,True,True
+1715101,TO,Novo Acordo,20,20,True,True
+1715150,TO,Novo Alegre,20,20,True,True
+1715259,TO,Novo Jardim,20,20,True,True
+1715507,TO,Oliveira de Fátima,20,20,True,True
+1715705,TO,Palmeirante,20,20,True,True
+1715754,TO,Palmeirópolis,20,20,True,True
+1716109,TO,Paraíso do Tocantins,20,20,True,True
+1716208,TO,Paranã,20,20,True,True
+1716307,TO,Pau D'Arco,20,20,True,True
+1716505,TO,Pedro Afonso,20,20,True,True
+1716604,TO,Peixe,20,20,True,True
+1716653,TO,Pequizeiro,20,20,True,True
+1716703,TO,Colméia,20,20,True,True
+1717008,TO,Pindorama do Tocantins,20,20,True,True
+1717206,TO,Piraquê,20,20,True,True
+1717503,TO,Pium,20,20,True,True
+1717800,TO,Ponte Alta do Bom Jesus,20,20,True,True
+1717909,TO,Ponte Alta do Tocantins,20,20,True,True
+1718006,TO,Porto Alegre do Tocantins,20,20,True,True
+1718204,TO,Porto Nacional,20,20,True,True
+1718303,TO,Praia Norte,20,20,True,True
+1718402,TO,Presidente Kennedy,20,20,True,True
+1718451,TO,Pugmil,20,20,True,True
+1718501,TO,Recursolândia,20,20,True,True
+1718550,TO,Riachinho,20,20,True,True
+1718659,TO,Rio da Conceição,20,20,True,True
+1718709,TO,Rio dos Bois,20,20,True,True
+1718758,TO,Rio Sono,20,20,True,True
+1718808,TO,Sampaio,20,20,True,True
+1718840,TO,Sandolândia,20,20,True,True
+1718865,TO,Santa Fé do Araguaia,20,20,True,True
+1718881,TO,Santa Maria do Tocantins,20,20,True,True
+1718899,TO,Santa Rita do Tocantins,20,20,True,True
+1718907,TO,Santa Rosa do Tocantins,20,20,True,True
+1719004,TO,Santa Tereza do Tocantins,20,20,True,True
+1720002,TO,Santa Terezinha do Tocantins,20,20,True,True
+1720101,TO,São Bento do Tocantins,20,20,True,True
+1720150,TO,São Félix do Tocantins,20,20,True,True
+1720200,TO,São Miguel do Tocantins,20,20,True,True
+1720259,TO,São Salvador do Tocantins,20,20,True,True
+1720309,TO,São Sebastião do Tocantins,20,20,True,True
+1720499,TO,São Valério,20,20,True,True
+1720655,TO,Silvanópolis,20,20,True,True
+1720804,TO,Sítio Novo do Tocantins,20,20,True,True
+1720853,TO,Sucupira,20,20,True,True
+1720903,TO,Taguatinga,20,20,True,True
+1720937,TO,Taipas do Tocantins,20,20,True,True
+1720978,TO,Talismã,20,20,True,True
+1721000,TO,Palmas,20,20,True,True
+1721109,TO,Tocantínia,20,20,True,True
+1721208,TO,Tocantinópolis,20,20,True,True
+1721257,TO,Tupirama,20,20,True,True
+1721307,TO,Tupiratins,20,20,True,True
+1722081,TO,Wanderlândia,20,20,True,True
+1722107,TO,Xambioá,20,20,True,True
+2100055,MA,Açailândia,20,20,True,True
+2100105,MA,Afonso Cunha,20,20,True,True
+2100154,MA,Água Doce do Maranhão,20,20,True,True
+2100204,MA,Alcântara,20,20,True,True
+2100303,MA,Aldeias Altas,20,20,True,True
+2100402,MA,Altamira do Maranhão,20,20,True,True
+2100436,MA,Alto Alegre do Maranhão,20,20,True,True
+2100477,MA,Alto Alegre do Pindaré,20,20,True,True
+2100501,MA,Alto Parnaíba,20,20,True,True
+2100550,MA,Amapá do Maranhão,20,20,True,True
+2100600,MA,Amarante do Maranhão,20,20,True,True
+2100709,MA,Anajatuba,20,20,True,True
+2100808,MA,Anapurus,20,20,True,True
+2100832,MA,Apicum-Açu,20,20,True,True
+2100873,MA,Araguanã,20,20,True,True
+2100907,MA,Araioses,20,20,True,True
+2100956,MA,Arame,20,20,True,True
+2101004,MA,Arari,20,20,True,True
+2101103,MA,Axixá,20,20,True,True
+2101202,MA,Bacabal,20,20,True,True
+2101251,MA,Bacabeira,20,20,True,True
+2101301,MA,Bacuri,20,20,True,True
+2101350,MA,Bacurituba,20,20,True,True
+2101400,MA,Balsas,20,20,True,True
+2101509,MA,Barão de Grajaú,20,20,True,True
+2101608,MA,Barra do Corda,20,20,True,True
+2101707,MA,Barreirinhas,20,20,True,True
+2101731,MA,Belágua,20,20,True,True
+2101772,MA,Bela Vista do Maranhão,20,20,True,True
+2101806,MA,Benedito Leite,20,20,True,True
+2101905,MA,Bequimão,20,20,True,True
+2101939,MA,Bernardo do Mearim,20,20,True,True
+2101970,MA,Boa Vista do Gurupi,20,20,True,True
+2102002,MA,Bom Jardim,20,20,True,True
+2102036,MA,Bom Jesus das Selvas,20,20,True,True
+2102077,MA,Bom Lugar,20,20,True,True
+2102101,MA,Brejo,20,20,True,True
+2102150,MA,Brejo de Areia,20,20,True,True
+2102200,MA,Buriti,20,20,True,True
+2102309,MA,Buriti Bravo,20,20,True,True
+2102325,MA,Buriticupu,20,20,True,True
+2102358,MA,Buritirana,20,20,True,True
+2102374,MA,Cachoeira Grande,20,20,True,True
+2102408,MA,Cajapió,20,20,True,True
+2102507,MA,Cajari,20,20,True,True
+2102556,MA,Campestre do Maranhão,20,20,True,True
+2102606,MA,Cândido Mendes,20,20,True,True
+2102705,MA,Cantanhede,20,20,True,True
+2102754,MA,Capinzal do Norte,20,20,True,True
+2102804,MA,Carolina,20,20,True,True
+2102903,MA,Carutapera,20,20,True,True
+2103000,MA,Caxias,20,20,True,True
+2103109,MA,Cedral,20,20,True,True
+2103125,MA,Central do Maranhão,20,20,True,True
+2103158,MA,Centro do Guilherme,20,20,True,True
+2103174,MA,Centro Novo do Maranhão,20,20,True,True
+2103208,MA,Chapadinha,20,20,True,True
+2103257,MA,Cidelândia,20,20,True,True
+2103307,MA,Codó,20,20,True,True
+2103406,MA,Coelho Neto,20,20,True,True
+2103505,MA,Colinas,20,20,True,True
+2103554,MA,Conceição do Lago-Açu,20,20,True,True
+2103604,MA,Coroatá,20,20,True,True
+2103703,MA,Cururupu,20,20,True,True
+2103752,MA,Davinópolis,20,20,True,True
+2103802,MA,Dom Pedro,20,20,True,True
+2103901,MA,Duque Bacelar,20,20,True,True
+2104008,MA,Esperantinópolis,20,20,True,True
+2104057,MA,Estreito,20,20,True,True
+2104073,MA,Feira Nova do Maranhão,20,20,True,True
+2104081,MA,Fernando Falcão,20,20,True,True
+2104099,MA,Formosa da Serra Negra,20,20,True,True
+2104107,MA,Fortaleza dos Nogueiras,20,20,True,True
+2104206,MA,Fortuna,20,20,True,True
+2104305,MA,Godofredo Viana,20,20,True,True
+2104404,MA,Gonçalves Dias,20,20,True,True
+2104503,MA,Governador Archer,20,20,True,True
+2104552,MA,Governador Edison Lobão,20,20,True,True
+2104602,MA,Governador Eugênio Barros,20,20,True,True
+2104628,MA,Governador Luiz Rocha,20,20,True,True
+2104651,MA,Governador Newton Bello,20,20,True,True
+2104677,MA,Governador Nunes Freire,20,20,True,True
+2104701,MA,Graça Aranha,20,20,True,True
+2104800,MA,Grajaú,20,20,True,True
+2104909,MA,Guimarães,20,20,True,True
+2105005,MA,Humberto de Campos,20,20,True,True
+2105104,MA,Icatu,20,20,True,True
+2105153,MA,Igarapé do Meio,20,20,True,True
+2105203,MA,Igarapé Grande,20,20,True,True
+2105302,MA,Imperatriz,20,20,True,True
+2105351,MA,Itaipava do Grajaú,20,20,True,True
+2105401,MA,Itapecuru Mirim,20,20,True,True
+2105427,MA,Itinga do Maranhão,20,20,True,True
+2105450,MA,Jatobá,20,20,True,True
+2105476,MA,Jenipapo dos Vieiras,20,20,True,True
+2105500,MA,João Lisboa,20,20,True,True
+2105609,MA,Joselândia,20,20,True,True
+2105658,MA,Junco do Maranhão,20,20,True,True
+2105708,MA,Lago da Pedra,20,20,True,True
+2105807,MA,Lago do Junco,20,20,True,True
+2105906,MA,Lago Verde,20,20,True,True
+2105922,MA,Lagoa do Mato,20,20,True,True
+2105948,MA,Lago dos Rodrigues,20,20,True,True
+2105963,MA,Lagoa Grande do Maranhão,20,20,True,True
+2105989,MA,Lajeado Novo,20,20,True,True
+2106003,MA,Lima Campos,20,20,True,True
+2106102,MA,Loreto,20,20,True,True
+2106201,MA,Luís Domingues,20,20,True,True
+2106300,MA,Magalhães de Almeida,20,20,True,True
+2106326,MA,Maracaçumé,20,20,True,True
+2106359,MA,Marajá do Sena,20,20,True,True
+2106375,MA,Maranhãozinho,20,20,True,True
+2106409,MA,Mata Roma,20,20,True,True
+2106508,MA,Matinha,20,20,True,True
+2106607,MA,Matões,20,20,True,True
+2106631,MA,Matões do Norte,20,20,True,True
+2106672,MA,Milagres do Maranhão,20,20,True,True
+2106706,MA,Mirador,20,20,True,True
+2106755,MA,Miranda do Norte,20,20,True,True
+2106805,MA,Mirinzal,20,20,True,True
+2106904,MA,Monção,20,20,True,True
+2107001,MA,Montes Altos,20,20,True,True
+2107100,MA,Morros,20,20,True,True
+2107209,MA,Nina Rodrigues,20,20,True,True
+2107258,MA,Nova Colinas,20,20,True,True
+2107308,MA,Nova Iorque,20,20,True,True
+2107357,MA,Nova Olinda do Maranhão,20,20,True,True
+2107407,MA,Olho D'Água das Cunhãs,20,20,True,True
+2107456,MA,Olinda Nova do Maranhão,20,20,True,True
+2107506,MA,Paço do Lumiar,20,20,True,True
+2107605,MA,Palmeirândia,20,20,True,True
+2107704,MA,Paraibano,20,20,True,True
+2107803,MA,Parnarama,20,20,True,True
+2107902,MA,Passagem Franca,20,20,True,True
+2108009,MA,Pastos Bons,20,20,True,True
+2108058,MA,Paulino Neves,20,20,True,True
+2108108,MA,Paulo Ramos,20,20,True,True
+2108207,MA,Pedreiras,20,20,True,True
+2108256,MA,Pedro do Rosário,20,20,True,True
+2108306,MA,Penalva,20,20,True,True
+2108405,MA,Peri Mirim,20,20,True,True
+2108454,MA,Peritoró,20,20,True,True
+2108504,MA,Pindaré Mirim,20,20,True,True
+2108603,MA,Pinheiro,20,20,True,True
+2108702,MA,Pio XII,20,20,True,True
+2108801,MA,Pirapemas,20,20,True,True
+2108900,MA,Poção de Pedras,20,20,True,True
+2109007,MA,Porto Franco,20,20,True,True
+2109056,MA,Porto Rico do Maranhão,20,20,True,True
+2109106,MA,Presidente Dutra,20,20,True,True
+2109205,MA,Presidente Juscelino,20,20,True,True
+2109239,MA,Presidente Médici,20,20,True,True
+2109270,MA,Presidente Sarney,20,20,True,True
+2109304,MA,Presidente Vargas,20,20,True,True
+2109403,MA,Primeira Cruz,20,20,True,True
+2109452,MA,Raposa,20,20,True,True
+2109502,MA,Riachão,20,20,True,True
+2109551,MA,Ribamar Fiquene,20,20,True,True
+2109601,MA,Rosário,20,20,True,True
+2109700,MA,Sambaíba,20,20,True,True
+2109759,MA,Santa Filomena do Maranhão,20,20,True,True
+2109809,MA,Santa Helena,20,20,True,True
+2109908,MA,Santa Inês,20,20,True,True
+2110005,MA,Santa Luzia,20,20,True,True
+2110039,MA,Santa Luzia do Paruá,20,20,True,True
+2110104,MA,Santa Quitéria do Maranhão,20,20,True,True
+2110203,MA,Santa Rita,20,20,True,True
+2110237,MA,Santana do Maranhão,20,20,True,True
+2110278,MA,Santo Amaro do Maranhão,20,20,True,True
+2110302,MA,Santo Antônio dos Lopes,20,20,True,True
+2110401,MA,São Benedito do Rio Preto,20,20,True,True
+2110500,MA,São Bento,20,20,True,True
+2110609,MA,São Bernardo,20,20,True,True
+2110658,MA,São Domingos do Azeitão,20,20,True,True
+2110708,MA,São Domingos do Maranhão,20,20,True,True
+2110807,MA,São Félix de Balsas,20,20,True,True
+2110856,MA,São Francisco do Brejão,20,20,True,True
+2110906,MA,São Francisco do Maranhão,20,20,True,True
+2111003,MA,São João Batista,20,20,True,True
+2111029,MA,São João do Carú,20,20,True,True
+2111052,MA,São João do Paraíso,20,20,True,True
+2111078,MA,São João do Soter,20,20,True,True
+2111102,MA,São João dos Patos,20,20,True,True
+2111201,MA,São José de Ribamar,20,20,True,True
+2111250,MA,São José dos Basílios,20,20,True,True
+2111300,MA,São Luís,20,20,True,True
+2111409,MA,São Luís Gonzaga do Maranhão,20,20,True,True
+2111508,MA,São Mateus do Maranhão,20,20,True,True
+2111532,MA,São Pedro da Água Branca,20,20,True,True
+2111573,MA,São Pedro dos Crentes,20,20,True,True
+2111607,MA,São Raimundo das Mangabeiras,20,20,True,True
+2111631,MA,São Raimundo do Doca Bezerra,20,20,True,True
+2111672,MA,São Roberto,20,20,True,True
+2111706,MA,São Vicente Ferrer,20,20,True,True
+2111722,MA,Satubinha,20,20,True,True
+2111748,MA,Senador Alexandre Costa,20,20,True,True
+2111763,MA,Senador La Rocque,20,20,True,True
+2111789,MA,Serrano do Maranhão,20,20,True,True
+2111805,MA,Sítio Novo,20,20,True,True
+2111904,MA,Sucupira do Norte,20,20,True,True
+2111953,MA,Sucupira do Riachão,20,20,True,True
+2112001,MA,Tasso Fragoso,20,20,True,True
+2112100,MA,Timbiras,20,20,True,True
+2112209,MA,Timon,20,20,True,True
+2112233,MA,Trizidela do Vale,20,20,True,True
+2112274,MA,Tufilândia,20,20,True,True
+2112308,MA,Tuntum,20,20,True,True
+2112407,MA,Turiaçu,20,20,True,True
+2112456,MA,Turilândia,20,20,True,True
+2112506,MA,Tutóia,20,20,True,True
+2112605,MA,Urbano Santos,20,20,True,True
+2112704,MA,Vargem Grande,20,20,True,True
+2112803,MA,Viana,20,20,True,True
+2112852,MA,Vila Nova dos Martírios,20,20,True,True
+2112902,MA,Vitória do Mearim,20,20,True,True
+2113009,MA,Vitorino Freire,20,20,True,True
+2114007,MA,Zé Doca,20,20,True,True
+2200103,PI,Agricolândia,20,20,True,True
+2200202,PI,Água Branca,20,20,True,True
+2200301,PI,Alto Longá,20,20,True,True
+2200400,PI,Altos,20,20,True,True
+2200459,PI,Alvorada do Gurguéia,20,30,False,True
+2200509,PI,Amarante,20,20,True,True
+2200608,PI,Angical do Piauí,20,20,True,True
+2200806,PI,Antônio Almeida,20,20,True,True
+2200905,PI,Aroazes,20,40,False,False
+2201002,PI,Arraial,20,30,False,True
+2201101,PI,Avelino Lopes,20,30,False,True
+2201150,PI,Baixa Grande do Ribeiro,20,20,True,True
+2201176,PI,Barra D'Alcântara,20,30,False,True
+2201200,PI,Barras,20,20,True,True
+2201309,PI,Barreiras do Piauí,20,20,True,True
+2201408,PI,Barro Duro,20,20,True,True
+2201507,PI,Batalha,20,20,True,True
+2201606,PI,Beneditinos,20,20,True,True
+2201705,PI,Bertolínia,20,20,True,True
+2201770,PI,Boa Hora,20,20,True,True
+2201903,PI,Bom Jesus,20,20,True,True
+2201919,PI,Bom Princípio do Piauí,20,20,True,True
+2201945,PI,Boqueirão do Piauí,20,20,True,True
+2201960,PI,Brasileira,20,20,True,True
+2202000,PI,Buriti dos Lopes,20,20,True,True
+2202059,PI,Cabeceiras do Piauí,20,20,True,True
+2202075,PI,Cajazeiras do Piauí,20,30,False,True
+2202083,PI,Cajueiro da Praia,20,30,False,True
+2202174,PI,Campo Largo do Piauí,20,20,True,True
+2202208,PI,Campo Maior,20,20,True,True
+2202251,PI,Canavieira,20,30,False,True
+2202307,PI,Canto do Buriti,20,40,False,False
+2202406,PI,Capitão de Campos,20,20,True,True
+2202505,PI,Caracol,20,40,False,False
+2202539,PI,Caraúbas do Piauí,20,20,True,True
+2202604,PI,Castelo do Piauí,20,30,False,True
+2202653,PI,Caxingó,20,20,True,True
+2202703,PI,Cocal,20,20,True,True
+2202711,PI,Cocal de Telha,20,20,True,True
+2202729,PI,Cocal dos Alves,20,20,True,True
+2202737,PI,Coivaras,20,20,True,True
+2202752,PI,Colônia do Gurguéia,20,30,False,True
+2202901,PI,Corrente,20,20,True,True
+2203008,PI,Cristalândia do Piauí,20,20,True,True
+2203107,PI,Cristino Castro,20,30,False,True
+2203206,PI,Curimatá,20,30,False,True
+2203230,PI,Currais,20,20,True,True
+2203255,PI,Curralinhos,20,20,True,True
+2203305,PI,Demerval Lobão,20,20,True,True
+2203420,PI,Domingos Mourão,20,30,False,True
+2203503,PI,Elesbão Veloso,20,30,False,True
+2203602,PI,Eliseu Martins,20,30,False,True
+2203701,PI,Esperantina,20,20,True,True
+2203800,PI,Flores do Piauí,20,40,False,False
+2203909,PI,Floriano,20,30,False,True
+2204006,PI,Francinópolis,20,30,False,True
+2204105,PI,Francisco Ayres,20,20,True,True
+2204402,PI,Gilbués,20,20,True,True
+2204501,PI,Guadalupe,20,20,True,True
+2204550,PI,Guaribas,20,40,False,False
+2204600,PI,Hugo Napoleão,20,20,True,True
+2204659,PI,Ilha Grande,20,20,True,True
+2204709,PI,Inhuma,20,40,False,False
+2204808,PI,Ipiranga do Piauí,20,40,False,False
+2205102,PI,Itaueira,20,30,False,True
+2205250,PI,Jardim do Mulato,20,20,True,True
+2205276,PI,Jatobá do Piauí,20,20,True,True
+2205300,PI,Jerumenha,20,20,True,True
+2205409,PI,Joaquim Pires,20,20,True,True
+2205458,PI,Joca Marques,20,20,True,True
+2205508,PI,José de Freitas,20,20,True,True
+2205516,PI,Juazeiro do Piauí,20,30,False,True
+2205524,PI,Júlio Borges,20,30,False,True
+2205532,PI,Jurema,20,40,False,False
+2205540,PI,Lagoinha do Piauí,20,20,True,True
+2205557,PI,Lagoa Alegre,20,20,True,True
+2205573,PI,Lagoa de São Francisco,20,20,True,True
+2205581,PI,Lagoa do Piauí,20,20,True,True
+2205607,PI,Landri Sales,20,20,True,True
+2205706,PI,Luís Correia,20,20,True,True
+2205805,PI,Luzilândia,20,20,True,True
+2205854,PI,Madeiro,20,20,True,True
+2205904,PI,Manoel Emídio,20,20,True,True
+2206001,PI,Marcos Parente,20,20,True,True
+2206100,PI,Matias Olímpio,20,20,True,True
+2206209,PI,Miguel Alves,20,20,True,True
+2206308,PI,Miguel Leão,20,20,True,True
+2206357,PI,Milton Brandão,20,30,False,True
+2206407,PI,Monsenhor Gil,20,20,True,True
+2206605,PI,Monte Alegre do Piauí,20,20,True,True
+2206654,PI,Morro Cabeça no Tempo,20,30,False,True
+2206670,PI,Morro do Chapéu do Piauí,20,20,True,True
+2206696,PI,Murici dos Portelas,20,20,True,True
+2206704,PI,Nazaré do Piauí,20,30,False,True
+2206720,PI,Nazária,20,20,True,True
+2206753,PI,Nossa Senhora de Nazaré,20,20,True,True
+2206803,PI,Nossa Senhora dos Remédios,20,20,True,True
+2206902,PI,Novo Oriente do Piauí,20,40,False,False
+2206951,PI,Novo Santo Antônio,20,20,True,True
+2207009,PI,Oeiras,20,40,False,False
+2207108,PI,Olho D'Água do Piauí,20,20,True,True
+2207355,PI,Pajeú do Piauí,20,40,False,False
+2207405,PI,Palmeira do Piauí,20,20,True,True
+2207504,PI,Palmeirais,20,20,True,True
+2207603,PI,Parnaguá,20,20,True,True
+2207702,PI,Parnaíba,20,20,True,True
+2207751,PI,Passagem Franca do Piauí,20,20,True,True
+2207793,PI,Pau D'Arco do Piauí,20,20,True,True
+2207850,PI,Pavussu,20,40,False,False
+2207900,PI,Pedro II,20,30,False,True
+2208304,PI,Piracuruca,20,20,True,True
+2208403,PI,Piripiri,20,20,True,True
+2208502,PI,Porto,20,20,True,True
+2208551,PI,Porto Alegre do Piauí,20,20,True,True
+2208601,PI,Prata do Piauí,20,20,True,True
+2208700,PI,Redenção do Gurguéia,20,20,True,True
+2208809,PI,Regeneração,20,30,False,True
+2208858,PI,Riacho Frio,20,20,True,True
+2208874,PI,Ribeira do Piauí,20,40,False,False
+2208908,PI,Ribeiro Gonçalves,20,20,True,True
+2209005,PI,Rio Grande do Piauí,20,40,False,False
+2209153,PI,Santa Cruz dos Milagres,20,30,False,True
+2209203,PI,Santa Filomena,20,20,True,True
+2209302,PI,Santa Luz,20,30,False,True
+2209377,PI,Santa Rosa do Piauí,20,30,False,True
+2209450,PI,Santo Antônio dos Milagres,20,20,True,True
+2209609,PI,São Félix do Piauí,20,30,False,True
+2209708,PI,São Francisco do Piauí,20,40,False,False
+2209757,PI,São Gonçalo do Gurguéia,20,20,True,True
+2209807,PI,São Gonçalo do Piauí,20,20,True,True
+2209872,PI,São João da Fronteira,20,30,False,True
+2209906,PI,São João da Serra,20,30,False,True
+2209955,PI,São João da Varjota,20,40,False,False
+2209971,PI,São João do Arraial,20,20,True,True
+2210052,PI,São José do Divino,20,20,True,True
+2210102,PI,São José do Peixe,20,40,False,False
+2210383,PI,São Miguel da Baixa Grande,20,20,True,True
+2210409,PI,São Miguel do Tapuio,20,40,False,False
+2210508,PI,São Pedro do Piauí,20,20,True,True
+2210623,PI,Sebastião Barros,20,20,True,True
+2210631,PI,Sebastião Leal,20,20,True,True
+2210656,PI,Sigefredo Pacheco,20,20,True,True
+2210953,PI,Tamboril do Piauí,20,40,False,False
+2210979,PI,Tanque do Piauí,20,30,False,True
+2211001,PI,Teresina,20,20,True,True
+2211100,PI,União,20,20,True,True
+2211209,PI,Uruçuí,20,20,True,True
+2211308,PI,Valença do Piauí,20,40,False,False
+2211407,PI,Várzea Grande,20,30,False,True
+2300101,CE,Abaiara,20,30,False,True
+2300150,CE,Acarape,20,20,True,True
+2300200,CE,Acaraú,20,40,False,False
+2300309,CE,Acopiara,20,40,False,False
+2300507,CE,Alcântaras,20,40,False,False
+2300606,CE,Altaneira,20,30,False,True
+2300754,CE,Amontada,20,30,False,True
+2300903,CE,Apuiarés,20,40,False,False
+2301000,CE,Aquiraz,20,20,True,True
+2301109,CE,Aracati,20,40,False,False
+2301208,CE,Aracoiaba,20,30,False,True
+2301307,CE,Araripe,20,40,False,False
+2301406,CE,Aratuba,20,30,False,True
+2301604,CE,Assaré,20,40,False,False
+2301703,CE,Aurora,20,30,False,True
+2301802,CE,Baixio,20,40,False,False
+2301901,CE,Barbalha,20,30,False,True
+2301950,CE,Barreira,20,30,False,True
+2302008,CE,Barro,20,40,False,False
+2302057,CE,Barroquinha,20,30,False,True
+2302107,CE,Baturité,20,20,True,True
+2302206,CE,Beberibe,20,30,False,True
+2302305,CE,Bela Cruz,20,30,False,True
+2302503,CE,Brejo Santo,20,40,False,False
+2302602,CE,Camocim,20,30,False,True
+2302800,CE,Canindé,20,40,False,False
+2302909,CE,Capistrano,20,30,False,True
+2303006,CE,Caridade,20,30,False,True
+2303105,CE,Cariré,20,30,False,True
+2303204,CE,Caririaçu,20,30,False,True
+2303303,CE,Cariús,20,30,False,True
+2303402,CE,Carnaubal,20,30,False,True
+2303501,CE,Cascavel,20,20,True,True
+2303709,CE,Caucaia,20,20,True,True
+2303808,CE,Cedro,20,30,False,True
+2303907,CE,Chaval,20,30,False,True
+2303931,CE,Choró,20,40,False,False
+2303956,CE,Chorozinho,20,30,False,True
+2304004,CE,Coreaú,20,30,False,True
+2304202,CE,Crato,20,30,False,True
+2304236,CE,Croatá,20,40,False,False
+2304251,CE,Cruz,20,30,False,True
+2304269,CE,Deputado Irapuan Pinheiro,20,40,False,False
+2304277,CE,Ererê,20,40,False,False
+2304285,CE,Eusébio,20,20,True,True
+2304301,CE,Farias Brito,20,30,False,True
+2304350,CE,Forquilha,20,40,False,False
+2304400,CE,Fortaleza,20,20,True,True
+2304459,CE,Fortim,20,30,False,True
+2304509,CE,Frecheirinha,20,30,False,True
+2304657,CE,Graça,20,30,False,True
+2304707,CE,Granja,20,30,False,True
+2304806,CE,Granjeiro,20,30,False,True
+2304905,CE,Groairas,20,40,False,False
+2304954,CE,Guaiúba,20,20,True,True
+2305001,CE,Guaraciaba do Norte,20,30,False,True
+2305100,CE,Guaramiranga,20,20,True,True
+2305209,CE,Hidrolândia,20,40,False,False
+2305233,CE,Horizonte,20,20,True,True
+2305266,CE,Ibaretama,20,40,False,False
+2305308,CE,Ibiapina,20,30,False,True
+2305407,CE,Icó,20,40,False,False
+2305506,CE,Iguatu,20,30,False,True
+2305704,CE,Ipaumirim,20,40,False,False
+2305803,CE,Ipu,20,30,False,True
+2305902,CE,Ipueiras,20,40,False,False
+2306256,CE,Itaitinga,20,20,True,True
+2306306,CE,Itapajé,20,40,False,False
+2306405,CE,Itapipoca,20,30,False,True
+2306504,CE,Itapiúna,20,30,False,True
+2306553,CE,Itarema,20,30,False,True
+2306900,CE,Jaguaribe,20,40,False,False
+2307106,CE,Jardim,20,30,False,True
+2307205,CE,Jati,20,40,False,False
+2307254,CE,Jijoca de Jericoacoara,20,30,False,True
+2307304,CE,Juazeiro do Norte,20,30,False,True
+2307403,CE,Jucás,20,40,False,False
+2307502,CE,Lavras da Mangabeira,20,40,False,False
+2307650,CE,Maracanaú,20,20,True,True
+2307700,CE,Maranguape,20,20,True,True
+2307809,CE,Marco,20,30,False,True
+2307908,CE,Martinópole,20,30,False,True
+2308005,CE,Massapê,20,40,False,False
+2308104,CE,Mauriti,20,40,False,False
+2308203,CE,Meruoca,20,40,False,False
+2308302,CE,Milagres,20,30,False,True
+2308351,CE,Milhã,20,40,False,False
+2308377,CE,Miraíma,20,40,False,False
+2308401,CE,Missão Velha,20,30,False,True
+2308807,CE,Moraújo,20,30,False,True
+2308906,CE,Morrinhos,20,40,False,False
+2309003,CE,Mucambo,20,30,False,True
+2309102,CE,Mulungu,20,20,True,True
+2309201,CE,Nova Olinda,20,30,False,True
+2309458,CE,Ocara,20,30,False,True
+2309508,CE,Orós,20,40,False,False
+2309607,CE,Pacajus,20,20,True,True
+2309706,CE,Pacatuba,20,20,True,True
+2309805,CE,Pacoti,20,20,True,True
+2309904,CE,Pacujá,20,30,False,True
+2310001,CE,Palhano,20,40,False,False
+2310100,CE,Palmácia,20,20,True,True
+2310209,CE,Paracuru,20,20,True,True
+2310258,CE,Paraipaba,20,20,True,True
+2310407,CE,Paramoti,20,40,False,False
+2310605,CE,Penaforte,20,40,False,False
+2310704,CE,Pentecoste,20,30,False,True
+2310803,CE,Pereiro,20,40,False,False
+2310852,CE,Pindoretama,20,20,True,True
+2310902,CE,Piquet Carneiro,20,40,False,False
+2310951,CE,Pires Ferreira,20,30,False,True
+2311108,CE,Porteiras,20,30,False,True
+2311306,CE,Quixadá,20,40,False,False
+2311355,CE,Quixelô,20,40,False,False
+2311603,CE,Redenção,20,20,True,True
+2311702,CE,Reriutaba,20,30,False,True
+2312007,CE,Santana do Acaraú,20,40,False,False
+2312106,CE,Santana do Cariri,20,30,False,True
+2312304,CE,São Benedito,20,30,False,True
+2312403,CE,São Gonçalo do Amarante,20,20,True,True
+2312601,CE,São Luís do Curu,20,30,False,True
+2312700,CE,Senador Pompeu,20,40,False,False
+2312809,CE,Senador Sá,20,30,False,True
+2312908,CE,Sobral,20,40,False,False
+2313005,CE,Solonópole,20,40,False,False
+2313252,CE,Tarrafas,20,40,False,False
+2313401,CE,Tianguá,20,20,True,True
+2313500,CE,Trairi,20,20,True,True
+2313559,CE,Tururu,20,30,False,True
+2313609,CE,Ubajara,20,20,True,True
+2313708,CE,Umari,20,40,False,False
+2313757,CE,Umirim,20,30,False,True
+2313807,CE,Uruburetama,20,30,False,True
+2313906,CE,Uruoca,20,30,False,True
+2313955,CE,Varjota,20,30,False,True
+2314003,CE,Várzea Alegre,20,30,False,True
+2314102,CE,Viçosa do Ceará,20,30,False,True
+2400406,RN,Água Nova,20,40,False,False
+2401206,RN,Arês,20,20,True,True
+2401404,RN,Baía Formosa,20,20,True,True
+2401503,RN,Barcelona,20,40,False,False
+2401602,RN,Bento Fernandes,20,30,False,True
+2401701,RN,Bom Jesus,20,20,True,True
+2401800,RN,Brejinho,20,20,True,True
+2401859,RN,Caiçara do Norte,20,40,False,False
+2401909,RN,Caiçara do Rio do Vento,20,40,False,False
+2402204,RN,Canguaretama,20,20,True,True
+2402600,RN,Ceará-Mirim,20,20,True,True
+2402907,RN,Coronel João Pessoa,20,40,False,False
+2403202,RN,Doutor Severiano,20,40,False,False
+2403251,RN,Parnamirim,20,20,True,True
+2403301,RN,Encanto,20,40,False,False
+2403509,RN,Espírito Santo,20,20,True,True
+2403608,RN,Extremoz,20,20,True,True
+2403905,RN,Francisco Dantas,20,40,False,False
+2404101,RN,Galinhos,20,40,False,False
+2404200,RN,Goianinha,20,20,True,True
+2404507,RN,Guamaré,20,40,False,False
+2404606,RN,Ielmo Marinho,20,20,True,True
+2405108,RN,Jandaíra,20,40,False,False
+2405306,RN,Boa Saúde,20,20,True,True
+2405405,RN,Japi,20,40,False,False
+2405504,RN,Jardim de Angicos,20,40,False,False
+2405801,RN,João Câmara,20,30,False,True
+2406007,RN,José da Penha,20,40,False,False
+2406155,RN,Jundiá,20,20,True,True
+2406205,RN,Lagoa D'Anta,20,20,True,True
+2406304,RN,Lagoa de Pedras,20,20,True,True
+2406403,RN,Lagoa de Velhos,20,30,False,True
+2406601,RN,Lagoa Salgada,20,20,True,True
+2406700,RN,Lajes,20,40,False,False
+2406809,RN,Lajes Pintadas,20,40,False,False
+2407005,RN,Luís Gomes,20,40,False,False
+2407104,RN,Macaíba,20,20,True,True
+2407252,RN,Major Sales,20,40,False,False
+2407302,RN,Marcelino Vieira,20,40,False,False
+2407500,RN,Maxaranguape,20,20,True,True
+2407708,RN,Montanhas,20,20,True,True
+2407807,RN,Monte Alegre,20,20,True,True
+2407906,RN,Monte das Gameleiras,20,30,False,True
+2408102,RN,Natal,20,20,True,True
+2408201,RN,Nísia Floresta,20,20,True,True
+2408300,RN,Nova Cruz,20,20,True,True
+2408607,RN,Paraná,20,40,False,False
+2408805,RN,Parazinho,20,30,False,True
+2408953,RN,Rio do Fogo,20,20,True,True
+2409100,RN,Passa e Fica,20,20,True,True
+2409209,RN,Passagem,20,20,True,True
+2409332,RN,Santa Maria,20,30,False,True
+2409407,RN,Pau dos Ferros,20,40,False,False
+2409506,RN,Pedra Grande,20,30,False,True
+2409605,RN,Pedra Preta,20,40,False,False
+2409803,RN,Pedro Velho,20,20,True,True
+2410108,RN,Poço Branco,20,30,False,True
+2410306,RN,Serra Caiada,20,30,False,True
+2410405,RN,Pureza,20,20,True,True
+2410504,RN,Rafael Fernandes,20,40,False,False
+2410801,RN,Riacho de Santana,20,40,False,False
+2410900,RN,Riachuelo,20,30,False,True
+2411106,RN,Ruy Barbosa,20,40,False,False
+2411205,RN,Santa Cruz,20,40,False,False
+2411502,RN,Santo Antônio,20,20,True,True
+2411601,RN,São Bento do Norte,20,40,False,False
+2411700,RN,São Bento do Trairi,20,40,False,False
+2411908,RN,São Francisco do Oeste,20,40,False,False
+2412005,RN,São Gonçalo do Amarante,20,20,True,True
+2412203,RN,São José de Mipibu,20,20,True,True
+2412302,RN,São José do Campestre,20,30,False,True
+2412500,RN,São Miguel,20,40,False,False
+2412559,RN,São Miguel do Gostoso,20,30,False,True
+2412609,RN,São Paulo do Potengi,20,30,False,True
+2412708,RN,São Pedro,20,20,True,True
+2412906,RN,São Tomé,20,40,False,False
+2413102,RN,Senador Elói de Souza,20,20,True,True
+2413201,RN,Senador Georgino Avelino,20,20,True,True
+2413300,RN,Serra de São Bento,20,30,False,True
+2413508,RN,Serrinha,20,20,True,True
+2413706,RN,Sítio Novo,20,40,False,False
+2413904,RN,Taipu,20,20,True,True
+2414001,RN,Tangará,20,30,False,True
+2414100,RN,Tenente Ananias,20,40,False,False
+2414209,RN,Tibau do Sul,20,20,True,True
+2414407,RN,Touros,20,20,True,True
+2414704,RN,Várzea,20,20,True,True
+2414753,RN,Venha-Ver,20,40,False,False
+2414803,RN,Vera Cruz,20,20,True,True
+2415008,RN,Vila Flor,20,20,True,True
+2500205,PB,Aguiar,20,40,False,False
+2500304,PB,Alagoa Grande,20,20,True,True
+2500403,PB,Alagoa Nova,20,30,False,True
+2500502,PB,Alagoinha,20,20,True,True
+2500536,PB,Alcantil,20,30,False,True
+2500577,PB,Algodão de Jandaíra,20,30,False,True
+2500601,PB,Alhandra,20,20,True,True
+2500700,PB,São João do Rio do Peixe,20,40,False,False
+2500775,PB,Aparecida,20,40,False,False
+2500809,PB,Araçagi,20,20,True,True
+2500908,PB,Arara,20,20,True,True
+2501005,PB,Araruna,20,30,False,True
+2501104,PB,Areia,20,20,True,True
+2501203,PB,Areial,20,30,False,True
+2501302,PB,Aroeiras,20,20,True,True
+2501401,PB,Baía da Traição,20,20,True,True
+2501500,PB,Bananeiras,20,20,True,True
+2501575,PB,Barra de Santana,20,30,False,True
+2501609,PB,Barra de Santa Rosa,20,40,False,False
+2501708,PB,Barra de São Miguel,20,40,False,False
+2501807,PB,Bayeux,20,20,True,True
+2501906,PB,Belém,20,20,True,True
+2502052,PB,Bernardino Batista,20,40,False,False
+2502151,PB,Boa Vista,20,40,False,False
+2502201,PB,Bom Jesus,20,40,False,False
+2502409,PB,Bonito de Santa Fé,20,40,False,False
+2502508,PB,Boqueirão,20,40,False,False
+2502607,PB,Igaracy,20,40,False,False
+2502706,PB,Borborema,20,20,True,True
+2503001,PB,Caaporã,20,20,True,True
+2503100,PB,Cabaceiras,20,40,False,False
+2503209,PB,Cabedelo,20,20,True,True
+2503308,PB,Cachoeira dos Índios,20,40,False,False
+2503506,PB,Cacimba de Dentro,20,30,False,True
+2503605,PB,Caiçara,20,20,True,True
+2503704,PB,Cajazeiras,20,40,False,False
+2503803,PB,Caldas Brandão,20,20,True,True
+2504009,PB,Campina Grande,20,30,False,True
+2504033,PB,Capim,20,20,True,True
+2504074,PB,Caraúbas,20,40,False,False
+2504157,PB,Casserengue,20,30,False,True
+2504355,PB,Caturité,20,30,False,True
+2504405,PB,Conceição,20,40,False,False
+2504603,PB,Conde,20,20,True,True
+2504801,PB,Coremas,20,40,False,False
+2504900,PB,Cruz do Espírito Santo,20,20,True,True
+2505105,PB,Cuité,20,40,False,False
+2505204,PB,Cuitegi,20,20,True,True
+2505238,PB,Cuité de Mamanguape,20,20,True,True
+2505279,PB,Curral de Cima,20,20,True,True
+2505352,PB,Damião,20,40,False,False
+2505709,PB,Dona Inês,20,20,True,True
+2505808,PB,Duas Estradas,20,20,True,True
+2506004,PB,Esperança,20,30,False,True
+2506103,PB,Fagundes,20,30,False,True
+2506251,PB,Gado Bravo,20,30,False,True
+2506301,PB,Guarabira,20,20,True,True
+2506400,PB,Gurinhém,20,20,True,True
+2506806,PB,Ingá,20,20,True,True
+2506905,PB,Itabaiana,20,20,True,True
+2507002,PB,Itaporanga,20,40,False,False
+2507101,PB,Itapororoca,20,20,True,True
+2507200,PB,Itatuba,20,20,True,True
+2507309,PB,Jacaraú,20,20,True,True
+2507507,PB,João Pessoa,20,20,True,True
+2507606,PB,Juarez Távora,20,20,True,True
+2507903,PB,Juripiranga,20,20,True,True
+2508208,PB,Lagoa de Dentro,20,20,True,True
+2508307,PB,Lagoa Seca,20,30,False,True
+2508406,PB,Lastro,20,40,False,False
+2508554,PB,Logradouro,20,20,True,True
+2508604,PB,Lucena,20,20,True,True
+2508901,PB,Mamanguape,20,20,True,True
+2509057,PB,Marcação,20,20,True,True
+2509107,PB,Mari,20,20,True,True
+2509156,PB,Marizópolis,20,40,False,False
+2509206,PB,Massaranduba,20,30,False,True
+2509305,PB,Mataraca,20,20,True,True
+2509339,PB,Matinhas,20,30,False,True
+2509404,PB,Mogeiro,20,20,True,True
+2509503,PB,Montadas,20,30,False,True
+2509602,PB,Monte Horebe,20,40,False,False
+2509800,PB,Mulungu,20,20,True,True
+2509909,PB,Natuba,20,20,True,True
+2510006,PB,Nazarezinho,20,40,False,False
+2511202,PB,Pedras de Fogo,20,20,True,True
+2511509,PB,Pilar,20,20,True,True
+2511608,PB,Pilões,20,20,True,True
+2511707,PB,Pilõezinhos,20,20,True,True
+2511806,PB,Pirpirituba,20,20,True,True
+2511905,PB,Pitimbu,20,20,True,True
+2512002,PB,Pocinhos,20,40,False,False
+2512036,PB,Poço Dantas,20,40,False,False
+2512077,PB,Poço de José de Moura,20,40,False,False
+2512408,PB,Puxinanã,20,40,False,False
+2512507,PB,Queimadas,20,30,False,True
+2512705,PB,Remígio,20,30,False,True
+2512721,PB,Pedro Régis,20,20,True,True
+2512747,PB,Riachão,20,20,True,True
+2512754,PB,Riachão do Bacamarte,20,20,True,True
+2512762,PB,Riachão do Poço,20,20,True,True
+2512788,PB,Riacho de Santo Antônio,20,30,False,True
+2512903,PB,Rio Tinto,20,20,True,True
+2513109,PB,Salgado de São Félix,20,20,True,True
+2513158,PB,Santa Cecília,20,30,False,True
+2513307,PB,Santa Helena,20,40,False,False
+2513356,PB,Santa Inês,20,40,False,False
+2513653,PB,Joca Claudino,20,40,False,False
+2513703,PB,Santa Rita,20,20,True,True
+2514206,PB,São José da Lagoa Tapada,20,40,False,False
+2514305,PB,São José de Caiana,20,40,False,False
+2514453,PB,São José dos Ramos,20,20,True,True
+2514503,PB,São José de Piranhas,20,40,False,False
+2515005,PB,São Miguel de Taipu,20,20,True,True
+2515104,PB,São Sebastião de Lagoa de Roça,20,30,False,True
+2515302,PB,Sapé,20,20,True,True
+2515609,PB,Serra da Raiz,20,20,True,True
+2515807,PB,Serra Redonda,20,20,True,True
+2515906,PB,Serraria,20,20,True,True
+2515930,PB,Sertãozinho,20,20,True,True
+2515971,PB,Sobrado,20,20,True,True
+2516003,PB,Solânea,20,20,True,True
+2516201,PB,Sousa,20,40,False,False
+2516409,PB,Tacima,20,20,True,True
+2516805,PB,Triunfo,20,40,False,False
+2516904,PB,Uiraúna,20,40,False,False
+2517001,PB,Umbuzeiro,20,20,True,True
+2517209,PB,Vieirópolis,20,40,False,False
+2600054,PE,Abreu e Lima,20,20,True,True
+2600302,PE,Agrestina,20,20,True,True
+2600401,PE,Água Preta,20,20,True,True
+2600500,PE,Águas Belas,20,40,False,False
+2600609,PE,Alagoinha,20,40,False,False
+2600708,PE,Aliança,20,20,True,True
+2600807,PE,Altinho,20,20,True,True
+2600906,PE,Amaraji,20,20,True,True
+2601003,PE,Angelim,20,20,True,True
+2601052,PE,Araçoiaba,20,20,True,True
+2601201,PE,Arcoverde,20,40,False,False
+2601300,PE,Barra de Guabiraba,20,20,True,True
+2601409,PE,Barreiros,20,20,True,True
+2601508,PE,Belém de Maria,20,20,True,True
+2601706,PE,Belo Jardim,20,30,False,True
+2601904,PE,Bezerros,20,20,True,True
+2602100,PE,Bom Conselho,20,20,True,True
+2602209,PE,Bom Jardim,20,20,True,True
+2602308,PE,Bonito,20,20,True,True
+2602407,PE,Brejão,20,20,True,True
+2602605,PE,Brejo da Madre de Deus,20,30,False,True
+2602704,PE,Buenos Aires,20,20,True,True
+2602803,PE,Buíque,20,40,False,False
+2602902,PE,Cabo de Santo Agostinho,20,20,True,True
+2603108,PE,Cachoeirinha,20,30,False,True
+2603207,PE,Caetés,20,30,False,True
+2603306,PE,Calçado,20,20,True,True
+2603454,PE,Camaragibe,20,20,True,True
+2603504,PE,Camocim de São Félix,20,20,True,True
+2603603,PE,Camutanga,20,20,True,True
+2603702,PE,Canhotinho,20,20,True,True
+2603801,PE,Capoeiras,20,30,False,True
+2604007,PE,Carpina,20,20,True,True
+2604106,PE,Caruaru,20,20,True,True
+2604155,PE,Casinhas,20,30,False,True
+2604205,PE,Catende,20,20,True,True
+2604304,PE,Cedro,20,40,False,False
+2604403,PE,Chã de Alegria,20,20,True,True
+2604502,PE,Chã Grande,20,20,True,True
+2604601,PE,Condado,20,20,True,True
+2604700,PE,Correntes,20,20,True,True
+2604809,PE,Cortês,20,20,True,True
+2604908,PE,Cumaru,20,20,True,True
+2605004,PE,Cupira,20,20,True,True
+2605202,PE,Escada,20,20,True,True
+2605301,PE,Exu,20,30,False,True
+2605400,PE,Feira Nova,20,20,True,True
+2605509,PE,Ferreiros,20,20,True,True
+2605806,PE,Frei Miguelinho,20,30,False,True
+2605905,PE,Gameleira,20,20,True,True
+2606002,PE,Garanhuns,20,20,True,True
+2606101,PE,Glória do Goitá,20,20,True,True
+2606200,PE,Goiana,20,20,True,True
+2606408,PE,Gravatá,20,20,True,True
+2606507,PE,Iati,20,30,False,True
+2606705,PE,Ibirajuba,20,20,True,True
+2606804,PE,Igarassu,20,20,True,True
+2607208,PE,Ipojuca,20,20,True,True
+2607604,PE,Ilha de Itamaracá,20,20,True,True
+2607653,PE,Itambé,20,20,True,True
+2607752,PE,Itapissuma,20,20,True,True
+2607802,PE,Itaquitinga,20,20,True,True
+2607901,PE,Jaboatão dos Guararapes,20,20,True,True
+2607950,PE,Jaqueira,20,20,True,True
+2608008,PE,Jataúba,20,40,False,False
+2608107,PE,João Alfredo,20,20,True,True
+2608206,PE,Joaquim Nabuco,20,20,True,True
+2608255,PE,Jucati,20,30,False,True
+2608305,PE,Jupi,20,20,True,True
+2608404,PE,Jurema,20,20,True,True
+2608453,PE,Lagoa do Carro,20,20,True,True
+2608503,PE,Lagoa do Itaenga,20,20,True,True
+2608602,PE,Lagoa do Ouro,20,20,True,True
+2608701,PE,Lagoa dos Gatos,20,20,True,True
+2608800,PE,Lajedo,20,20,True,True
+2608909,PE,Limoeiro,20,20,True,True
+2609006,PE,Macaparana,20,20,True,True
+2609105,PE,Machados,20,20,True,True
+2609204,PE,Maraial,20,20,True,True
+2609402,PE,Moreno,20,20,True,True
+2609501,PE,Nazaré da Mata,20,20,True,True
+2609600,PE,Olinda,20,20,True,True
+2609709,PE,Orobó,20,20,True,True
+2610004,PE,Palmares,20,20,True,True
+2610103,PE,Palmeirina,20,20,True,True
+2610202,PE,Panelas,20,20,True,True
+2610301,PE,Paranatama,20,30,False,True
+2610509,PE,Passira,20,20,True,True
+2610608,PE,Paudalho,20,20,True,True
+2610707,PE,Paulista,20,20,True,True
+2610806,PE,Pedra,20,40,False,False
+2610905,PE,Pesqueira,20,30,False,True
+2611200,PE,Poção,20,40,False,False
+2611309,PE,Pombos,20,20,True,True
+2611408,PE,Primavera,20,20,True,True
+2611507,PE,Quipapá,20,20,True,True
+2611606,PE,Recife,20,20,True,True
+2611705,PE,Riacho das Almas,20,30,False,True
+2611804,PE,Ribeirão,20,20,True,True
+2611903,PE,Rio Formoso,20,20,True,True
+2612000,PE,Sairé,20,20,True,True
+2612109,PE,Salgadinho,20,20,True,True
+2612307,PE,Saloá,20,30,False,True
+2612406,PE,Sanharó,20,30,False,True
+2612505,PE,Santa Cruz do Capibaribe,20,40,False,False
+2612703,PE,Santa Maria do Cambucá,20,30,False,True
+2612901,PE,São Benedito do Sul,20,20,True,True
+2613008,PE,São Bento do Una,20,30,False,True
+2613107,PE,São Caitano,20,30,False,True
+2613206,PE,São João,20,20,True,True
+2613305,PE,São Joaquim do Monte,20,20,True,True
+2613404,PE,São José da Coroa Grande,20,20,True,True
+2613701,PE,São Lourenço da Mata,20,20,True,True
+2613800,PE,São Vicente Ferrer,20,20,True,True
+2614006,PE,Serrita,20,40,False,False
+2614204,PE,Sirinhaém,20,20,True,True
+2614303,PE,Moreilândia,20,30,False,True
+2614501,PE,Surubim,20,30,False,True
+2614709,PE,Tacaimbó,20,30,False,True
+2614857,PE,Tamandaré,20,20,True,True
+2615003,PE,Taquaritinga do Norte,20,30,False,True
+2615102,PE,Terezinha,20,30,False,True
+2615300,PE,Timbaúba,20,20,True,True
+2615409,PE,Toritama,20,30,False,True
+2615508,PE,Tracunhaém,20,20,True,True
+2616001,PE,Venturosa,20,40,False,False
+2616183,PE,Vertente do Lério,20,30,False,True
+2616209,PE,Vertentes,20,30,False,True
+2616308,PE,Vicência,20,20,True,True
+2616407,PE,Vitória de Santo Antão,20,20,True,True
+2616506,PE,Xexéu,20,20,True,True
+2700201,AL,Anadia,20,20,True,True
+2700300,AL,Arapiraca,20,20,True,True
+2700409,AL,Atalaia,20,20,True,True
+2700508,AL,Barra de Santo Antônio,20,20,True,True
+2700607,AL,Barra de São Miguel,20,20,True,True
+2700706,AL,Batalha,20,30,False,True
+2700805,AL,Belém,20,20,True,True
+2700904,AL,Belo Monte,20,30,False,True
+2701001,AL,Boca da Mata,20,20,True,True
+2701100,AL,Branquinha,20,20,True,True
+2701209,AL,Cacimbinhas,20,30,False,True
+2701308,AL,Cajueiro,20,20,True,True
+2701357,AL,Campestre,20,20,True,True
+2701407,AL,Campo Alegre,20,20,True,True
+2701506,AL,Campo Grande,20,20,True,True
+2701704,AL,Capela,20,20,True,True
+2701902,AL,Chã Preta,20,20,True,True
+2702009,AL,Coité do Nóia,20,20,True,True
+2702108,AL,Colônia Leopoldina,20,20,True,True
+2702207,AL,Coqueiro Seco,20,20,True,True
+2702306,AL,Coruripe,20,20,True,True
+2702355,AL,Craíbas,20,20,True,True
+2702504,AL,Dois Riachos,20,30,False,True
+2702553,AL,Estrela de Alagoas,20,20,True,True
+2702603,AL,Feira Grande,20,20,True,True
+2702702,AL,Feliz Deserto,20,20,True,True
+2702801,AL,Flexeiras,20,20,True,True
+2702900,AL,Girau do Ponciano,20,20,True,True
+2703007,AL,Ibateguara,20,20,True,True
+2703106,AL,Igaci,20,20,True,True
+2703205,AL,Igreja Nova,20,20,True,True
+2703403,AL,Jacaré dos Homens,20,40,False,False
+2703502,AL,Jacuípe,20,20,True,True
+2703601,AL,Japaratinga,20,20,True,True
+2703700,AL,Jaramataia,20,30,False,True
+2703759,AL,Jequiá da Praia,20,20,True,True
+2703809,AL,Joaquim Gomes,20,20,True,True
+2703908,AL,Jundiá,20,20,True,True
+2704005,AL,Junqueiro,20,20,True,True
+2704104,AL,Lagoa da Canoa,20,20,True,True
+2704203,AL,Limoeiro de Anadia,20,20,True,True
+2704302,AL,Maceió,20,20,True,True
+2704401,AL,Major Isidoro,20,30,False,True
+2704500,AL,Maragogi,20,20,True,True
+2704708,AL,Marechal Deodoro,20,20,True,True
+2704807,AL,Maribondo,20,20,True,True
+2704906,AL,Mar Vermelho,20,20,True,True
+2705101,AL,Matriz de Camaragibe,20,20,True,True
+2705200,AL,Messias,20,20,True,True
+2705309,AL,Minador do Negrão,20,30,False,True
+2705507,AL,Murici,20,20,True,True
+2705606,AL,Novo Lino,20,20,True,True
+2705705,AL,Olho D'Água das Flores,20,40,False,False
+2705903,AL,Olho D'Água Grande,20,20,True,True
+2706000,AL,Olivença,20,40,False,False
+2706307,AL,Palmeira dos Índios,20,20,True,True
+2706448,AL,Paripueira,20,20,True,True
+2706505,AL,Passo de Camaragibe,20,20,True,True
+2706604,AL,Paulo Jacinto,20,20,True,True
+2706703,AL,Penedo,20,20,True,True
+2706802,AL,Piaçabuçu,20,20,True,True
+2706901,AL,Pilar,20,20,True,True
+2707008,AL,Pindoba,20,20,True,True
+2707305,AL,Porto Calvo,20,20,True,True
+2707404,AL,Porto de Pedras,20,20,True,True
+2707503,AL,Porto Real do Colégio,20,20,True,True
+2707602,AL,Quebrangulo,20,20,True,True
+2707701,AL,Rio Largo,20,20,True,True
+2707800,AL,Roteiro,20,20,True,True
+2707909,AL,Santa Luzia do Norte,20,20,True,True
+2708006,AL,Santana do Ipanema,20,40,False,False
+2708105,AL,Santana do Mundaú,20,20,True,True
+2708204,AL,São Brás,20,20,True,True
+2708303,AL,São José da Laje,20,20,True,True
+2708501,AL,São Luís do Quitunde,20,20,True,True
+2708600,AL,São Miguel dos Campos,20,20,True,True
+2708709,AL,São Miguel dos Milagres,20,20,True,True
+2708808,AL,São Sebastião,20,20,True,True
+2708907,AL,Satuba,20,20,True,True
+2709004,AL,Tanque D'Arca,20,20,True,True
+2709103,AL,Taquarana,20,20,True,True
+2709152,AL,Teotônio Vilela,20,20,True,True
+2709202,AL,Traipu,20,20,True,True
+2709301,AL,União dos Palmares,20,20,True,True
+2709400,AL,Viçosa,20,20,True,True
+2800100,SE,Amparo de São Francisco,20,20,True,True
+2800209,SE,Aquidabã,20,20,True,True
+2800308,SE,Aracaju,20,20,True,True
+2800407,SE,Arauá,20,20,True,True
+2800506,SE,Areia Branca,20,20,True,True
+2800605,SE,Barra dos Coqueiros,20,20,True,True
+2800670,SE,Boquim,20,20,True,True
+2800704,SE,Brejo Grande,20,20,True,True
+2801009,SE,Campo do Brito,20,20,True,True
+2801108,SE,Canhoba,20,20,True,True
+2801306,SE,Capela,20,20,True,True
+2801405,SE,Carira,20,40,False,False
+2801504,SE,Carmópolis,20,20,True,True
+2801603,SE,Cedro de São João,20,20,True,True
+2801702,SE,Cristinápolis,20,20,True,True
+2801900,SE,Cumbe,20,20,True,True
+2802007,SE,Divina Pastora,20,20,True,True
+2802106,SE,Estância,20,20,True,True
+2802205,SE,Feira Nova,20,20,True,True
+2802304,SE,Frei Paulo,20,20,True,True
+2802403,SE,Gararu,20,30,False,True
+2802502,SE,General Maynard,20,20,True,True
+2802601,SE,Gracho Cardoso,20,20,True,True
+2802700,SE,Ilha das Flores,20,20,True,True
+2802809,SE,Indiaroba,20,20,True,True
+2802908,SE,Itabaiana,20,20,True,True
+2803005,SE,Itabaianinha,20,20,True,True
+2803104,SE,Itabi,20,20,True,True
+2803203,SE,Itaporanga D'Ajuda,20,20,True,True
+2803302,SE,Japaratuba,20,20,True,True
+2803401,SE,Japoatã,20,20,True,True
+2803500,SE,Lagarto,20,20,True,True
+2803609,SE,Laranjeiras,20,20,True,True
+2803708,SE,Macambira,20,20,True,True
+2803807,SE,Malhada dos Bois,20,20,True,True
+2803906,SE,Malhador,20,20,True,True
+2804003,SE,Maruim,20,20,True,True
+2804102,SE,Moita Bonita,20,20,True,True
+2804201,SE,Monte Alegre de Sergipe,20,40,False,False
+2804300,SE,Muribeca,20,20,True,True
+2804409,SE,Neópolis,20,20,True,True
+2804458,SE,Nossa Senhora Aparecida,20,20,True,True
+2804508,SE,Nossa Senhora da Glória,20,30,False,True
+2804607,SE,Nossa Senhora das Dores,20,20,True,True
+2804706,SE,Nossa Senhora de Lourdes,20,20,True,True
+2804805,SE,Nossa Senhora do Socorro,20,20,True,True
+2804904,SE,Pacatuba,20,20,True,True
+2805000,SE,Pedra Mole,20,30,False,True
+2805109,SE,Pedrinhas,20,20,True,True
+2805208,SE,Pinhão,20,30,False,True
+2805307,SE,Pirambu,20,20,True,True
+2805505,SE,Poço Verde,20,40,False,False
+2805604,SE,Porto da Folha,20,30,False,True
+2805703,SE,Propriá,20,20,True,True
+2805802,SE,Riachão do Dantas,20,20,True,True
+2805901,SE,Riachuelo,20,20,True,True
+2806008,SE,Ribeirópolis,20,20,True,True
+2806107,SE,Rosário do Catete,20,20,True,True
+2806206,SE,Salgado,20,20,True,True
+2806305,SE,Santa Luzia do Itanhy,20,20,True,True
+2806404,SE,Santana do São Francisco,20,20,True,True
+2806503,SE,Santa Rosa de Lima,20,20,True,True
+2806602,SE,Santo Amaro das Brotas,20,20,True,True
+2806701,SE,São Cristóvão,20,20,True,True
+2806800,SE,São Domingos,20,20,True,True
+2806909,SE,São Francisco,20,20,True,True
+2807006,SE,São Miguel do Aleixo,20,20,True,True
+2807105,SE,Simão Dias,20,20,True,True
+2807204,SE,Siriri,20,20,True,True
+2807303,SE,Telha,20,20,True,True
+2807402,SE,Tobias Barreto,20,20,True,True
+2807501,SE,Tomar do Geru,20,20,True,True
+2807600,SE,Umbaúba,20,20,True,True
+2900108,BA,Abaíra,20,20,True,True
+2900306,BA,Acajutiba,20,20,True,True
+2900355,BA,Adustina,20,40,False,False
+2900405,BA,Água Fria,20,20,True,True
+2900504,BA,Érico Cardoso,20,20,True,True
+2900603,BA,Aiquara,20,20,True,True
+2900702,BA,Alagoinhas,20,20,True,True
+2900801,BA,Alcobaça,20,30,False,True
+2900900,BA,Almadina,20,20,True,True
+2901007,BA,Amargosa,20,30,False,True
+2901106,BA,Amélia Rodrigues,20,20,True,True
+2901304,BA,Andaraí,20,30,False,True
+2901403,BA,Angical,20,20,True,True
+2901502,BA,Anguera,20,40,False,False
+2901700,BA,Antônio Cardoso,20,20,True,True
+2901908,BA,Aporá,20,20,True,True
+2901957,BA,Apuarema,20,20,True,True
+2902054,BA,Araçás,20,20,True,True
+2902203,BA,Aramari,20,20,True,True
+2902252,BA,Arataca,20,20,True,True
+2902302,BA,Aratuípe,20,20,True,True
+2902401,BA,Aurelino Leal,20,20,True,True
+2902500,BA,Baianópolis,20,20,True,True
+2902708,BA,Barra,20,40,False,False
+2902807,BA,Barra da Estiva,20,30,False,True
+2902906,BA,Barra do Choça,20,20,True,True
+2903102,BA,Barra do Rocha,20,20,True,True
+2903201,BA,Barreiras,20,20,True,True
+2903300,BA,Barro Preto,20,20,True,True
+2903409,BA,Belmonte,20,20,True,True
+2903508,BA,Belo Campo,20,40,False,False
+2903607,BA,Biritinga,20,40,False,False
+2903706,BA,Boa Nova,20,20,True,True
+2903904,BA,Bom Jesus da Lapa,20,40,False,False
+2903953,BA,Bom Jesus da Serra,20,40,False,False
+2904001,BA,Boninal,20,20,True,True
+2904050,BA,Bonito,20,40,False,False
+2904100,BA,Boquira,20,30,False,True
+2904209,BA,Botuporã,20,30,False,True
+2904308,BA,Brejões,20,40,False,False
+2904407,BA,Brejolândia,20,30,False,True
+2904605,BA,Brumado,20,40,False,False
+2904704,BA,Buerarema,20,20,True,True
+2904753,BA,Buritirama,20,40,False,False
+2904803,BA,Caatiba,20,20,True,True
+2904852,BA,Cabaceiras do Paraguaçu,20,20,True,True
+2904902,BA,Cachoeira,20,20,True,True
+2905008,BA,Caculé,20,40,False,False
+2905206,BA,Caetité,20,20,True,True
+2905404,BA,Cairu,20,20,True,True
+2905602,BA,Camacan,20,20,True,True
+2905701,BA,Camaçari,20,20,True,True
+2905800,BA,Camamu,20,20,True,True
+2905909,BA,Campo Alegre de Lourdes,20,40,False,False
+2906105,BA,Canápolis,20,30,False,True
+2906303,BA,Canavieiras,20,20,True,True
+2906501,BA,Candeias,20,20,True,True
+2906600,BA,Candiba,20,40,False,False
+2906709,BA,Cândido Sales,20,30,False,True
+2906907,BA,Caravelas,20,30,False,True
+2907004,BA,Cardeal da Silva,20,20,True,True
+2907103,BA,Carinhanha,20,30,False,True
+2907301,BA,Castro Alves,20,30,False,True
+2907400,BA,Catolândia,20,20,True,True
+2907509,BA,Catu,20,20,True,True
+2907558,BA,Caturama,20,20,True,True
+2908002,BA,Coaraci,20,20,True,True
+2908101,BA,Cocos,20,20,True,True
+2908200,BA,Conceição da Feira,20,20,True,True
+2908309,BA,Conceição do Almeida,20,20,True,True
+2908507,BA,Conceição do Jacuípe,20,20,True,True
+2908606,BA,Conde,20,20,True,True
+2908903,BA,Coração de Maria,20,20,True,True
+2909109,BA,Coribe,20,30,False,True
+2909307,BA,Correntina,20,20,True,True
+2909406,BA,Cotegipe,20,30,False,True
+2909505,BA,Cravolândia,20,20,True,True
+2909604,BA,Crisópolis,20,20,True,True
+2909703,BA,Cristópolis,20,20,True,True
+2909802,BA,Cruz das Almas,20,20,True,True
+2910008,BA,Dário Meira,20,20,True,True
+2910057,BA,Dias D'Ávila,20,20,True,True
+2910107,BA,Dom Basílio,20,20,True,True
+2910206,BA,Dom Macedo Costa,20,20,True,True
+2910305,BA,Elísio Medrado,20,40,False,False
+2910404,BA,Encruzilhada,20,20,True,True
+2910503,BA,Entre Rios,20,20,True,True
+2910602,BA,Esplanada,20,20,True,True
+2910727,BA,Eunápolis,20,30,False,True
+2910776,BA,Feira da Mata,20,30,False,True
+2910800,BA,Feira de Santana,20,20,True,True
+2910909,BA,Firmino Alves,20,20,True,True
+2911006,BA,Floresta Azul,20,20,True,True
+2911105,BA,Formosa do Rio Preto,20,20,True,True
+2911204,BA,Gandu,20,20,True,True
+2911501,BA,Gongogi,20,20,True,True
+2911600,BA,Governador Mangabeira,20,20,True,True
+2911709,BA,Guanambi,20,30,False,True
+2911808,BA,Guaratinga,20,30,False,True
+2912004,BA,Ibiassucê,20,40,False,False
+2912103,BA,Ibicaraí,20,20,True,True
+2912202,BA,Ibicoara,20,20,True,True
+2912301,BA,Ibicuí,20,20,True,True
+2912509,BA,Ibipitanga,20,20,True,True
+2912707,BA,Ibirapitanga,20,20,True,True
+2912806,BA,Ibirapuã,20,30,False,True
+2912905,BA,Ibirataia,20,20,True,True
+2913002,BA,Ibitiara,20,30,False,True
+2913408,BA,Igaporã,20,30,False,True
+2913457,BA,Igrapiúna,20,20,True,True
+2913507,BA,Iguaí,20,20,True,True
+2913606,BA,Ilhéus,20,20,True,True
+2913705,BA,Inhambupe,20,20,True,True
+2913903,BA,Ipiaú,20,20,True,True
+2914208,BA,Irajuba,20,40,False,False
+2914406,BA,Iraquara,20,40,False,False
+2914505,BA,Irará,20,20,True,True
+2914653,BA,Itabela,20,30,False,True
+2914802,BA,Itabuna,20,20,True,True
+2914901,BA,Itacaré,20,20,True,True
+2915106,BA,Itagi,20,20,True,True
+2915205,BA,Itagibá,20,20,True,True
+2915304,BA,Itagimirim,20,30,False,True
+2915403,BA,Itaju do Colônia,20,20,True,True
+2915502,BA,Itajuípe,20,20,True,True
+2915601,BA,Itamaraju,20,30,False,True
+2915700,BA,Itamari,20,20,True,True
+2915809,BA,Itambé,20,20,True,True
+2915908,BA,Itanagra,20,20,True,True
+2916005,BA,Itanhém,20,20,True,True
+2916104,BA,Itaparica,20,20,True,True
+2916203,BA,Itapé,20,20,True,True
+2916302,BA,Itapebi,20,20,True,True
+2916401,BA,Itapetinga,20,20,True,True
+2916500,BA,Itapicuru,20,20,True,True
+2916609,BA,Itapitanga,20,20,True,True
+2916708,BA,Itaquara,20,30,False,True
+2916807,BA,Itarantim,20,20,True,True
+2916906,BA,Itiruçu,20,30,False,True
+2917102,BA,Itororó,20,20,True,True
+2917201,BA,Ituaçu,20,30,False,True
+2917300,BA,Ituberá,20,20,True,True
+2917359,BA,Jaborandi,20,20,True,True
+2917607,BA,Jaguaquara,20,20,True,True
+2917805,BA,Jaguaripe,20,20,True,True
+2917904,BA,Jandaíra,20,20,True,True
+2918001,BA,Jequié,20,20,True,True
+2918209,BA,Jiquiriçá,20,20,True,True
+2918308,BA,Jitaúna,20,20,True,True
+2918456,BA,Jucuruçu,20,30,False,True
+2918555,BA,Jussari,20,20,True,True
+2918605,BA,Jussiape,20,20,True,True
+2918704,BA,Lafaiete Coutinho,20,30,False,True
+2918753,BA,Lagoa Real,20,30,False,True
+2918803,BA,Laje,20,20,True,True
+2918902,BA,Lajedão,20,30,False,True
+2919058,BA,Lajedo do Tabocal,20,40,False,False
+2919207,BA,Lauro de Freitas,20,20,True,True
+2919306,BA,Lençóis,20,40,False,False
+2919405,BA,Licínio de Almeida,20,40,False,False
+2919504,BA,Livramento de Nossa Senhora,20,20,True,True
+2919553,BA,Luís Eduardo Magalhães,20,20,True,True
+2919702,BA,Macarani,20,20,True,True
+2919801,BA,Macaúbas,20,20,True,True
+2919926,BA,Madre de Deus,20,20,True,True
+2920007,BA,Maiquinique,20,20,True,True
+2920205,BA,Malhada,20,40,False,False
+2920403,BA,Manoel Vitorino,20,30,False,True
+2920452,BA,Mansidão,20,30,False,True
+2920601,BA,Maragogipe,20,20,True,True
+2920700,BA,Maraú,20,20,True,True
+2920908,BA,Mascote,20,20,True,True
+2921005,BA,Mata de São João,20,20,True,True
+2921054,BA,Matina,20,30,False,True
+2921104,BA,Medeiros Neto,20,30,False,True
+2921450,BA,Mirante,20,40,False,False
+2921906,BA,Mucugê,20,20,True,True
+2922003,BA,Mucuri,20,30,False,True
+2922052,BA,Mulungu do Morro,20,40,False,False
+2922201,BA,Muniz Ferreira,20,20,True,True
+2922250,BA,Muquém do São Francisco,20,40,False,False
+2922300,BA,Muritiba,20,20,True,True
+2922409,BA,Mutuípe,20,20,True,True
+2922508,BA,Nazaré,20,20,True,True
+2922607,BA,Nilo Peçanha,20,20,True,True
+2922706,BA,Nova Canaã,20,20,True,True
+2922755,BA,Nova Ibiá,20,20,True,True
+2922904,BA,Nova Soure,20,40,False,False
+2923001,BA,Nova Viçosa,20,30,False,True
+2923035,BA,Novo Horizonte,20,20,True,True
+2923100,BA,Olindina,20,20,True,True
+2923308,BA,Ouriçangas,20,20,True,True
+2923506,BA,Palmeiras,20,30,False,True
+2923605,BA,Paramirim,20,20,True,True
+2923704,BA,Paratinga,20,40,False,False
+2923803,BA,Paripiranga,20,40,False,False
+2923902,BA,Pau Brasil,20,20,True,True
+2924108,BA,Pedrão,20,20,True,True
+2924306,BA,Piatã,20,20,True,True
+2924405,BA,Pilão Arcado,20,40,False,False
+2924504,BA,Pindaí,20,40,False,False
+2924678,BA,Piraí do Norte,20,20,True,True
+2925006,BA,Planalto,20,20,True,True
+2925105,BA,Poções,20,20,True,True
+2925204,BA,Pojuca,20,20,True,True
+2925303,BA,Porto Seguro,20,20,True,True
+2925402,BA,Potiraguá,20,20,True,True
+2925501,BA,Prado,20,30,False,True
+2925758,BA,Presidente Tancredo Neves,20,20,True,True
+2926202,BA,Riachão das Neves,20,20,True,True
+2926400,BA,Riacho de Santana,20,30,False,True
+2926509,BA,Ribeira do Amparo,20,40,False,False
+2926657,BA,Ribeirão do Largo,20,20,True,True
+2926707,BA,Rio de Contas,20,20,True,True
+2926806,BA,Rio do Antônio,20,40,False,False
+2926905,BA,Rio do Pires,20,20,True,True
+2927002,BA,Rio Real,20,20,True,True
+2927309,BA,Salinas da Margarida,20,20,True,True
+2927408,BA,Salvador,20,20,True,True
+2927507,BA,Santa Bárbara,20,40,False,False
+2927705,BA,Santa Cruz Cabrália,20,20,True,True
+2927804,BA,Santa Cruz da Vitória,20,20,True,True
+2927903,BA,Santa Inês,20,30,False,True
+2928059,BA,Santa Luzia,20,20,True,True
+2928109,BA,Santa Maria da Vitória,20,20,True,True
+2928208,BA,Santana,20,30,False,True
+2928307,BA,Santanópolis,20,20,True,True
+2928406,BA,Santa Rita de Cássia,20,30,False,True
+2928604,BA,Santo Amaro,20,20,True,True
+2928703,BA,Santo Antônio de Jesus,20,20,True,True
+2928802,BA,Santo Estêvão,20,30,False,True
+2928901,BA,São Desidério,20,20,True,True
+2929008,BA,São Félix,20,20,True,True
+2929057,BA,São Félix do Coribe,20,30,False,True
+2929107,BA,São Felipe,20,20,True,True
+2929206,BA,São Francisco do Conde,20,20,True,True
+2929305,BA,São Gonçalo dos Campos,20,20,True,True
+2929354,BA,São José da Vitória,20,20,True,True
+2929404,BA,São Miguel das Matas,20,20,True,True
+2929503,BA,São Sebastião do Passé,20,20,True,True
+2929602,BA,Sapeaçu,20,20,True,True
+2929701,BA,Sátiro Dias,20,20,True,True
+2929750,BA,Saubara,20,20,True,True
+2929909,BA,Seabra,20,30,False,True
+2930154,BA,Serra do Ramalho,20,30,False,True
+2930303,BA,Serra Dourada,20,30,False,True
+2930709,BA,Simões Filho,20,20,True,True
+2930758,BA,Sítio do Mato,20,40,False,False
+2930808,BA,Souto Soares,20,40,False,False
+2930907,BA,Tabocas do Brejo Velho,20,20,True,True
+2931053,BA,Tanque Novo,20,30,False,True
+2931202,BA,Taperoá,20,20,True,True
+2931350,BA,Teixeira de Freitas,20,30,False,True
+2931400,BA,Teodoro Sampaio,20,20,True,True
+2931608,BA,Teolândia,20,20,True,True
+2931707,BA,Terra Nova,20,20,True,True
+2932101,BA,Ubaíra,20,20,True,True
+2932200,BA,Ubaitaba,20,20,True,True
+2932309,BA,Ubatã,20,20,True,True
+2932507,BA,Una,20,20,True,True
+2932705,BA,Uruçuca,20,20,True,True
+2932903,BA,Valença,20,20,True,True
+2933174,BA,Varzedo,20,20,True,True
+2933208,BA,Vera Cruz,20,20,True,True
+2933257,BA,Vereda,20,30,False,True
+2933307,BA,Vitória da Conquista,20,20,True,True
+2933455,BA,Wanderley,20,30,False,True
+2933505,BA,Wenceslau Guimarães,20,20,True,True
+3100104,MG,Abadia dos Dourados,20,20,True,True
+3100203,MG,Abaeté,20,20,True,True
+3100302,MG,Abre Campo,20,20,True,True
+3100401,MG,Acaiaca,20,20,True,True
+3100500,MG,Açucena,20,20,True,True
+3100609,MG,Água Boa,20,20,True,True
+3100708,MG,Água Comprida,20,20,True,True
+3100807,MG,Aguanil,20,20,True,True
+3100906,MG,Águas Formosas,20,20,True,True
+3101003,MG,Águas Vermelhas,20,40,False,False
+3101102,MG,Aimorés,20,30,False,True
+3101201,MG,Aiuruoca,20,20,True,True
+3101300,MG,Alagoa,20,20,True,True
+3101508,MG,Além Paraíba,20,20,True,True
+3101607,MG,Alfenas,20,20,True,True
+3101631,MG,Alfredo Vasconcelos,20,20,True,True
+3101706,MG,Almenara,20,20,True,True
+3101805,MG,Alpercata,20,20,True,True
+3101904,MG,Alpinópolis,20,20,True,True
+3102001,MG,Alterosa,20,20,True,True
+3102050,MG,Alto Caparaó,20,20,True,True
+3102100,MG,Alto Rio Doce,20,20,True,True
+3102209,MG,Alvarenga,20,20,True,True
+3102308,MG,Alvinópolis,20,20,True,True
+3102407,MG,Alvorada de Minas,20,20,True,True
+3102506,MG,Amparo do Serra,20,20,True,True
+3102605,MG,Andradas,20,40,False,False
+3102704,MG,Cachoeira de Pajeú,20,40,False,False
+3102803,MG,Andrelândia,20,20,True,True
+3102852,MG,Angelândia,20,20,True,True
+3102902,MG,Antônio Carlos,20,20,True,True
+3103009,MG,Antônio Dias,20,20,True,True
+3103108,MG,Antônio Prado de Minas,20,20,True,True
+3103207,MG,Araçaí,20,20,True,True
+3103306,MG,Aracitaba,20,20,True,True
+3103405,MG,Araçuaí,20,30,False,True
+3103504,MG,Araguari,20,20,True,True
+3103603,MG,Arantina,20,20,True,True
+3103702,MG,Araponga,20,20,True,True
+3103751,MG,Araporã,20,20,True,True
+3103801,MG,Arapuá,20,20,True,True
+3103900,MG,Araújos,20,20,True,True
+3104007,MG,Araxá,20,20,True,True
+3104106,MG,Arceburgo,20,20,True,True
+3104205,MG,Arcos,20,20,True,True
+3104304,MG,Areado,20,20,True,True
+3104403,MG,Argirita,20,20,True,True
+3104452,MG,Aricanduva,20,20,True,True
+3104502,MG,Arinos,20,20,True,True
+3104601,MG,Astolfo Dutra,20,20,True,True
+3104700,MG,Ataléia,20,30,False,True
+3104809,MG,Augusto de Lima,20,20,True,True
+3104908,MG,Baependi,20,20,True,True
+3105004,MG,Baldim,20,20,True,True
+3105103,MG,Bambuí,20,20,True,True
+3105202,MG,Bandeira,20,20,True,True
+3105301,MG,Bandeira do Sul,20,40,False,False
+3105400,MG,Barão de Cocais,20,20,True,True
+3105509,MG,Barão de Monte Alto,20,20,True,True
+3105608,MG,Barbacena,20,20,True,True
+3105707,MG,Barra Longa,20,20,True,True
+3105905,MG,Barroso,20,20,True,True
+3106002,MG,Bela Vista de Minas,20,20,True,True
+3106101,MG,Belmiro Braga,20,20,True,True
+3106200,MG,Belo Horizonte,20,20,True,True
+3106309,MG,Belo Oriente,20,20,True,True
+3106408,MG,Belo Vale,20,20,True,True
+3106507,MG,Berilo,20,30,False,True
+3106606,MG,Bertópolis,20,30,False,True
+3106655,MG,Berizal,20,40,False,False
+3106705,MG,Betim,20,20,True,True
+3106804,MG,Bias Fortes,20,20,True,True
+3106903,MG,Bicas,20,20,True,True
+3107000,MG,Biquinhas,20,20,True,True
+3107109,MG,Boa Esperança,20,20,True,True
+3107208,MG,Bocaina de Minas,20,20,True,True
+3107307,MG,Bocaiúva,20,20,True,True
+3107406,MG,Bom Despacho,20,20,True,True
+3107505,MG,Bom Jardim de Minas,20,20,True,True
+3107604,MG,Bom Jesus da Penha,20,20,True,True
+3107703,MG,Bom Jesus do Amparo,20,20,True,True
+3107802,MG,Bom Jesus do Galho,20,20,True,True
+3108008,MG,Bom Sucesso,20,20,True,True
+3108107,MG,Bonfim,20,20,True,True
+3108206,MG,Bonfinópolis de Minas,20,20,True,True
+3108255,MG,Bonito de Minas,20,20,True,True
+3108305,MG,Borda da Mata,20,30,False,True
+3108404,MG,Botelhos,20,30,False,True
+3108503,MG,Botumirim,20,20,True,True
+3108552,MG,Brasilândia de Minas,20,20,True,True
+3108602,MG,Brasília de Minas,20,20,True,True
+3108701,MG,Brás Pires,20,20,True,True
+3108800,MG,Braúnas,20,20,True,True
+3109006,MG,Brumadinho,20,20,True,True
+3109105,MG,Bueno Brandão,20,40,False,False
+3109204,MG,Buenópolis,20,20,True,True
+3109253,MG,Bugre,20,20,True,True
+3109303,MG,Buritis,20,20,True,True
+3109402,MG,Buritizeiro,20,20,True,True
+3109451,MG,Cabeceira Grande,20,20,True,True
+3109501,MG,Cabo Verde,20,20,True,True
+3109600,MG,Cachoeira da Prata,20,20,True,True
+3109808,MG,Cachoeira Dourada,20,20,True,True
+3109907,MG,Caetanópolis,20,20,True,True
+3110004,MG,Caeté,20,20,True,True
+3110103,MG,Caiana,20,20,True,True
+3110202,MG,Cajuri,20,20,True,True
+3110400,MG,Camacho,20,20,True,True
+3110608,MG,Cambuí,20,20,True,True
+3110707,MG,Cambuquira,20,30,False,True
+3110806,MG,Campanário,20,20,True,True
+3110905,MG,Campanha,20,30,False,True
+3111002,MG,Campestre,20,30,False,True
+3111101,MG,Campina Verde,20,20,True,True
+3111150,MG,Campo Azul,20,20,True,True
+3111200,MG,Campo Belo,20,20,True,True
+3111309,MG,Campo do Meio,20,20,True,True
+3111408,MG,Campo Florido,20,20,True,True
+3111507,MG,Campos Altos,20,20,True,True
+3111606,MG,Campos Gerais,20,20,True,True
+3111705,MG,Canaã,20,20,True,True
+3111804,MG,Canápolis,20,20,True,True
+3111903,MG,Cana Verde,20,20,True,True
+3112000,MG,Candeias,20,20,True,True
+3112059,MG,Cantagalo,20,20,True,True
+3112109,MG,Caparaó,20,20,True,True
+3112208,MG,Capela Nova,20,20,True,True
+3112307,MG,Capelinha,20,20,True,True
+3112406,MG,Capetinga,20,20,True,True
+3112505,MG,Capim Branco,20,20,True,True
+3112604,MG,Capinópolis,20,20,True,True
+3112653,MG,Capitão Andrade,20,20,True,True
+3112703,MG,Capitão Enéas,20,20,True,True
+3112802,MG,Capitólio,20,20,True,True
+3112901,MG,Caputira,20,20,True,True
+3113008,MG,Caraí,20,20,True,True
+3113107,MG,Caranaíba,20,20,True,True
+3113206,MG,Carandaí,20,20,True,True
+3113305,MG,Carangola,20,20,True,True
+3113404,MG,Caratinga,20,20,True,True
+3113503,MG,Carbonita,20,20,True,True
+3113602,MG,Careaçu,20,30,False,True
+3113701,MG,Carlos Chagas,20,30,False,True
+3113800,MG,Carmésia,20,20,True,True
+3113909,MG,Carmo da Cachoeira,20,20,True,True
+3114006,MG,Carmo da Mata,20,20,True,True
+3114105,MG,Carmo de Minas,20,20,True,True
+3114204,MG,Carmo do Cajuru,20,20,True,True
+3114303,MG,Carmo do Paranaíba,20,20,True,True
+3114402,MG,Carmo do Rio Claro,20,20,True,True
+3114501,MG,Carmópolis de Minas,20,20,True,True
+3114550,MG,Carneirinho,20,20,True,True
+3114600,MG,Carrancas,20,20,True,True
+3114709,MG,Carvalhópolis,20,20,True,True
+3114808,MG,Carvalhos,20,20,True,True
+3114907,MG,Casa Grande,20,20,True,True
+3115003,MG,Cascalho Rico,20,20,True,True
+3115102,MG,Cássia,20,20,True,True
+3115201,MG,Conceição da Barra de Minas,20,20,True,True
+3115300,MG,Cataguases,20,20,True,True
+3115359,MG,Catas Altas,20,20,True,True
+3115409,MG,Catas Altas da Noruega,20,20,True,True
+3115458,MG,Catuji,20,20,True,True
+3115508,MG,Caxambu,20,20,True,True
+3115607,MG,Cedro do Abaeté,20,20,True,True
+3115706,MG,Central de Minas,20,30,False,True
+3115805,MG,Centralina,20,20,True,True
+3115904,MG,Chácara,20,20,True,True
+3116001,MG,Chalé,20,20,True,True
+3116100,MG,Chapada do Norte,20,20,True,True
+3116159,MG,Chapada Gaúcha,20,20,True,True
+3116209,MG,Chiador,20,20,True,True
+3116308,MG,Cipotânea,20,20,True,True
+3116407,MG,Claraval,20,20,True,True
+3116506,MG,Claro dos Poções,20,20,True,True
+3116605,MG,Cláudio,20,20,True,True
+3116704,MG,Coimbra,20,20,True,True
+3116803,MG,Coluna,20,20,True,True
+3116902,MG,Comendador Gomes,20,20,True,True
+3117009,MG,Comercinho,20,40,False,False
+3117108,MG,Conceição da Aparecida,20,20,True,True
+3117306,MG,Conceição das Alagoas,20,20,True,True
+3117405,MG,Conceição de Ipanema,20,20,True,True
+3117504,MG,Conceição do Mato Dentro,20,20,True,True
+3117603,MG,Conceição do Pará,20,20,True,True
+3117702,MG,Conceição do Rio Verde,20,20,True,True
+3117836,MG,Cônego Marinho,20,30,False,True
+3117876,MG,Confins,20,20,True,True
+3117900,MG,Congonhal,20,40,False,False
+3118007,MG,Congonhas,20,20,True,True
+3118106,MG,Congonhas do Norte,20,20,True,True
+3118205,MG,Conquista,20,20,True,True
+3118304,MG,Conselheiro Lafaiete,20,20,True,True
+3118403,MG,Conselheiro Pena,20,30,False,True
+3118601,MG,Contagem,20,20,True,True
+3118700,MG,Coqueiral,20,20,True,True
+3118809,MG,Coração de Jesus,20,20,True,True
+3118908,MG,Cordisburgo,20,20,True,True
+3119005,MG,Cordislândia,20,20,True,True
+3119104,MG,Corinto,20,20,True,True
+3119203,MG,Coroaci,20,20,True,True
+3119302,MG,Coromandel,20,20,True,True
+3119401,MG,Coronel Fabriciano,20,20,True,True
+3119500,MG,Coronel Murta,20,40,False,False
+3119609,MG,Coronel Pacheco,20,20,True,True
+3119708,MG,Coronel Xavier Chaves,20,20,True,True
+3119807,MG,Córrego Danta,20,20,True,True
+3119906,MG,Córrego do Bom Jesus,20,40,False,False
+3119955,MG,Córrego Fundo,20,20,True,True
+3120003,MG,Córrego Novo,20,20,True,True
+3120102,MG,Couto de Magalhães de Minas,20,20,True,True
+3120151,MG,Crisólita,20,20,True,True
+3120201,MG,Cristais,20,20,True,True
+3120300,MG,Cristália,20,20,True,True
+3120409,MG,Cristiano Otoni,20,20,True,True
+3120508,MG,Cristina,20,40,False,False
+3120607,MG,Crucilândia,20,20,True,True
+3120706,MG,Cruzeiro da Fortaleza,20,20,True,True
+3120805,MG,Cruzília,20,20,True,True
+3120839,MG,Cuparaque,20,30,False,True
+3120870,MG,Curral de Dentro,20,40,False,False
+3120904,MG,Curvelo,20,20,True,True
+3121001,MG,Datas,20,20,True,True
+3121209,MG,Delfinópolis,20,20,True,True
+3121258,MG,Delta,20,20,True,True
+3121308,MG,Descoberto,20,20,True,True
+3121407,MG,Desterro de Entre Rios,20,20,True,True
+3121506,MG,Desterro do Melo,20,20,True,True
+3121605,MG,Diamantina,20,20,True,True
+3121704,MG,Diogo de Vasconcelos,20,20,True,True
+3121803,MG,Dionísio,20,20,True,True
+3121902,MG,Divinésia,20,20,True,True
+3122009,MG,Divino,20,20,True,True
+3122108,MG,Divino das Laranjeiras,20,30,False,True
+3122207,MG,Divinolândia de Minas,20,20,True,True
+3122306,MG,Divinópolis,20,20,True,True
+3122355,MG,Divisa Alegre,20,30,False,True
+3122405,MG,Divisa Nova,20,20,True,True
+3122454,MG,Divisópolis,20,20,True,True
+3122470,MG,Dom Bosco,20,20,True,True
+3122504,MG,Dom Cavati,20,20,True,True
+3122603,MG,Dom Joaquim,20,20,True,True
+3122702,MG,Dom Silvério,20,20,True,True
+3122801,MG,Dom Viçoso,20,20,True,True
+3122900,MG,Dona Euzébia,20,20,True,True
+3123007,MG,Dores de Campos,20,20,True,True
+3123106,MG,Dores de Guanhães,20,20,True,True
+3123205,MG,Dores do Indaiá,20,20,True,True
+3123304,MG,Dores do Turvo,20,20,True,True
+3123403,MG,Doresópolis,20,20,True,True
+3123502,MG,Douradoquara,20,20,True,True
+3123528,MG,Durandé,20,20,True,True
+3123601,MG,Elói Mendes,20,20,True,True
+3123700,MG,Engenheiro Caldas,20,20,True,True
+3123809,MG,Engenheiro Navarro,20,20,True,True
+3123858,MG,Entre Folhas,20,20,True,True
+3123908,MG,Entre Rios de Minas,20,20,True,True
+3124005,MG,Ervália,20,20,True,True
+3124104,MG,Esmeraldas,20,20,True,True
+3124203,MG,Espera Feliz,20,20,True,True
+3124500,MG,Estiva,20,40,False,False
+3124609,MG,Estrela Dalva,20,20,True,True
+3124708,MG,Estrela do Indaiá,20,20,True,True
+3124807,MG,Estrela do Sul,20,20,True,True
+3124906,MG,Eugenópolis,20,20,True,True
+3125002,MG,Ewbank da Câmara,20,20,True,True
+3125101,MG,Extrema,20,20,True,True
+3125200,MG,Fama,20,20,True,True
+3125309,MG,Faria Lemos,20,20,True,True
+3125408,MG,Felício dos Santos,20,20,True,True
+3125507,MG,São Gonçalo do Rio Preto,20,20,True,True
+3125606,MG,Felisburgo,20,30,False,True
+3125705,MG,Felixlândia,20,20,True,True
+3125804,MG,Fernandes Tourinho,20,20,True,True
+3125903,MG,Ferros,20,20,True,True
+3125952,MG,Fervedouro,20,20,True,True
+3126000,MG,Florestal,20,20,True,True
+3126109,MG,Formiga,20,20,True,True
+3126208,MG,Formoso,20,20,True,True
+3126307,MG,Fortaleza de Minas,20,20,True,True
+3126406,MG,Fortuna de Minas,20,20,True,True
+3126505,MG,Francisco Badaró,20,30,False,True
+3126604,MG,Francisco Dumont,20,20,True,True
+3126703,MG,Francisco Sá,20,20,True,True
+3126752,MG,Franciscópolis,20,20,True,True
+3126802,MG,Frei Gaspar,20,20,True,True
+3126901,MG,Frei Inocêncio,20,20,True,True
+3126950,MG,Frei Lagonegro,20,20,True,True
+3127008,MG,Fronteira,20,20,True,True
+3127057,MG,Fronteira dos Vales,20,30,False,True
+3127073,MG,Fruta de Leite,20,40,False,False
+3127107,MG,Frutal,20,20,True,True
+3127206,MG,Funilândia,20,20,True,True
+3127305,MG,Galiléia,20,20,True,True
+3127354,MG,Glaucilândia,20,20,True,True
+3127370,MG,Goiabeira,20,30,False,True
+3127388,MG,Goianá,20,20,True,True
+3127503,MG,Gonzaga,20,20,True,True
+3127602,MG,Gouveia,20,20,True,True
+3127701,MG,Governador Valadares,20,20,True,True
+3127800,MG,Grão Mogol,20,20,True,True
+3127909,MG,Grupiara,20,20,True,True
+3128006,MG,Guanhães,20,20,True,True
+3128105,MG,Guapé,20,20,True,True
+3128204,MG,Guaraciaba,20,20,True,True
+3128253,MG,Guaraciama,20,20,True,True
+3128303,MG,Guaranésia,20,20,True,True
+3128402,MG,Guarani,20,20,True,True
+3128501,MG,Guarará,20,20,True,True
+3128600,MG,Guarda-Mor,20,20,True,True
+3128709,MG,Guaxupé,20,20,True,True
+3128808,MG,Guidoval,20,20,True,True
+3128907,MG,Guimarânia,20,20,True,True
+3129004,MG,Guiricema,20,20,True,True
+3129103,MG,Gurinhatã,20,20,True,True
+3129202,MG,Heliodora,20,30,False,True
+3129301,MG,Iapu,20,20,True,True
+3129400,MG,Ibertioga,20,20,True,True
+3129509,MG,Ibiá,20,20,True,True
+3129608,MG,Ibiaí,20,20,True,True
+3129657,MG,Ibiracatu,20,30,False,True
+3129707,MG,Ibiraci,20,20,True,True
+3129806,MG,Ibirité,20,20,True,True
+3130002,MG,Ibituruna,20,20,True,True
+3130051,MG,Icaraí de Minas,20,20,True,True
+3130101,MG,Igarapé,20,20,True,True
+3130200,MG,Igaratinga,20,20,True,True
+3130309,MG,Iguatama,20,20,True,True
+3130408,MG,Ijaci,20,20,True,True
+3130507,MG,Ilicínea,20,20,True,True
+3130556,MG,Imbé de Minas,20,20,True,True
+3130606,MG,Inconfidentes,20,30,False,True
+3130705,MG,Indianópolis,20,20,True,True
+3130804,MG,Ingaí,20,20,True,True
+3130903,MG,Inhapim,20,20,True,True
+3131000,MG,Inhaúma,20,20,True,True
+3131109,MG,Inimutaba,20,20,True,True
+3131158,MG,Ipaba,20,20,True,True
+3131208,MG,Ipanema,20,20,True,True
+3131307,MG,Ipatinga,20,20,True,True
+3131406,MG,Ipiaçu,20,20,True,True
+3131604,MG,Iraí de Minas,20,20,True,True
+3131703,MG,Itabira,20,20,True,True
+3131802,MG,Itabirinha,20,30,False,True
+3131901,MG,Itabirito,20,20,True,True
+3132008,MG,Itacambira,20,20,True,True
+3132107,MG,Itacarambi,20,40,False,False
+3132206,MG,Itaguara,20,20,True,True
+3132305,MG,Itaipé,20,20,True,True
+3132404,MG,Itajubá,20,30,False,True
+3132503,MG,Itamarandiba,20,20,True,True
+3132602,MG,Itamarati de Minas,20,20,True,True
+3132701,MG,Itambacuri,20,20,True,True
+3132800,MG,Itambé do Mato Dentro,20,20,True,True
+3132909,MG,Itamogi,20,20,True,True
+3133006,MG,Itamonte,20,20,True,True
+3133105,MG,Itanhandu,20,20,True,True
+3133204,MG,Itanhomi,20,20,True,True
+3133303,MG,Itaobim,20,30,False,True
+3133402,MG,Itapagipe,20,20,True,True
+3133501,MG,Itapecerica,20,20,True,True
+3133600,MG,Itapeva,20,30,False,True
+3133709,MG,Itatiaiuçu,20,20,True,True
+3133758,MG,Itaú de Minas,20,20,True,True
+3133808,MG,Itaúna,20,20,True,True
+3133907,MG,Itaverava,20,20,True,True
+3134004,MG,Itinga,20,40,False,False
+3134103,MG,Itueta,20,30,False,True
+3134202,MG,Ituiutaba,20,20,True,True
+3134301,MG,Itumirim,20,20,True,True
+3134400,MG,Iturama,20,20,True,True
+3134509,MG,Itutinga,20,20,True,True
+3134608,MG,Jaboticatubas,20,20,True,True
+3134707,MG,Jacinto,20,30,False,True
+3134806,MG,Jacuí,20,20,True,True
+3134905,MG,Jacutinga,20,20,True,True
+3135001,MG,Jaguaraçu,20,20,True,True
+3135050,MG,Jaíba,20,40,False,False
+3135076,MG,Jampruca,20,20,True,True
+3135100,MG,Janaúba,20,30,False,True
+3135209,MG,Januária,20,20,True,True
+3135308,MG,Japaraíba,20,20,True,True
+3135357,MG,Japonvar,20,20,True,True
+3135407,MG,Jeceaba,20,20,True,True
+3135456,MG,Jenipapo de Minas,20,20,True,True
+3135506,MG,Jequeri,20,20,True,True
+3135605,MG,Jequitaí,20,20,True,True
+3135704,MG,Jequitibá,20,20,True,True
+3135803,MG,Jequitinhonha,20,20,True,True
+3135902,MG,Jesuânia,20,30,False,True
+3136009,MG,Joaíma,20,30,False,True
+3136108,MG,Joanésia,20,20,True,True
+3136207,MG,João Monlevade,20,20,True,True
+3136306,MG,João Pinheiro,20,20,True,True
+3136405,MG,Joaquim Felício,20,20,True,True
+3136504,MG,Jordânia,20,20,True,True
+3136520,MG,José Gonçalves de Minas,20,20,True,True
+3136553,MG,José Raydan,20,20,True,True
+3136579,MG,Josenópolis,20,40,False,False
+3136603,MG,Nova União,20,20,True,True
+3136652,MG,Juatuba,20,20,True,True
+3136702,MG,Juiz de Fora,20,20,True,True
+3136801,MG,Juramento,20,20,True,True
+3136900,MG,Juruaia,20,20,True,True
+3136959,MG,Juvenília,20,40,False,False
+3137007,MG,Ladainha,20,20,True,True
+3137106,MG,Lagamar,20,20,True,True
+3137205,MG,Lagoa da Prata,20,20,True,True
+3137304,MG,Lagoa dos Patos,20,20,True,True
+3137403,MG,Lagoa Dourada,20,20,True,True
+3137502,MG,Lagoa Formosa,20,20,True,True
+3137536,MG,Lagoa Grande,20,20,True,True
+3137601,MG,Lagoa Santa,20,20,True,True
+3137700,MG,Lajinha,20,20,True,True
+3137809,MG,Lambari,20,30,False,True
+3137908,MG,Lamim,20,20,True,True
+3138005,MG,Laranjal,20,20,True,True
+3138104,MG,Lassance,20,20,True,True
+3138203,MG,Lavras,20,20,True,True
+3138302,MG,Leandro Ferreira,20,20,True,True
+3138351,MG,Leme do Prado,20,20,True,True
+3138401,MG,Leopoldina,20,20,True,True
+3138500,MG,Liberdade,20,20,True,True
+3138609,MG,Lima Duarte,20,20,True,True
+3138625,MG,Limeira do Oeste,20,20,True,True
+3138658,MG,Lontra,20,20,True,True
+3138674,MG,Luisburgo,20,20,True,True
+3138682,MG,Luislândia,20,20,True,True
+3138708,MG,Luminárias,20,20,True,True
+3138807,MG,Luz,20,20,True,True
+3138906,MG,Machacalis,20,30,False,True
+3139003,MG,Machado,20,20,True,True
+3139102,MG,Madre de Deus de Minas,20,20,True,True
+3139201,MG,Malacacheta,20,20,True,True
+3139300,MG,Manga,20,40,False,False
+3139409,MG,Manhuaçu,20,20,True,True
+3139508,MG,Manhumirim,20,20,True,True
+3139607,MG,Mantena,20,30,False,True
+3139706,MG,Maravilhas,20,20,True,True
+3139805,MG,Mar de Espanha,20,20,True,True
+3140001,MG,Mariana,20,20,True,True
+3140100,MG,Marilac,20,20,True,True
+3140159,MG,Mário Campos,20,20,True,True
+3140209,MG,Maripá de Minas,20,20,True,True
+3140308,MG,Marliéria,20,20,True,True
+3140506,MG,Martinho Campos,20,20,True,True
+3140530,MG,Martins Soares,20,20,True,True
+3140555,MG,Mata Verde,20,20,True,True
+3140605,MG,Materlândia,20,20,True,True
+3140704,MG,Mateus Leme,20,20,True,True
+3140803,MG,Matias Barbosa,20,20,True,True
+3140852,MG,Matias Cardoso,20,40,False,False
+3140902,MG,Matipó,20,20,True,True
+3141009,MG,Mato Verde,20,40,False,False
+3141108,MG,Matozinhos,20,20,True,True
+3141207,MG,Matutina,20,20,True,True
+3141306,MG,Medeiros,20,20,True,True
+3141405,MG,Medina,20,30,False,True
+3141504,MG,Mendes Pimentel,20,30,False,True
+3141603,MG,Mercês,20,20,True,True
+3141702,MG,Mesquita,20,20,True,True
+3141801,MG,Minas Novas,20,20,True,True
+3141900,MG,Minduri,20,20,True,True
+3142007,MG,Mirabela,20,20,True,True
+3142106,MG,Miradouro,20,20,True,True
+3142205,MG,Miraí,20,20,True,True
+3142254,MG,Miravânia,20,30,False,True
+3142304,MG,Moeda,20,20,True,True
+3142403,MG,Moema,20,20,True,True
+3142502,MG,Monjolos,20,20,True,True
+3142601,MG,Monsenhor Paulo,20,30,False,True
+3142700,MG,Montalvânia,20,30,False,True
+3142809,MG,Monte Alegre de Minas,20,20,True,True
+3143005,MG,Monte Belo,20,20,True,True
+3143104,MG,Monte Carmelo,20,20,True,True
+3143153,MG,Monte Formoso,20,20,True,True
+3143203,MG,Monte Santo de Minas,20,20,True,True
+3143302,MG,Montes Claros,20,20,True,True
+3143401,MG,Monte Sião,20,20,True,True
+3143500,MG,Morada Nova de Minas,20,20,True,True
+3143609,MG,Morro da Garça,20,20,True,True
+3143708,MG,Morro do Pilar,20,20,True,True
+3143906,MG,Muriaé,20,20,True,True
+3144003,MG,Mutum,20,20,True,True
+3144102,MG,Muzambinho,20,20,True,True
+3144201,MG,Nacip Raydan,20,20,True,True
+3144300,MG,Nanuque,20,30,False,True
+3144359,MG,Naque,20,20,True,True
+3144375,MG,Natalândia,20,20,True,True
+3144409,MG,Natércia,20,40,False,False
+3144508,MG,Nazareno,20,20,True,True
+3144607,MG,Nepomuceno,20,20,True,True
+3144656,MG,Ninheira,20,40,False,False
+3144672,MG,Nova Belém,20,30,False,True
+3144706,MG,Nova Era,20,20,True,True
+3144805,MG,Nova Lima,20,20,True,True
+3144904,MG,Nova Módica,20,20,True,True
+3145000,MG,Nova Ponte,20,20,True,True
+3145059,MG,Nova Porteirinha,20,30,False,True
+3145109,MG,Nova Resende,20,20,True,True
+3145208,MG,Nova Serrana,20,20,True,True
+3145307,MG,Novo Cruzeiro,20,20,True,True
+3145356,MG,Novo Oriente de Minas,20,20,True,True
+3145372,MG,Novorizonte,20,40,False,False
+3145406,MG,Olaria,20,20,True,True
+3145455,MG,Olhos D'Água,20,20,True,True
+3145505,MG,Olímpio Noronha,20,30,False,True
+3145604,MG,Oliveira,20,20,True,True
+3145703,MG,Oliveira Fortes,20,20,True,True
+3145802,MG,Onça de Pitangui,20,20,True,True
+3145851,MG,Oratórios,20,20,True,True
+3145877,MG,Orizânia,20,20,True,True
+3145901,MG,Ouro Branco,20,20,True,True
+3146008,MG,Ouro Fino,20,30,False,True
+3146107,MG,Ouro Preto,20,20,True,True
+3146206,MG,Ouro Verde de Minas,20,30,False,True
+3146255,MG,Padre Carvalho,20,40,False,False
+3146305,MG,Padre Paraíso,20,20,True,True
+3146404,MG,Paineiras,20,20,True,True
+3146503,MG,Pains,20,20,True,True
+3146552,MG,Pai Pedro,20,40,False,False
+3146602,MG,Paiva,20,20,True,True
+3146701,MG,Palma,20,20,True,True
+3146750,MG,Palmópolis,20,30,False,True
+3146909,MG,Papagaios,20,20,True,True
+3147006,MG,Paracatu,20,20,True,True
+3147105,MG,Pará de Minas,20,20,True,True
+3147204,MG,Paraguaçu,20,20,True,True
+3147402,MG,Paraopeba,20,20,True,True
+3147501,MG,Passabém,20,20,True,True
+3147600,MG,Passa Quatro,20,20,True,True
+3147709,MG,Passa Tempo,20,20,True,True
+3147808,MG,Passa Vinte,20,20,True,True
+3147907,MG,Passos,20,20,True,True
+3147956,MG,Patis,20,20,True,True
+3148004,MG,Patos de Minas,20,20,True,True
+3148103,MG,Patrocínio,20,20,True,True
+3148202,MG,Patrocínio do Muriaé,20,20,True,True
+3148301,MG,Paula Cândido,20,20,True,True
+3148400,MG,Paulistas,20,20,True,True
+3148509,MG,Pavão,20,20,True,True
+3148608,MG,Peçanha,20,20,True,True
+3148707,MG,Pedra Azul,20,20,True,True
+3148756,MG,Pedra Bonita,20,20,True,True
+3148806,MG,Pedra do Anta,20,20,True,True
+3148905,MG,Pedra do Indaiá,20,20,True,True
+3149002,MG,Pedra Dourada,20,20,True,True
+3149101,MG,Pedralva,20,30,False,True
+3149150,MG,Pedras de Maria da Cruz,20,20,True,True
+3149200,MG,Pedrinópolis,20,20,True,True
+3149309,MG,Pedro Leopoldo,20,20,True,True
+3149408,MG,Pedro Teixeira,20,20,True,True
+3149507,MG,Pequeri,20,20,True,True
+3149606,MG,Pequi,20,20,True,True
+3149705,MG,Perdigão,20,20,True,True
+3149804,MG,Perdizes,20,20,True,True
+3149903,MG,Perdões,20,20,True,True
+3149952,MG,Periquito,20,20,True,True
+3150000,MG,Pescador,20,20,True,True
+3150109,MG,Piau,20,20,True,True
+3150158,MG,Piedade de Caratinga,20,20,True,True
+3150208,MG,Piedade de Ponte Nova,20,20,True,True
+3150307,MG,Piedade do Rio Grande,20,20,True,True
+3150406,MG,Piedade dos Gerais,20,20,True,True
+3150505,MG,Pimenta,20,20,True,True
+3150539,MG,Pingo-D'Água,20,20,True,True
+3150570,MG,Pintópolis,20,20,True,True
+3150604,MG,Piracema,20,20,True,True
+3150703,MG,Pirajuba,20,20,True,True
+3150802,MG,Piranga,20,20,True,True
+3151008,MG,Piranguinho,20,40,False,False
+3151107,MG,Pirapetinga,20,20,True,True
+3151206,MG,Pirapora,20,20,True,True
+3151305,MG,Piraúba,20,20,True,True
+3151404,MG,Pitangui,20,20,True,True
+3151503,MG,Piumhi,20,20,True,True
+3151602,MG,Planura,20,20,True,True
+3151701,MG,Poço Fundo,20,20,True,True
+3151800,MG,Poços de Caldas,20,40,False,False
+3151909,MG,Pocrane,20,30,False,True
+3152006,MG,Pompéu,20,20,True,True
+3152105,MG,Ponte Nova,20,20,True,True
+3152131,MG,Ponto Chique,20,20,True,True
+3152170,MG,Ponto dos Volantes,20,30,False,True
+3152204,MG,Porteirinha,20,30,False,True
+3152303,MG,Porto Firme,20,20,True,True
+3152402,MG,Poté,20,20,True,True
+3152501,MG,Pouso Alegre,20,40,False,False
+3152600,MG,Pouso Alto,20,20,True,True
+3152709,MG,Prados,20,20,True,True
+3152808,MG,Prata,20,20,True,True
+3152907,MG,Pratápolis,20,20,True,True
+3153004,MG,Pratinha,20,20,True,True
+3153103,MG,Presidente Bernardes,20,20,True,True
+3153202,MG,Presidente Juscelino,20,20,True,True
+3153301,MG,Presidente Kubitschek,20,20,True,True
+3153400,MG,Presidente Olegário,20,20,True,True
+3153509,MG,Alto Jequitibá,20,20,True,True
+3153608,MG,Prudente de Morais,20,20,True,True
+3153707,MG,Quartel Geral,20,20,True,True
+3153806,MG,Queluzito,20,20,True,True
+3153905,MG,Raposos,20,20,True,True
+3154002,MG,Raul Soares,20,20,True,True
+3154101,MG,Recreio,20,20,True,True
+3154150,MG,Reduto,20,20,True,True
+3154200,MG,Resende Costa,20,20,True,True
+3154309,MG,Resplendor,20,30,False,True
+3154408,MG,Ressaquinha,20,20,True,True
+3154457,MG,Riachinho,20,20,True,True
+3154507,MG,Riacho dos Machados,20,30,False,True
+3154606,MG,Ribeirão das Neves,20,20,True,True
+3154705,MG,Ribeirão Vermelho,20,20,True,True
+3154804,MG,Rio Acima,20,20,True,True
+3154903,MG,Rio Casca,20,20,True,True
+3155009,MG,Rio Doce,20,20,True,True
+3155108,MG,Rio do Prado,20,30,False,True
+3155207,MG,Rio Espera,20,20,True,True
+3155306,MG,Rio Manso,20,20,True,True
+3155405,MG,Rio Novo,20,20,True,True
+3155504,MG,Rio Paranaíba,20,20,True,True
+3155603,MG,Rio Pardo de Minas,20,40,False,False
+3155702,MG,Rio Piracicaba,20,20,True,True
+3155801,MG,Rio Pomba,20,20,True,True
+3155900,MG,Rio Preto,20,20,True,True
+3156007,MG,Rio Vermelho,20,20,True,True
+3156106,MG,Ritápolis,20,20,True,True
+3156205,MG,Rochedo de Minas,20,20,True,True
+3156304,MG,Rodeiro,20,20,True,True
+3156403,MG,Romaria,20,20,True,True
+3156452,MG,Rosário da Limeira,20,20,True,True
+3156502,MG,Rubelita,20,40,False,False
+3156601,MG,Rubim,20,30,False,True
+3156700,MG,Sabará,20,20,True,True
+3156809,MG,Sabinópolis,20,20,True,True
+3156908,MG,Sacramento,20,20,True,True
+3157005,MG,Salinas,20,40,False,False
+3157104,MG,Salto da Divisa,20,30,False,True
+3157203,MG,Santa Bárbara,20,20,True,True
+3157252,MG,Santa Bárbara do Leste,20,20,True,True
+3157278,MG,Santa Bárbara do Monte Verde,20,20,True,True
+3157302,MG,Santa Bárbara do Tugúrio,20,20,True,True
+3157336,MG,Santa Cruz de Minas,20,20,True,True
+3157377,MG,Santa Cruz de Salinas,20,40,False,False
+3157401,MG,Santa Cruz do Escalvado,20,20,True,True
+3157500,MG,Santa Efigênia de Minas,20,20,True,True
+3157609,MG,Santa Fé de Minas,20,20,True,True
+3157658,MG,Santa Helena de Minas,20,30,False,True
+3157708,MG,Santa Juliana,20,20,True,True
+3157807,MG,Santa Luzia,20,20,True,True
+3157906,MG,Santa Margarida,20,20,True,True
+3158003,MG,Santa Maria de Itabira,20,20,True,True
+3158102,MG,Santa Maria do Salto,20,30,False,True
+3158201,MG,Santa Maria do Suaçuí,20,20,True,True
+3158300,MG,Santana da Vargem,20,20,True,True
+3158409,MG,Santana de Cataguases,20,20,True,True
+3158508,MG,Santana de Pirapama,20,20,True,True
+3158607,MG,Santana do Deserto,20,20,True,True
+3158706,MG,Santana do Garambéu,20,20,True,True
+3158805,MG,Santana do Jacaré,20,20,True,True
+3158904,MG,Santana do Manhuaçu,20,20,True,True
+3158953,MG,Santana do Paraíso,20,20,True,True
+3159001,MG,Santana do Riacho,20,20,True,True
+3159100,MG,Santana dos Montes,20,20,True,True
+3159308,MG,Santa Rita de Jacutinga,20,20,True,True
+3159357,MG,Santa Rita de Minas,20,20,True,True
+3159407,MG,Santa Rita de Ibitipoca,20,20,True,True
+3159506,MG,Santa Rita do Itueto,20,30,False,True
+3159704,MG,Santa Rosa da Serra,20,20,True,True
+3159803,MG,Santa Vitória,20,20,True,True
+3159902,MG,Santo Antônio do Amparo,20,20,True,True
+3160009,MG,Santo Antônio do Aventureiro,20,20,True,True
+3160108,MG,Santo Antônio do Grama,20,20,True,True
+3160207,MG,Santo Antônio do Itambé,20,20,True,True
+3160306,MG,Santo Antônio do Jacinto,20,30,False,True
+3160405,MG,Santo Antônio do Monte,20,20,True,True
+3160504,MG,Santo Antônio do Rio Abaixo,20,20,True,True
+3160603,MG,Santo Hipólito,20,20,True,True
+3160702,MG,Santos Dumont,20,20,True,True
+3160801,MG,São Bento Abade,20,20,True,True
+3160900,MG,São Brás do Suaçuí,20,20,True,True
+3160959,MG,São Domingos das Dores,20,20,True,True
+3161007,MG,São Domingos do Prata,20,20,True,True
+3161056,MG,São Félix de Minas,20,30,False,True
+3161106,MG,São Francisco,20,20,True,True
+3161205,MG,São Francisco de Paula,20,20,True,True
+3161304,MG,São Francisco de Sales,20,20,True,True
+3161403,MG,São Francisco do Glória,20,20,True,True
+3161502,MG,São Geraldo,20,20,True,True
+3161601,MG,São Geraldo da Piedade,20,20,True,True
+3161650,MG,São Geraldo do Baixio,20,30,False,True
+3161700,MG,São Gonçalo do Abaeté,20,20,True,True
+3161809,MG,São Gonçalo do Pará,20,20,True,True
+3161908,MG,São Gonçalo do Rio Abaixo,20,20,True,True
+3162005,MG,São Gonçalo do Sapucaí,20,30,False,True
+3162104,MG,São Gotardo,20,20,True,True
+3162203,MG,São João Batista do Glória,20,20,True,True
+3162252,MG,São João da Lagoa,20,20,True,True
+3162302,MG,São João da Mata,20,30,False,True
+3162401,MG,São João da Ponte,20,20,True,True
+3162450,MG,São João das Missões,20,40,False,False
+3162500,MG,São João Del Rei,20,20,True,True
+3162559,MG,São João do Manhuaçu,20,20,True,True
+3162575,MG,São João do Manteninha,20,30,False,True
+3162609,MG,São João do Oriente,20,20,True,True
+3162658,MG,São João do Pacuí,20,20,True,True
+3162807,MG,São João Evangelista,20,20,True,True
+3162906,MG,São João Nepomuceno,20,20,True,True
+3162922,MG,São Joaquim de Bicas,20,20,True,True
+3162948,MG,São José da Barra,20,20,True,True
+3162955,MG,São José da Lapa,20,20,True,True
+3163003,MG,São José da Safira,20,20,True,True
+3163102,MG,São José da Varginha,20,20,True,True
+3163201,MG,São José do Alegre,20,30,False,True
+3163300,MG,São José do Divino,20,30,False,True
+3163409,MG,São José do Goiabal,20,20,True,True
+3163508,MG,São José do Jacuri,20,20,True,True
+3163607,MG,São José do Mantimento,20,20,True,True
+3163706,MG,São Lourenço,20,20,True,True
+3163805,MG,São Miguel do Anta,20,20,True,True
+3163904,MG,São Pedro da União,20,20,True,True
+3164001,MG,São Pedro dos Ferros,20,20,True,True
+3164100,MG,São Pedro do Suaçuí,20,20,True,True
+3164209,MG,São Romão,20,20,True,True
+3164308,MG,São Roque de Minas,20,20,True,True
+3164407,MG,São Sebastião da Bela Vista,20,30,False,True
+3164431,MG,São Sebastião da Vargem Alegre,20,20,True,True
+3164472,MG,São Sebastião do Anta,20,20,True,True
+3164506,MG,São Sebastião do Maranhão,20,20,True,True
+3164605,MG,São Sebastião do Oeste,20,20,True,True
+3164704,MG,São Sebastião do Paraíso,20,20,True,True
+3164803,MG,São Sebastião do Rio Preto,20,20,True,True
+3164902,MG,São Sebastião do Rio Verde,20,20,True,True
+3165008,MG,São Tiago,20,20,True,True
+3165107,MG,São Tomás de Aquino,20,20,True,True
+3165206,MG,São Thomé das Letras,20,20,True,True
+3165305,MG,São Vicente de Minas,20,20,True,True
+3165503,MG,Sardoá,20,20,True,True
+3165537,MG,Sarzedo,20,20,True,True
+3165552,MG,Setubinha,20,20,True,True
+3165560,MG,Sem Peixe,20,20,True,True
+3165602,MG,Senador Cortes,20,20,True,True
+3165701,MG,Senador Firmino,20,20,True,True
+3165800,MG,Senador José Bento,20,40,False,False
+3165909,MG,Senador Modestino Gonçalves,20,20,True,True
+3166006,MG,Senhora de Oliveira,20,20,True,True
+3166105,MG,Senhora do Porto,20,20,True,True
+3166204,MG,Senhora dos Remédios,20,20,True,True
+3166303,MG,Sericita,20,20,True,True
+3166402,MG,Seritinga,20,20,True,True
+3166501,MG,Serra Azul de Minas,20,20,True,True
+3166600,MG,Serra da Saudade,20,20,True,True
+3166709,MG,Serra dos Aimorés,20,30,False,True
+3166808,MG,Serra do Salitre,20,20,True,True
+3166907,MG,Serrania,20,20,True,True
+3166956,MG,Serranópolis de Minas,20,30,False,True
+3167004,MG,Serranos,20,20,True,True
+3167103,MG,Serro,20,20,True,True
+3167202,MG,Sete Lagoas,20,20,True,True
+3167301,MG,Silveirânia,20,20,True,True
+3167400,MG,Silvianópolis,20,30,False,True
+3167509,MG,Simão Pereira,20,20,True,True
+3167608,MG,Simonésia,20,20,True,True
+3167707,MG,Sobrália,20,20,True,True
+3167806,MG,Soledade de Minas,20,20,True,True
+3167905,MG,Tabuleiro,20,20,True,True
+3168002,MG,Taiobeiras,20,40,False,False
+3168051,MG,Taparuba,20,20,True,True
+3168101,MG,Tapira,20,20,True,True
+3168200,MG,Tapiraí,20,20,True,True
+3168309,MG,Taquaraçu de Minas,20,20,True,True
+3168408,MG,Tarumirim,20,20,True,True
+3168507,MG,Teixeiras,20,20,True,True
+3168606,MG,Teófilo Otoni,20,20,True,True
+3168705,MG,Timóteo,20,20,True,True
+3168804,MG,Tiradentes,20,20,True,True
+3168903,MG,Tiros,20,20,True,True
+3169000,MG,Tocantins,20,20,True,True
+3169109,MG,Toledo,20,30,False,True
+3169208,MG,Tombos,20,20,True,True
+3169307,MG,Três Corações,20,20,True,True
+3169356,MG,Três Marias,20,20,True,True
+3169406,MG,Três Pontas,20,20,True,True
+3169505,MG,Tumiritinga,20,20,True,True
+3169604,MG,Tupaciguara,20,20,True,True
+3169703,MG,Turmalina,20,20,True,True
+3169802,MG,Turvolândia,20,20,True,True
+3169901,MG,Ubá,20,20,True,True
+3170008,MG,Ubaí,20,20,True,True
+3170057,MG,Ubaporanga,20,20,True,True
+3170107,MG,Uberaba,20,20,True,True
+3170206,MG,Uberlândia,20,20,True,True
+3170305,MG,Umburatiba,20,30,False,True
+3170404,MG,Unaí,20,20,True,True
+3170438,MG,União de Minas,20,20,True,True
+3170479,MG,Uruana de Minas,20,20,True,True
+3170503,MG,Urucânia,20,20,True,True
+3170529,MG,Urucuia,20,20,True,True
+3170578,MG,Vargem Alegre,20,20,True,True
+3170602,MG,Vargem Bonita,20,20,True,True
+3170701,MG,Varginha,20,20,True,True
+3170750,MG,Varjão de Minas,20,20,True,True
+3170800,MG,Várzea da Palma,20,20,True,True
+3170909,MG,Varzelândia,20,30,False,True
+3171006,MG,Vazante,20,20,True,True
+3171030,MG,Verdelândia,20,30,False,True
+3171071,MG,Veredinha,20,20,True,True
+3171105,MG,Veríssimo,20,20,True,True
+3171154,MG,Vermelho Novo,20,20,True,True
+3171204,MG,Vespasiano,20,20,True,True
+3171303,MG,Viçosa,20,20,True,True
+3171402,MG,Vieiras,20,20,True,True
+3171501,MG,Mathias Lobato,20,20,True,True
+3171600,MG,Virgem da Lapa,20,30,False,True
+3171709,MG,Virgínia,20,20,True,True
+3171808,MG,Virginópolis,20,20,True,True
+3171907,MG,Virgolândia,20,20,True,True
+3172004,MG,Visconde do Rio Branco,20,20,True,True
+3172103,MG,Volta Grande,20,20,True,True
+3200102,ES,Afonso Cláudio,20,20,True,True
+3200136,ES,Águia Branca,20,30,False,True
+3200169,ES,Água Doce do Norte,20,30,False,True
+3200201,ES,Alegre,20,20,True,True
+3200300,ES,Alfredo Chaves,20,20,True,True
+3200359,ES,Alto Rio Novo,20,30,False,True
+3200409,ES,Anchieta,20,20,True,True
+3200508,ES,Apiacá,20,20,True,True
+3200607,ES,Aracruz,20,20,True,True
+3200706,ES,Atílio Vivácqua,20,20,True,True
+3200805,ES,Baixo Guandu,20,30,False,True
+3200904,ES,Barra de São Francisco,20,30,False,True
+3201001,ES,Boa Esperança,20,40,False,False
+3201100,ES,Bom Jesus do Norte,20,20,True,True
+3201159,ES,Brejetuba,20,20,True,True
+3201209,ES,Cachoeiro de Itapemirim,20,20,True,True
+3201308,ES,Cariacica,20,20,True,True
+3201407,ES,Castelo,20,20,True,True
+3201506,ES,Colatina,20,30,False,True
+3201605,ES,Conceição da Barra,20,40,False,False
+3201704,ES,Conceição do Castelo,20,20,True,True
+3201803,ES,Divino de São Lourenço,20,20,True,True
+3201902,ES,Domingos Martins,20,20,True,True
+3202009,ES,Dores do Rio Preto,20,20,True,True
+3202108,ES,Ecoporanga,20,30,False,True
+3202207,ES,Fundão,20,20,True,True
+3202256,ES,Governador Lindenberg,20,30,False,True
+3202306,ES,Guaçuí,20,20,True,True
+3202405,ES,Guarapari,20,20,True,True
+3202454,ES,Ibatiba,20,20,True,True
+3202504,ES,Ibiraçu,20,20,True,True
+3202553,ES,Ibitirama,20,20,True,True
+3202603,ES,Iconha,20,20,True,True
+3202652,ES,Irupi,20,20,True,True
+3202702,ES,Itaguaçu,20,20,True,True
+3202801,ES,Itapemirim,20,20,True,True
+3202900,ES,Itarana,20,20,True,True
+3203007,ES,Iúna,20,20,True,True
+3203056,ES,Jaguaré,20,30,False,True
+3203106,ES,Jerônimo Monteiro,20,20,True,True
+3203130,ES,João Neiva,20,20,True,True
+3203163,ES,Laranja da Terra,20,20,True,True
+3203205,ES,Linhares,20,30,False,True
+3203304,ES,Mantenópolis,20,30,False,True
+3203320,ES,Marataízes,20,30,False,True
+3203346,ES,Marechal Floriano,20,20,True,True
+3203353,ES,Marilândia,20,30,False,True
+3203403,ES,Mimoso do Sul,20,20,True,True
+3203502,ES,Montanha,20,30,False,True
+3203601,ES,Mucurici,20,30,False,True
+3203700,ES,Muniz Freire,20,20,True,True
+3203809,ES,Muqui,20,20,True,True
+3203908,ES,Nova Venécia,20,30,False,True
+3204005,ES,Pancas,20,30,False,True
+3204054,ES,Pedro Canário,20,30,False,True
+3204104,ES,Pinheiros,20,40,False,False
+3204203,ES,Piúma,20,20,True,True
+3204252,ES,Ponto Belo,20,30,False,True
+3204302,ES,Presidente Kennedy,20,20,True,True
+3204351,ES,Rio Bananal,20,30,False,True
+3204401,ES,Rio Novo do Sul,20,20,True,True
+3204500,ES,Santa Leopoldina,20,20,True,True
+3204559,ES,Santa Maria de Jetibá,20,20,True,True
+3204609,ES,Santa Teresa,20,20,True,True
+3204658,ES,São Domingos do Norte,20,30,False,True
+3204708,ES,São Gabriel da Palha,20,30,False,True
+3204807,ES,São José do Calçado,20,20,True,True
+3204906,ES,São Mateus,20,40,False,False
+3204955,ES,São Roque do Canaã,20,20,True,True
+3205002,ES,Serra,20,20,True,True
+3205010,ES,Sooretama,20,30,False,True
+3205036,ES,Vargem Alta,20,20,True,True
+3205069,ES,Venda Nova do Imigrante,20,20,True,True
+3205101,ES,Viana,20,20,True,True
+3205150,ES,Vila Pavão,20,30,False,True
+3205176,ES,Vila Valério,20,30,False,True
+3205200,ES,Vila Velha,20,20,True,True
+3205309,ES,Vitória,20,20,True,True
+3300100,RJ,Angra dos Reis,20,20,True,True
+3300159,RJ,Aperibé,20,20,True,True
+3300209,RJ,Araruama,20,20,True,True
+3300225,RJ,Areal,20,20,True,True
+3300233,RJ,Armação dos Búzios,20,20,True,True
+3300258,RJ,Arraial do Cabo,20,20,True,True
+3300308,RJ,Barra do Piraí,20,20,True,True
+3300407,RJ,Barra Mansa,20,20,True,True
+3300456,RJ,Belford Roxo,20,20,True,True
+3300506,RJ,Bom Jardim,20,20,True,True
+3300605,RJ,Bom Jesus do Itabapoana,20,20,True,True
+3300704,RJ,Cabo Frio,20,20,True,True
+3300803,RJ,Cachoeiras de Macacu,20,20,True,True
+3300902,RJ,Cambuci,20,20,True,True
+3300936,RJ,Carapebus,20,20,True,True
+3300951,RJ,Comendador Levy Gasparian,20,20,True,True
+3301009,RJ,Campos dos Goytacazes,20,30,False,True
+3301108,RJ,Cantagalo,20,20,True,True
+3301157,RJ,Cardoso Moreira,20,30,False,True
+3301207,RJ,Carmo,20,20,True,True
+3301306,RJ,Casimiro de Abreu,20,20,True,True
+3301405,RJ,Conceição de Macabu,20,20,True,True
+3301504,RJ,Cordeiro,20,20,True,True
+3301603,RJ,Duas Barras,20,20,True,True
+3301702,RJ,Duque de Caxias,20,20,True,True
+3301801,RJ,Engenheiro Paulo de Frontin,20,20,True,True
+3301850,RJ,Guapimirim,20,20,True,True
+3301876,RJ,Iguaba Grande,20,20,True,True
+3301900,RJ,Itaboraí,20,20,True,True
+3302007,RJ,Itaguaí,20,20,True,True
+3302056,RJ,Italva,20,20,True,True
+3302106,RJ,Itaocara,20,20,True,True
+3302205,RJ,Itaperuna,20,20,True,True
+3302254,RJ,Itatiaia,20,20,True,True
+3302270,RJ,Japeri,20,20,True,True
+3302304,RJ,Laje do Muriaé,20,20,True,True
+3302403,RJ,Macaé,20,20,True,True
+3302452,RJ,Macuco,20,20,True,True
+3302502,RJ,Magé,20,20,True,True
+3302601,RJ,Mangaratiba,20,20,True,True
+3302700,RJ,Maricá,20,20,True,True
+3302809,RJ,Mendes,20,20,True,True
+3302858,RJ,Mesquita,20,20,True,True
+3302908,RJ,Miguel Pereira,20,20,True,True
+3303005,RJ,Miracema,20,20,True,True
+3303104,RJ,Natividade,20,20,True,True
+3303203,RJ,Nilópolis,20,20,True,True
+3303302,RJ,Niterói,20,20,True,True
+3303401,RJ,Nova Friburgo,20,20,True,True
+3303500,RJ,Nova Iguaçu,20,20,True,True
+3303609,RJ,Paracambi,20,20,True,True
+3303708,RJ,Paraíba do Sul,20,20,True,True
+3303807,RJ,Parati,20,20,True,True
+3303856,RJ,Paty do Alferes,20,20,True,True
+3303906,RJ,Petrópolis,20,20,True,True
+3303955,RJ,Pinheiral,20,20,True,True
+3304003,RJ,Piraí,20,20,True,True
+3304102,RJ,Porciúncula,20,20,True,True
+3304110,RJ,Porto Real,20,20,True,True
+3304128,RJ,Quatis,20,20,True,True
+3304144,RJ,Queimados,20,20,True,True
+3304151,RJ,Quissamã,20,20,True,True
+3304201,RJ,Resende,20,20,True,True
+3304300,RJ,Rio Bonito,20,20,True,True
+3304409,RJ,Rio Claro,20,20,True,True
+3304508,RJ,Rio das Flores,20,20,True,True
+3304524,RJ,Rio das Ostras,20,20,True,True
+3304557,RJ,Rio de Janeiro,20,20,True,True
+3304607,RJ,Santa Maria Madalena,20,20,True,True
+3304706,RJ,Santo Antônio de Pádua,20,20,True,True
+3304755,RJ,São Francisco de Itabapoana,20,30,False,True
+3304805,RJ,São Fidélis,20,20,True,True
+3304904,RJ,São Gonçalo,20,20,True,True
+3305000,RJ,São João da Barra,20,40,False,False
+3305109,RJ,São João de Meriti,20,20,True,True
+3305133,RJ,São José de Ubá,20,20,True,True
+3305158,RJ,São José do Vale do Rio Preto,20,20,True,True
+3305208,RJ,São Pedro da Aldeia,20,20,True,True
+3305307,RJ,São Sebastião do Alto,20,20,True,True
+3305406,RJ,Sapucaia,20,20,True,True
+3305505,RJ,Saquarema,20,20,True,True
+3305554,RJ,Seropédica,20,20,True,True
+3305604,RJ,Silva Jardim,20,20,True,True
+3305703,RJ,Sumidouro,20,20,True,True
+3305752,RJ,Tanguá,20,20,True,True
+3305802,RJ,Teresópolis,20,20,True,True
+3305901,RJ,Trajano de Moraes,20,20,True,True
+3306008,RJ,Três Rios,20,20,True,True
+3306107,RJ,Valença,20,20,True,True
+3306156,RJ,Varre-Sai,20,20,True,True
+3306206,RJ,Vassouras,20,20,True,True
+3306305,RJ,Volta Redonda,20,20,True,True
+3500105,SP,Adamantina,20,20,True,True
+3500204,SP,Adolfo,20,20,True,True
+3500303,SP,Aguai,20,20,True,True
+3500501,SP,Águas de Lindóia,20,20,True,True
+3500550,SP,Águas de Santa Bárbara,20,20,True,True
+3500600,SP,Águas de São Pedro,20,20,True,True
+3500709,SP,Agudos,20,20,True,True
+3500758,SP,Alambari,20,20,True,True
+3500808,SP,Alfredo Marcondes,20,20,True,True
+3500907,SP,Altair,20,20,True,True
+3501004,SP,Altinópolis,20,20,True,True
+3501103,SP,Alto Alegre,20,20,True,True
+3501152,SP,Alumínio,20,20,True,True
+3501202,SP,Álvares Florence,20,20,True,True
+3501301,SP,Álvares Machado,20,20,True,True
+3501400,SP,Álvaro de Carvalho,20,20,True,True
+3501509,SP,Alvinlândia,20,20,True,True
+3501608,SP,Americana,20,20,True,True
+3501707,SP,Américo Brasiliense,20,20,True,True
+3501806,SP,Américo de Campos,20,20,True,True
+3501905,SP,Amparo,20,20,True,True
+3502002,SP,Analândia,20,20,True,True
+3502101,SP,Andradina,20,20,True,True
+3502200,SP,Angatuba,20,20,True,True
+3502309,SP,Anhembi,20,20,True,True
+3502408,SP,Anhumas,20,20,True,True
+3502507,SP,Aparecida,20,20,True,True
+3502606,SP,Aparecida D'Oeste,20,20,True,True
+3502705,SP,Apiaí,20,30,False,True
+3502754,SP,Araçariguama,20,20,True,True
+3502804,SP,Araçatuba,20,20,True,True
+3502903,SP,Araçoiaba da Serra,20,20,True,True
+3503000,SP,Aramina,20,20,True,True
+3503109,SP,Arandu,20,20,True,True
+3503158,SP,Arapeí,20,20,True,True
+3503208,SP,Araraquara,20,20,True,True
+3503307,SP,Araras,20,20,True,True
+3503356,SP,Arco-Íris,20,20,True,True
+3503406,SP,Arealva,20,20,True,True
+3503505,SP,Areias,20,20,True,True
+3503604,SP,Areiópolis,20,20,True,True
+3503703,SP,Ariranha,20,20,True,True
+3503802,SP,Artur Nogueira,20,20,True,True
+3503901,SP,Arujá,20,20,True,True
+3503950,SP,Aspásia,20,20,True,True
+3504008,SP,Assis,20,20,True,True
+3504107,SP,Atibaia,20,20,True,True
+3504206,SP,Auriflama,20,20,True,True
+3504305,SP,Avaí,20,20,True,True
+3504404,SP,Avanhandava,20,20,True,True
+3504503,SP,Avaré,20,20,True,True
+3504602,SP,Bady Bassitt,20,20,True,True
+3504701,SP,Balbinos,20,20,True,True
+3504800,SP,Bálsamo,20,20,True,True
+3504909,SP,Bananal,20,20,True,True
+3505005,SP,Barão de Antonina,20,20,True,True
+3505104,SP,Barbosa,20,20,True,True
+3505203,SP,Bariri,20,20,True,True
+3505302,SP,Barra Bonita,20,20,True,True
+3505351,SP,Barra do Chapéu,20,40,False,False
+3505401,SP,Barra do Turvo,20,20,True,True
+3505500,SP,Barretos,20,20,True,True
+3505609,SP,Barrinha,20,20,True,True
+3505708,SP,Barueri,20,20,True,True
+3505807,SP,Bastos,20,20,True,True
+3505906,SP,Batatais,20,20,True,True
+3506003,SP,Bauru,20,20,True,True
+3506102,SP,Bebedouro,20,20,True,True
+3506201,SP,Bento de Abreu,20,20,True,True
+3506300,SP,Bernardino de Campos,20,20,True,True
+3506359,SP,Bertioga,20,20,True,True
+3506409,SP,Bilac,20,20,True,True
+3506508,SP,Birigui,20,20,True,True
+3506607,SP,Biritiba Mirim,20,20,True,True
+3506706,SP,Boa Esperança do Sul,20,20,True,True
+3506805,SP,Bocaina,20,20,True,True
+3506904,SP,Bofete,20,20,True,True
+3507001,SP,Boituva,20,20,True,True
+3507100,SP,Bom Jesus dos Perdões,20,20,True,True
+3507209,SP,Borá,20,20,True,True
+3507308,SP,Boracéia,20,20,True,True
+3507407,SP,Borborema,20,20,True,True
+3507456,SP,Borebi,20,20,True,True
+3507506,SP,Botucatu,20,20,True,True
+3507605,SP,Bragança Paulista,20,20,True,True
+3507704,SP,Braúna,20,20,True,True
+3507753,SP,Brejo Alegre,20,20,True,True
+3507803,SP,Brodowski,20,20,True,True
+3507902,SP,Brotas,20,20,True,True
+3508009,SP,Buri,20,20,True,True
+3508108,SP,Buritama,20,20,True,True
+3508207,SP,Buritizal,20,20,True,True
+3508306,SP,Cabrália Paulista,20,20,True,True
+3508405,SP,Cabreúva,20,20,True,True
+3508504,SP,Caçapava,20,20,True,True
+3508603,SP,Cachoeira Paulista,20,20,True,True
+3508702,SP,Caconde,20,20,True,True
+3508801,SP,Cafelândia,20,20,True,True
+3508900,SP,Caiabu,20,20,True,True
+3509007,SP,Caieiras,20,20,True,True
+3509106,SP,Caiuá,20,20,True,True
+3509205,SP,Cajamar,20,20,True,True
+3509254,SP,Cajati,20,20,True,True
+3509304,SP,Cajobi,20,20,True,True
+3509403,SP,Cajuru,20,20,True,True
+3509452,SP,Campina do Monte Alegre,20,20,True,True
+3509502,SP,Campinas,20,20,True,True
+3509601,SP,Campo Limpo Paulista,20,20,True,True
+3509809,SP,Campos Novos Paulista,20,20,True,True
+3509908,SP,Cananéia,20,20,True,True
+3509957,SP,Canas,20,20,True,True
+3510005,SP,Cândido Mota,20,20,True,True
+3510104,SP,Cândido Rodrigues,20,20,True,True
+3510153,SP,Canitar,20,20,True,True
+3510203,SP,Capão Bonito,20,20,True,True
+3510302,SP,Capela do Alto,20,20,True,True
+3510401,SP,Capivari,20,20,True,True
+3510500,SP,Caraguatatuba,20,20,True,True
+3510609,SP,Carapicuíba,20,20,True,True
+3510708,SP,Cardoso,20,20,True,True
+3510807,SP,Casa Branca,20,20,True,True
+3510906,SP,Cássia dos Coqueiros,20,20,True,True
+3511003,SP,Castilho,20,20,True,True
+3511102,SP,Catanduva,20,20,True,True
+3511201,SP,Catiguá,20,20,True,True
+3511300,SP,Cedral,20,20,True,True
+3511409,SP,Cerqueira César,20,20,True,True
+3511508,SP,Cerquilho,20,20,True,True
+3511607,SP,Cesário Lange,20,20,True,True
+3511706,SP,Charqueada,20,20,True,True
+3511904,SP,Clementina,20,20,True,True
+3512001,SP,Colina,20,20,True,True
+3512100,SP,Colômbia,20,20,True,True
+3512209,SP,Conchal,20,20,True,True
+3512308,SP,Conchas,20,20,True,True
+3512407,SP,Cordeirópolis,20,20,True,True
+3512506,SP,Coroados,20,20,True,True
+3512605,SP,Coronel Macedo,20,20,True,True
+3512704,SP,Corumbataí,20,20,True,True
+3512803,SP,Cosmópolis,20,20,True,True
+3512902,SP,Cosmorama,20,20,True,True
+3513009,SP,Cotia,20,20,True,True
+3513108,SP,Cravinhos,20,20,True,True
+3513207,SP,Cristais Paulista,20,20,True,True
+3513306,SP,Cruzália,20,20,True,True
+3513405,SP,Cruzeiro,20,20,True,True
+3513504,SP,Cubatão,20,20,True,True
+3513603,SP,Cunha,20,20,True,True
+3513702,SP,Descalvado,20,20,True,True
+3513801,SP,Diadema,20,20,True,True
+3513850,SP,Dirce Reis,20,20,True,True
+3513900,SP,Divinolândia,20,40,False,False
+3514007,SP,Dobrada,20,20,True,True
+3514106,SP,Dois Córregos,20,20,True,True
+3514205,SP,Dolcinópolis,20,20,True,True
+3514304,SP,Dourado,20,20,True,True
+3514403,SP,Dracena,20,20,True,True
+3514502,SP,Duartina,20,20,True,True
+3514601,SP,Dumont,20,20,True,True
+3514700,SP,Echaporã,20,20,True,True
+3514809,SP,Eldorado,20,20,True,True
+3514908,SP,Elias Fausto,20,20,True,True
+3514924,SP,Elisiário,20,20,True,True
+3514957,SP,Embaúba,20,20,True,True
+3515004,SP,Embu das Artes,20,20,True,True
+3515103,SP,Embu-Guaçu,20,20,True,True
+3515129,SP,Emilianópolis,20,20,True,True
+3515152,SP,Engenheiro Coelho,20,20,True,True
+3515186,SP,Espírito Santo do Pinhal,20,20,True,True
+3515194,SP,Espírito Santo do Turvo,20,20,True,True
+3515202,SP,Estrela D'Oeste,20,20,True,True
+3515301,SP,Estrela do Norte,20,20,True,True
+3515350,SP,Euclides da Cunha Paulista,20,20,True,True
+3515400,SP,Fartura,20,20,True,True
+3515509,SP,Fernandópolis,20,20,True,True
+3515608,SP,Fernando Prestes,20,20,True,True
+3515657,SP,Fernão,20,20,True,True
+3515707,SP,Ferraz de Vasconcelos,20,20,True,True
+3515806,SP,Flora Rica,20,20,True,True
+3515905,SP,Floreal,20,20,True,True
+3516002,SP,Flórida Paulista,20,20,True,True
+3516101,SP,Florínea,20,20,True,True
+3516200,SP,Franca,20,20,True,True
+3516309,SP,Francisco Morato,20,20,True,True
+3516408,SP,Franco da Rocha,20,20,True,True
+3516507,SP,Gabriel Monteiro,20,20,True,True
+3516606,SP,Gália,20,20,True,True
+3516705,SP,Garça,20,20,True,True
+3516804,SP,Gastão Vidigal,20,20,True,True
+3516853,SP,Gavião Peixoto,20,20,True,True
+3516903,SP,General Salgado,20,20,True,True
+3517000,SP,Getulina,20,20,True,True
+3517109,SP,Glicério,20,20,True,True
+3517208,SP,Guaiçara,20,20,True,True
+3517307,SP,Guaimbê,20,20,True,True
+3517406,SP,Guaíra,20,20,True,True
+3517505,SP,Guapiaçu,20,20,True,True
+3517604,SP,Guapiara,20,20,True,True
+3517703,SP,Guará,20,20,True,True
+3517802,SP,Guaraçaí,20,20,True,True
+3517901,SP,Guaraci,20,20,True,True
+3518008,SP,Guarani D'Oeste,20,20,True,True
+3518107,SP,Guarantã,20,20,True,True
+3518206,SP,Guararapes,20,20,True,True
+3518305,SP,Guararema,20,20,True,True
+3518404,SP,Guaratinguetá,20,20,True,True
+3518503,SP,Guareí,20,20,True,True
+3518602,SP,Guariba,20,20,True,True
+3518701,SP,Guarujá,20,20,True,True
+3518800,SP,Guarulhos,20,20,True,True
+3518859,SP,Guatapará,20,20,True,True
+3518909,SP,Guzolândia,20,20,True,True
+3519006,SP,Herculândia,20,20,True,True
+3519055,SP,Holambra,20,20,True,True
+3519071,SP,Hortolândia,20,20,True,True
+3519105,SP,Iacanga,20,20,True,True
+3519204,SP,Iacri,20,20,True,True
+3519253,SP,Iaras,20,20,True,True
+3519303,SP,Ibaté,20,20,True,True
+3519402,SP,Ibirá,20,20,True,True
+3519501,SP,Ibirarema,20,20,True,True
+3519600,SP,Ibitinga,20,20,True,True
+3519709,SP,Ibiúna,20,20,True,True
+3519808,SP,Icém,20,20,True,True
+3519907,SP,Iepê,20,20,True,True
+3520004,SP,Igaraçu do Tietê,20,20,True,True
+3520103,SP,Igarapava,20,20,True,True
+3520202,SP,Igaratá,20,20,True,True
+3520301,SP,Iguape,20,20,True,True
+3520426,SP,Ilha Comprida,20,20,True,True
+3520442,SP,Ilha Solteira,20,20,True,True
+3520509,SP,Indaiatuba,20,20,True,True
+3520608,SP,Indiana,20,20,True,True
+3520707,SP,Indiaporã,20,20,True,True
+3520806,SP,Inúbia Paulista,20,20,True,True
+3520905,SP,Ipaussu,20,20,True,True
+3521002,SP,Iperó,20,20,True,True
+3521101,SP,Ipeúna,20,20,True,True
+3521150,SP,Ipiguá,20,20,True,True
+3521200,SP,Iporanga,20,20,True,True
+3521309,SP,Ipuã,20,20,True,True
+3521408,SP,Iracemápolis,20,20,True,True
+3521507,SP,Irapuã,20,20,True,True
+3521606,SP,Irapuru,20,20,True,True
+3521705,SP,Itaberá,20,20,True,True
+3521804,SP,Itaí,20,20,True,True
+3521903,SP,Itajobi,20,20,True,True
+3522000,SP,Itaju,20,20,True,True
+3522109,SP,Itanhaém,20,20,True,True
+3522158,SP,Itaóca,20,20,True,True
+3522208,SP,Itapecerica da Serra,20,20,True,True
+3522307,SP,Itapetininga,20,20,True,True
+3522406,SP,Itapeva,20,20,True,True
+3522505,SP,Itapevi,20,20,True,True
+3522604,SP,Itapira,20,20,True,True
+3522653,SP,Itapirapuã Paulista,20,40,False,False
+3522703,SP,Itápolis,20,20,True,True
+3522802,SP,Itaporanga,20,20,True,True
+3522901,SP,Itapuí,20,20,True,True
+3523008,SP,Itapura,20,20,True,True
+3523107,SP,Itaquaquecetuba,20,20,True,True
+3523206,SP,Itarare,20,30,False,True
+3523305,SP,Itariri,20,20,True,True
+3523404,SP,Itatiba,20,20,True,True
+3523503,SP,Itatinga,20,20,True,True
+3523602,SP,Itirapina,20,20,True,True
+3523701,SP,Itirapuã,20,20,True,True
+3523800,SP,Itobi,20,20,True,True
+3523909,SP,Itu,20,20,True,True
+3524006,SP,Itupeva,20,20,True,True
+3524105,SP,Ituverava,20,20,True,True
+3524204,SP,Jaborandi,20,20,True,True
+3524303,SP,Jaboticabal,20,20,True,True
+3524402,SP,Jacareí,20,20,True,True
+3524501,SP,Jaci,20,20,True,True
+3524600,SP,Jacupiranga,20,20,True,True
+3524709,SP,Jaguariúna,20,20,True,True
+3524808,SP,Jales,20,20,True,True
+3524907,SP,Jambeiro,20,20,True,True
+3525003,SP,Jandira,20,20,True,True
+3525102,SP,Jardinópolis,20,20,True,True
+3525201,SP,Jarinu,20,20,True,True
+3525300,SP,Jaú,20,20,True,True
+3525409,SP,Jeriquara,20,20,True,True
+3525508,SP,Joanópolis,20,20,True,True
+3525607,SP,João Ramalho,20,20,True,True
+3525706,SP,José Bonifácio,20,20,True,True
+3525805,SP,Júlio Mesquita,20,20,True,True
+3525854,SP,Jumirim,20,20,True,True
+3525904,SP,Jundiaí,20,20,True,True
+3526001,SP,Junqueirópolis,20,20,True,True
+3526100,SP,Juquiá,20,20,True,True
+3526209,SP,Juquitiba,20,20,True,True
+3526308,SP,Lagoinha,20,30,False,True
+3526407,SP,Laranjal Paulista,20,20,True,True
+3526506,SP,Lavínia,20,20,True,True
+3526605,SP,Lavrinhas,20,20,True,True
+3526704,SP,Leme,20,20,True,True
+3526803,SP,Lençóis Paulista,20,20,True,True
+3526902,SP,Limeira,20,20,True,True
+3527009,SP,Lindóia,20,20,True,True
+3527108,SP,Lins,20,20,True,True
+3527207,SP,Lorena,20,20,True,True
+3527256,SP,Lourdes,20,20,True,True
+3527306,SP,Louveira,20,20,True,True
+3527405,SP,Lucélia,20,20,True,True
+3527504,SP,Lucianópolis,20,20,True,True
+3527603,SP,Luís Antônio,20,20,True,True
+3527702,SP,Luiziânia,20,20,True,True
+3527801,SP,Lupércio,20,20,True,True
+3527900,SP,Lutécia,20,20,True,True
+3528007,SP,Macatuba,20,20,True,True
+3528106,SP,Macaubal,20,20,True,True
+3528205,SP,Macedônia,20,20,True,True
+3528304,SP,Magda,20,20,True,True
+3528403,SP,Mairinque,20,20,True,True
+3528502,SP,Mairiporã,20,20,True,True
+3528601,SP,Manduri,20,20,True,True
+3528700,SP,Marabá Paulista,20,20,True,True
+3528809,SP,Maracaí,20,20,True,True
+3528858,SP,Marapoama,20,20,True,True
+3528908,SP,Mariápolis,20,20,True,True
+3529005,SP,Marília,20,20,True,True
+3529104,SP,Marinópolis,20,20,True,True
+3529203,SP,Martinópolis,20,20,True,True
+3529302,SP,Matão,20,20,True,True
+3529401,SP,Mauá,20,20,True,True
+3529500,SP,Mendonça,20,20,True,True
+3529609,SP,Meridiano,20,20,True,True
+3529658,SP,Mesópolis,20,20,True,True
+3529708,SP,Miguelópolis,20,20,True,True
+3529807,SP,Mineiros do Tietê,20,20,True,True
+3529906,SP,Miracatu,20,20,True,True
+3530003,SP,Mira Estrela,20,20,True,True
+3530102,SP,Mirandópolis,20,20,True,True
+3530201,SP,Mirante do Paranapanema,20,20,True,True
+3530300,SP,Mirassol,20,20,True,True
+3530409,SP,Mirassolândia,20,20,True,True
+3530508,SP,Mococa,20,20,True,True
+3530607,SP,Mogi das Cruzes,20,20,True,True
+3530706,SP,Mogi Guaçu,20,20,True,True
+3530805,SP,Mogi Mirim,20,20,True,True
+3530904,SP,Mombuca,20,20,True,True
+3531001,SP,Monções,20,20,True,True
+3531100,SP,Mongaguá,20,20,True,True
+3531209,SP,Monte Alegre do Sul,20,20,True,True
+3531308,SP,Monte Alto,20,20,True,True
+3531407,SP,Monte Aprazível,20,20,True,True
+3531506,SP,Monte Azul Paulista,20,20,True,True
+3531605,SP,Monte Castelo,20,20,True,True
+3531704,SP,Monteiro Lobato,20,30,False,True
+3531803,SP,Monte Mor,20,20,True,True
+3531902,SP,Morro Agudo,20,20,True,True
+3532009,SP,Morungaba,20,20,True,True
+3532058,SP,Motuca,20,20,True,True
+3532108,SP,Murutinga do Sul,20,20,True,True
+3532157,SP,Nantes,20,20,True,True
+3532207,SP,Narandiba,20,20,True,True
+3532306,SP,Natividade da Serra,20,20,True,True
+3532405,SP,Nazaré Paulista,20,20,True,True
+3532504,SP,Neves Paulista,20,20,True,True
+3532603,SP,Nhandeara,20,20,True,True
+3532702,SP,Nipoã,20,20,True,True
+3532801,SP,Nova Aliança,20,20,True,True
+3532827,SP,Nova Campina,20,20,True,True
+3532843,SP,Nova Canaã Paulista,20,20,True,True
+3532868,SP,Nova Castilho,20,20,True,True
+3532900,SP,Nova Europa,20,20,True,True
+3533007,SP,Nova Granada,20,20,True,True
+3533106,SP,Nova Guataporanga,20,20,True,True
+3533205,SP,Nova Independência,20,20,True,True
+3533254,SP,Novais,20,20,True,True
+3533304,SP,Nova Luzitânia,20,20,True,True
+3533403,SP,Nova Odessa,20,20,True,True
+3533502,SP,Novo Horizonte,20,20,True,True
+3533601,SP,Nuporanga,20,20,True,True
+3533700,SP,Ocaucu,20,20,True,True
+3533809,SP,Óleo,20,20,True,True
+3533908,SP,Olímpia,20,20,True,True
+3534005,SP,Onda Verde,20,20,True,True
+3534104,SP,Oriente,20,20,True,True
+3534203,SP,Orindiúva,20,20,True,True
+3534302,SP,Orlândia,20,20,True,True
+3534401,SP,Osasco,20,20,True,True
+3534500,SP,Oscar Bressane,20,20,True,True
+3534609,SP,Osvaldo Cruz,20,20,True,True
+3534708,SP,Ourinhos,20,20,True,True
+3534757,SP,Ouroeste,20,20,True,True
+3534807,SP,Ouro Verde,20,20,True,True
+3534906,SP,Pacaembu,20,20,True,True
+3535002,SP,Palestina,20,20,True,True
+3535101,SP,Palmares Paulista,20,20,True,True
+3535200,SP,Palmeira D'Oeste,20,20,True,True
+3535309,SP,Palmital,20,20,True,True
+3535408,SP,Panorama,20,20,True,True
+3535507,SP,Paraguaçu Paulista,20,20,True,True
+3535606,SP,Paraibuna,20,20,True,True
+3535705,SP,Paraíso,20,20,True,True
+3535804,SP,Paranapanema,20,20,True,True
+3535903,SP,Paranapuã,20,20,True,True
+3536000,SP,Parapuã,20,20,True,True
+3536109,SP,Pardinho,20,20,True,True
+3536208,SP,Pariquera-Açu,20,20,True,True
+3536257,SP,Parisi,20,20,True,True
+3536307,SP,Patrocínio Paulista,20,20,True,True
+3536406,SP,Paulicéia,20,20,True,True
+3536505,SP,Paulínia,20,20,True,True
+3536570,SP,Paulistânia,20,20,True,True
+3536604,SP,Paulo de Faria,20,20,True,True
+3536703,SP,Pederneiras,20,20,True,True
+3536802,SP,Pedra Bela,20,20,True,True
+3536901,SP,Pedranópolis,20,20,True,True
+3537008,SP,Pedregulho,20,20,True,True
+3537107,SP,Pedreira,20,20,True,True
+3537156,SP,Pedrinhas Paulista,20,20,True,True
+3537206,SP,Pedro de Toledo,20,20,True,True
+3537305,SP,Penápolis,20,20,True,True
+3537404,SP,Pereira Barreto,20,20,True,True
+3537503,SP,Pereiras,20,20,True,True
+3537602,SP,Peruíbe,20,20,True,True
+3537701,SP,Piacatu,20,20,True,True
+3537800,SP,Piedade,20,20,True,True
+3537909,SP,Pilar do Sul,20,20,True,True
+3538006,SP,Pindamonhangaba,20,20,True,True
+3538105,SP,Pindorama,20,20,True,True
+3538204,SP,Pinhalzinho,20,20,True,True
+3538303,SP,Piquerobi,20,20,True,True
+3538501,SP,Piquete,20,20,True,True
+3538600,SP,Piracaia,20,20,True,True
+3538709,SP,Piracicaba,20,20,True,True
+3538808,SP,Piraju,20,20,True,True
+3538907,SP,Pirajuí,20,20,True,True
+3539004,SP,Pirangi,20,20,True,True
+3539103,SP,Pirapora do Bom Jesus,20,20,True,True
+3539202,SP,Pirapozinho,20,20,True,True
+3539301,SP,Pirassununga,20,20,True,True
+3539400,SP,Piratininga,20,20,True,True
+3539509,SP,Pitangueiras,20,20,True,True
+3539608,SP,Planalto,20,20,True,True
+3539707,SP,Platina,20,20,True,True
+3539806,SP,Poá,20,20,True,True
+3539905,SP,Poloni,20,20,True,True
+3540002,SP,Pompéia,20,20,True,True
+3540101,SP,Pongaí,20,20,True,True
+3540200,SP,Pontal,20,20,True,True
+3540259,SP,Pontalinda,20,20,True,True
+3540309,SP,Pontes Gestal,20,20,True,True
+3540408,SP,Populina,20,20,True,True
+3540507,SP,Porangaba,20,20,True,True
+3540606,SP,Porto Feliz,20,20,True,True
+3540705,SP,Porto Ferreira,20,20,True,True
+3540754,SP,Potim,20,20,True,True
+3540804,SP,Potirendaba,20,20,True,True
+3540853,SP,Pracinha,20,20,True,True
+3540903,SP,Pradópolis,20,20,True,True
+3541000,SP,Praia Grande,20,20,True,True
+3541059,SP,Pratânia,20,20,True,True
+3541109,SP,Presidente Alves,20,20,True,True
+3541208,SP,Presidente Bernardes,20,20,True,True
+3541307,SP,Presidente Epitácio,20,20,True,True
+3541406,SP,Presidente Prudente,20,20,True,True
+3541505,SP,Presidente Venceslau,20,20,True,True
+3541604,SP,Promissão,20,20,True,True
+3541653,SP,Quadra,20,20,True,True
+3541703,SP,Quatá,20,20,True,True
+3541802,SP,Queiroz,20,20,True,True
+3541901,SP,Queluz,20,20,True,True
+3542008,SP,Quintana,20,20,True,True
+3542107,SP,Rafard,20,20,True,True
+3542206,SP,Rancharia,20,20,True,True
+3542305,SP,Redenção da Serra,20,30,False,True
+3542404,SP,Regente Feijó,20,20,True,True
+3542503,SP,Reginopolis,20,20,True,True
+3542602,SP,Registro,20,20,True,True
+3542701,SP,Restinga,20,20,True,True
+3542800,SP,Ribeira,20,20,True,True
+3542909,SP,Ribeirão Bonito,20,20,True,True
+3543006,SP,Ribeirão Branco,20,20,True,True
+3543105,SP,Ribeirão Corrente,20,20,True,True
+3543204,SP,Ribeirão do Sul,20,20,True,True
+3543238,SP,Ribeirão dos Índios,20,20,True,True
+3543253,SP,Ribeirão Grande,20,20,True,True
+3543303,SP,Ribeirão Pires,20,20,True,True
+3543402,SP,Ribeirão Preto,20,20,True,True
+3543501,SP,Riversul,20,30,False,True
+3543600,SP,Rifaina,20,20,True,True
+3543709,SP,Rincão,20,20,True,True
+3543808,SP,Rinópolis,20,20,True,True
+3543907,SP,Rio Claro,20,20,True,True
+3544004,SP,Rio das Pedras,20,20,True,True
+3544103,SP,Rio Grande da Serra,20,20,True,True
+3544202,SP,Riolândia,20,20,True,True
+3544251,SP,Rosana,20,20,True,True
+3544301,SP,Roseira,20,20,True,True
+3544400,SP,Rubiácea,20,20,True,True
+3544509,SP,Rubinéia,20,20,True,True
+3544608,SP,Sabino,20,20,True,True
+3544707,SP,Sagres,20,20,True,True
+3544806,SP,Sales,20,20,True,True
+3544905,SP,Sales Oliveira,20,20,True,True
+3545001,SP,Salesópolis,20,20,True,True
+3545100,SP,Salmourão,20,20,True,True
+3545159,SP,Saltinho,20,20,True,True
+3545209,SP,Salto,20,20,True,True
+3545308,SP,Salto de Pirapora,20,20,True,True
+3545407,SP,Salto Grande,20,20,True,True
+3545506,SP,Sandovalina,20,20,True,True
+3545605,SP,Santa Adélia,20,20,True,True
+3545704,SP,Santa Albertina,20,20,True,True
+3545803,SP,Santa Bárbara D'Oeste,20,20,True,True
+3546009,SP,Santa Branca,20,20,True,True
+3546108,SP,Santa Clara D'Oeste,20,20,True,True
+3546207,SP,Santa Cruz da Conceic?o,20,20,True,True
+3546256,SP,Santa Cruz da Esperança,20,20,True,True
+3546306,SP,Santa Cruz das Palmeiras,20,20,True,True
+3546405,SP,Santa Cruz do Rio Pardo,20,20,True,True
+3546504,SP,Santa Ernestina,20,20,True,True
+3546603,SP,Santa Fé do Sul,20,20,True,True
+3546702,SP,Santa Gertrudes,20,20,True,True
+3546801,SP,Santa Isabel,20,20,True,True
+3546900,SP,Santa Lúcia,20,20,True,True
+3547007,SP,Santa Maria da Serra,20,20,True,True
+3547106,SP,Santa Mercedes,20,20,True,True
+3547205,SP,Santana da Ponte Pensa,20,20,True,True
+3547304,SP,Santana de Parnaíba,20,20,True,True
+3547403,SP,Santa Rita D'Oeste,20,20,True,True
+3547502,SP,Santa Rita do Passa Quatro,20,20,True,True
+3547601,SP,Santa Rosa de Viterbo,20,20,True,True
+3547650,SP,Santa Salete,20,20,True,True
+3547700,SP,Santo Anastácio,20,20,True,True
+3547809,SP,Santo André,20,20,True,True
+3547908,SP,Santo Antônio da Alegria,20,20,True,True
+3548005,SP,Santo Antônio de Posse,20,20,True,True
+3548054,SP,Santo Antônio do Aracanguá,20,20,True,True
+3548104,SP,Santo Antônio do Jardim,20,30,False,True
+3548302,SP,Santo Expedito,20,20,True,True
+3548401,SP,Santópolis do Aguapeí,20,20,True,True
+3548500,SP,Santos,20,20,True,True
+3548708,SP,São Bernardo do Campo,20,20,True,True
+3548807,SP,São Caetano do Sul,20,20,True,True
+3548906,SP,São Carlos,20,20,True,True
+3549003,SP,São Francisco,20,20,True,True
+3549102,SP,São João da Boa Vista,20,20,True,True
+3549201,SP,São João das Duas Pontes,20,20,True,True
+3549250,SP,São João de Iracema,20,20,True,True
+3549300,SP,São João do Pau d'Alho,20,20,True,True
+3549409,SP,São Joaquim da Barra,20,20,True,True
+3549508,SP,São José da Bela Vista,20,20,True,True
+3549607,SP,São José do Barreiro,20,20,True,True
+3549706,SP,São José do Rio Pardo,20,20,True,True
+3549805,SP,São José do Rio Preto,20,20,True,True
+3549904,SP,São José dos Campos,20,20,True,True
+3549953,SP,São Lourenço da Serra,20,20,True,True
+3550001,SP,São Luiz do Paraitinga,20,30,False,True
+3550100,SP,São Manuel,20,20,True,True
+3550209,SP,São Miguel Arcanjo,20,20,True,True
+3550308,SP,São Paulo,20,20,True,True
+3550407,SP,São Pedro,20,20,True,True
+3550506,SP,São Pedro do Turvo,20,20,True,True
+3550605,SP,São Roque,20,20,True,True
+3550704,SP,São Sebastião,20,20,True,True
+3550803,SP,São Sebastião da Grama,20,30,False,True
+3550902,SP,São Simão,20,20,True,True
+3551009,SP,São Vicente,20,20,True,True
+3551108,SP,Sarapuí,20,20,True,True
+3551207,SP,Sarutaiá,20,20,True,True
+3551306,SP,Sebastianópolis do Sul,20,20,True,True
+3551405,SP,Serra Azul,20,20,True,True
+3551504,SP,Serrana,20,20,True,True
+3551603,SP,Serra Negra,20,20,True,True
+3551702,SP,Sertãozinho,20,20,True,True
+3551801,SP,Sete Barras,20,20,True,True
+3551900,SP,Severínia,20,20,True,True
+3552007,SP,Silveiras,20,20,True,True
+3552106,SP,Socorro,20,20,True,True
+3552205,SP,Sorocaba,20,20,True,True
+3552304,SP,Sud Mennucci,20,20,True,True
+3552403,SP,Sumaré,20,20,True,True
+3552502,SP,Suzano,20,20,True,True
+3552551,SP,Suzanápolis,20,20,True,True
+3552601,SP,Tabapuã,20,20,True,True
+3552700,SP,Tabatinga,20,20,True,True
+3552809,SP,Taboão da Serra,20,20,True,True
+3552908,SP,Taciba,20,20,True,True
+3553005,SP,Taguaí,20,20,True,True
+3553104,SP,Taiaçu,20,20,True,True
+3553203,SP,Taiúva,20,20,True,True
+3553302,SP,Tambaú,20,20,True,True
+3553401,SP,Tanabi,20,20,True,True
+3553500,SP,Tapiraí,20,20,True,True
+3553609,SP,Tapiratiba,20,20,True,True
+3553658,SP,Taquaral,20,20,True,True
+3553708,SP,Taquaritinga,20,20,True,True
+3553807,SP,Taquarituba,20,20,True,True
+3553856,SP,Taquarivaí,20,20,True,True
+3553906,SP,Tarabai,20,20,True,True
+3553955,SP,Tarumã,20,20,True,True
+3554003,SP,Tatuí,20,20,True,True
+3554102,SP,Taubaté,20,20,True,True
+3554201,SP,Tejupá,20,20,True,True
+3554300,SP,Teodoro Sampaio,20,20,True,True
+3554409,SP,Terra Roxa,20,20,True,True
+3554508,SP,Tietê,20,20,True,True
+3554607,SP,Timburi,20,20,True,True
+3554656,SP,Torre de Pedra,20,20,True,True
+3554706,SP,Torrinha,20,20,True,True
+3554755,SP,Trabiju,20,20,True,True
+3554805,SP,Tremembé,20,20,True,True
+3554904,SP,Três Fronteiras,20,20,True,True
+3554953,SP,Tuiuti,20,20,True,True
+3555000,SP,Tupã,20,20,True,True
+3555109,SP,Tupi Paulista,20,20,True,True
+3555208,SP,Turiúba,20,20,True,True
+3555307,SP,Turmalina,20,20,True,True
+3555356,SP,Ubarana,20,20,True,True
+3555406,SP,Ubatuba,20,20,True,True
+3555505,SP,Ubirajara,20,20,True,True
+3555604,SP,Uchoa,20,20,True,True
+3555703,SP,União Paulista,20,20,True,True
+3555802,SP,Urânia,20,20,True,True
+3555901,SP,Uru,20,20,True,True
+3556008,SP,Urupês,20,20,True,True
+3556107,SP,Valentim Gentil,20,20,True,True
+3556206,SP,Valinhos,20,20,True,True
+3556305,SP,Valparaíso,20,20,True,True
+3556354,SP,Vargem,20,20,True,True
+3556404,SP,Vargem Grande do Sul,20,20,True,True
+3556453,SP,Vargem Grande Paulista,20,20,True,True
+3556503,SP,Várzea Paulista,20,20,True,True
+3556602,SP,Vera Cruz,20,20,True,True
+3556701,SP,Vinhedo,20,20,True,True
+3556800,SP,Viradouro,20,20,True,True
+3556909,SP,Vista Alegre do Alto,20,20,True,True
+3556958,SP,Vitória Brasil,20,20,True,True
+3557006,SP,Votorantim,20,20,True,True
+3557105,SP,Votuporanga,20,20,True,True
+3557154,SP,Zacarias,20,20,True,True
+3557204,SP,Chavantes,20,20,True,True
+3557303,SP,Estiva Gerbi,20,20,True,True
+4100103,PR,Abatiá,20,30,False,True
+4100202,PR,Adrianópolis,20,20,True,True
+4100301,PR,Agudos do Sul,20,40,False,False
+4100459,PR,Altamira do Paraná,20,40,False,False
+4100509,PR,Altônia,20,40,False,False
+4100608,PR,Alto Paraná,20,20,True,True
+4100707,PR,Alto Piquiri,20,40,False,False
+4100806,PR,Alvorada do Sul,20,20,True,True
+4100905,PR,Amaporã,20,20,True,True
+4101051,PR,Anahy,20,40,False,False
+4101101,PR,Andirá,20,20,True,True
+4101150,PR,Ângulo,20,20,True,True
+4101200,PR,Antonina,20,20,True,True
+4101408,PR,Apucarana,20,20,True,True
+4101507,PR,Arapongas,20,30,False,True
+4101853,PR,Ariranha do Ivaí,20,40,False,False
+4101903,PR,Assaí,20,20,True,True
+4102000,PR,Assis Chateaubriand,20,40,False,False
+4102109,PR,Astorga,20,20,True,True
+4102208,PR,Atalaia,20,20,True,True
+4102406,PR,Bandeirantes,20,20,True,True
+4102505,PR,Barbosa Ferraz,20,40,False,False
+4102703,PR,Barra do Jacaré,20,20,True,True
+4102802,PR,Bela Vista do Paraíso,20,20,True,True
+4103107,PR,Bocaiúva do Sul,20,30,False,True
+4103206,PR,Bom Sucesso,20,30,False,True
+4103305,PR,Borrazópolis,20,30,False,True
+4103370,PR,Brasilândia do Sul,20,40,False,False
+4103404,PR,Cafeara,20,20,True,True
+4103479,PR,Cafezal do Sul,20,40,False,False
+4103503,PR,Califórnia,20,30,False,True
+4103602,PR,Cambará,20,20,True,True
+4103701,PR,Cambé,20,20,True,True
+4103800,PR,Cambira,20,30,False,True
+4104006,PR,Campina Grande do Sul,20,20,True,True
+4104709,PR,Carlópolis,20,20,True,True
+4105102,PR,Centenário do Sul,20,20,True,True
+4105201,PR,Cerro Azul,20,40,False,False
+4105508,PR,Cianorte,20,40,False,False
+4105607,PR,Cidade Gaúcha,20,30,False,True
+4105904,PR,Colorado,20,20,True,True
+4106001,PR,Congonhinhas,20,30,False,True
+4106100,PR,Conselheiro Mairinck,20,30,False,True
+4106407,PR,Cornélio Procópio,20,20,True,True
+4106605,PR,Cruzeiro do Oeste,20,40,False,False
+4106704,PR,Cruzeiro do Sul,20,20,True,True
+4106852,PR,Cruzmaltina,20,30,False,True
+4107009,PR,Curiúva,20,40,False,False
+4107108,PR,Diamante do Norte,20,20,True,True
+4107256,PR,Douradina,20,30,False,True
+4107306,PR,Doutor Camargo,20,30,False,True
+4107504,PR,Engenheiro Beltrão,20,30,False,True
+4107520,PR,Esperança Nova,20,40,False,False
+4107538,PR,Entre Rios do Oeste,20,40,False,False
+4107603,PR,Faxinal,20,30,False,True
+4107702,PR,Fênix,20,30,False,True
+4107751,PR,Figueira,20,40,False,False
+4107801,PR,Floraí,20,20,True,True
+4107900,PR,Floresta,20,30,False,True
+4108007,PR,Florestópolis,20,20,True,True
+4108106,PR,Flórida,20,20,True,True
+4108205,PR,Formosa do Oeste,20,40,False,False
+4108320,PR,Francisco Alves,20,40,False,False
+4108551,PR,Godoy Moreira,20,40,False,False
+4108700,PR,Grandes Rios,20,40,False,False
+4108809,PR,Guaíra,20,40,False,False
+4108908,PR,Guairaçá,20,20,True,True
+4109005,PR,Guapirama,20,30,False,True
+4109104,PR,Guaporema,20,20,True,True
+4109203,PR,Guaraci,20,20,True,True
+4109500,PR,Guaraqueçaba,20,20,True,True
+4109609,PR,Guaratuba,20,20,True,True
+4109708,PR,Ibaiti,20,40,False,False
+4109807,PR,Ibiporã,20,20,True,True
+4109906,PR,Icaraíma,20,30,False,True
+4110003,PR,Iguaraçu,20,20,True,True
+4110052,PR,Iguatu,20,40,False,False
+4110300,PR,Inajá,20,20,True,True
+4110409,PR,Indianópolis,20,30,False,True
+4110607,PR,Iporã,20,40,False,False
+4110805,PR,Iretama,20,40,False,False
+4110904,PR,Itaguajé,20,20,True,True
+4111001,PR,Itambaracá,20,20,True,True
+4111100,PR,Itambé,20,30,False,True
+4111308,PR,Itaúna do Sul,20,20,True,True
+4111555,PR,Ivaté,20,30,False,True
+4111605,PR,Ivatuba,20,30,False,True
+4111704,PR,Jaboti,20,30,False,True
+4111803,PR,Jacarezinho,20,20,True,True
+4111902,PR,Jaguapitã,20,20,True,True
+4112108,PR,Jandaia do Sul,20,30,False,True
+4112306,PR,Japira,20,40,False,False
+4112405,PR,Japurá,20,30,False,True
+4112603,PR,Jardim Olinda,20,20,True,True
+4112702,PR,Jataizinho,20,20,True,True
+4112751,PR,Jesuítas,20,40,False,False
+4112801,PR,Joaquim Távora,20,30,False,True
+4112900,PR,Jundiaí do Sul,20,30,False,True
+4113007,PR,Jussara,20,30,False,True
+4113106,PR,Kaloré,20,30,False,True
+4113403,PR,Leópolis,20,20,True,True
+4113429,PR,Lidianópolis,20,30,False,True
+4113502,PR,Loanda,20,20,True,True
+4113601,PR,Lobato,20,20,True,True
+4113700,PR,Londrina,20,20,True,True
+4113759,PR,Lunardelli,20,40,False,False
+4113809,PR,Lupionópolis,20,20,True,True
+4114104,PR,Mandaguaçu,20,20,True,True
+4114203,PR,Mandaguari,20,20,True,True
+4114708,PR,Maria Helena,20,30,False,True
+4114807,PR,Marialva,20,20,True,True
+4114906,PR,Marilândia do Sul,20,30,False,True
+4115002,PR,Marilena,20,20,True,True
+4115101,PR,Mariluz,20,40,False,False
+4115200,PR,Maringá,20,20,True,True
+4115507,PR,Marumbi,20,30,False,True
+4115705,PR,Matinhos,20,20,True,True
+4115903,PR,Mirador,20,20,True,True
+4116000,PR,Miraselva,20,30,False,True
+4116109,PR,Moreira Sales,20,40,False,False
+4116208,PR,Morretes,20,20,True,True
+4116307,PR,Munhoz de Melo,20,20,True,True
+4116406,PR,Nossa Senhora das Graças,20,20,True,True
+4116505,PR,Nova Aliança do Ivaí,20,20,True,True
+4116604,PR,Nova América da Colina,20,20,True,True
+4116703,PR,Nova Aurora,20,40,False,False
+4116802,PR,Nova Cantu,20,40,False,False
+4116901,PR,Nova Esperança,20,30,False,True
+4117008,PR,Nova Fátima,20,20,True,True
+4117107,PR,Nova Londrina,20,20,True,True
+4117206,PR,Nova Olímpia,20,30,False,True
+4117214,PR,Nova Santa Bárbara,20,30,False,True
+4117271,PR,Nova Tebas,20,40,False,False
+4117297,PR,Novo Itacolomi,20,30,False,True
+4117305,PR,Ortigueira,20,40,False,False
+4117404,PR,Ourizona,20,30,False,True
+4117503,PR,Paiçandu,20,30,False,True
+4117909,PR,Palotina,20,40,False,False
+4118006,PR,Paraíso do Norte,20,30,False,True
+4118105,PR,Paranacity,20,20,True,True
+4118204,PR,Paranaguá,20,20,True,True
+4118303,PR,Paranapoema,20,20,True,True
+4118402,PR,Paranavaí,20,20,True,True
+4118451,PR,Pato Bragado,20,40,False,False
+4118857,PR,Perobal,20,40,False,False
+4118907,PR,Pérola,20,40,False,False
+4119202,PR,Pinhalão,20,40,False,False
+4119657,PR,Pitangueiras,20,20,True,True
+4119707,PR,Planaltina do Paraná,20,20,True,True
+4119954,PR,Pontal do Paraná,20,20,True,True
+4120002,PR,Porecatu,20,20,True,True
+4120200,PR,Porto Rico,20,20,True,True
+4120333,PR,Prado Ferreira,20,20,True,True
+4120408,PR,Presidente Castelo Branco,20,30,False,True
+4120507,PR,Primeiro de Maio,20,20,True,True
+4120655,PR,Quarto Centenário,20,40,False,False
+4120705,PR,Quatiguá,20,30,False,True
+4121000,PR,Querência do Norte,20,20,True,True
+4121109,PR,Quinta do Sol,20,30,False,True
+4121307,PR,Rancho Alegre,20,20,True,True
+4121802,PR,Ribeirão Claro,20,20,True,True
+4121901,PR,Ribeirão do Pinhal,20,30,False,True
+4122107,PR,Rio Bom,20,20,True,True
+4122404,PR,Rolândia,20,20,True,True
+4122602,PR,Rondon,20,30,False,True
+4122651,PR,Rosário do Ivaí,20,40,False,False
+4122701,PR,Sabáudia,20,20,True,True
+4122909,PR,Salto do Itararé,20,30,False,True
+4123105,PR,Santa Amélia,20,20,True,True
+4123204,PR,Santa Cecília do Pavão,20,30,False,True
+4123303,PR,Santa Cruz de Monte Castelo,20,20,True,True
+4123402,PR,Santa Fé,20,20,True,True
+4123600,PR,Santa Inês,20,20,True,True
+4123709,PR,Santa Isabel do Ivaí,20,20,True,True
+4123907,PR,Santa Mariana,20,20,True,True
+4123956,PR,Santa Mônica,20,20,True,True
+4124004,PR,Santana do Itararé,20,30,False,True
+4124103,PR,Santo Antônio da Platina,20,20,True,True
+4124202,PR,Santo Antônio do Caiuá,20,20,True,True
+4124301,PR,Santo Antônio do Paraíso,20,30,False,True
+4124509,PR,Santo Inácio,20,20,True,True
+4124608,PR,São Carlos do Ivaí,20,20,True,True
+4124707,PR,São Jerônimo da Serra,20,30,False,True
+4124905,PR,São João do Caiuá,20,20,True,True
+4125001,PR,São João do Ivaí,20,30,False,True
+4125308,PR,São Jorge do Ivaí,20,30,False,True
+4125357,PR,São Jorge do Patrocínio,20,30,False,True
+4125407,PR,São José da Boa Vista,20,40,False,False
+4125555,PR,São Manoel do Paraná,20,30,False,True
+4125803,PR,São Pedro do Ivaí,20,30,False,True
+4125902,PR,São Pedro do Paraná,20,20,True,True
+4126009,PR,São Sebastião da Amoreira,20,30,False,True
+4126108,PR,São Tomé,20,30,False,True
+4126207,PR,Sapopema,20,40,False,False
+4126256,PR,Sarandi,20,30,False,True
+4126306,PR,Sengés,20,40,False,False
+4126405,PR,Sertaneja,20,20,True,True
+4126504,PR,Sertanópolis,20,20,True,True
+4126603,PR,Siqueira Campos,20,40,False,False
+4126678,PR,Tamarana,20,40,False,False
+4126702,PR,Tamboara,20,20,True,True
+4126801,PR,Tapejara,20,40,False,False
+4126900,PR,Tapira,20,20,True,True
+4127205,PR,Terra Boa,20,30,False,True
+4127304,PR,Terra Rica,20,20,True,True
+4127403,PR,Terra Roxa,20,40,False,False
+4127601,PR,Tijucas do Sul,20,40,False,False
+4127809,PR,Tomazina,20,30,False,True
+4127882,PR,Tunas do Paraná,20,40,False,False
+4127908,PR,Tuneiras do Oeste,20,40,False,False
+4128005,PR,Ubiratã,20,40,False,False
+4128104,PR,Umuarama,20,40,False,False
+4128302,PR,Uniflor,20,20,True,True
+4128401,PR,Uraí,20,20,True,True
+4128625,PR,Alto Paraíso,20,30,False,True
+4128807,PR,Xambrê,20,40,False,False
+4200606,SC,Águas Mornas,20,30,False,True
+4200903,SC,Angelina,20,40,False,False
+4201208,SC,Antônio Carlos,20,20,True,True
+4201257,SC,Apiúna,20,20,True,True
+4201307,SC,Araquari,20,20,True,True
+4201505,SC,Armazém,20,40,False,False
+4201703,SC,Ascurra,20,20,True,True
+4202008,SC,Balneário Camboriú,20,20,True,True
+4202057,SC,Balneário Barra do Sul,20,20,True,True
+4202107,SC,Barra Velha,20,20,True,True
+4202206,SC,Benedito Novo,20,20,True,True
+4202305,SC,Biguaçu,20,20,True,True
+4202404,SC,Blumenau,20,20,True,True
+4202453,SC,Bombinhas,20,20,True,True
+4202701,SC,Botuverá,20,20,True,True
+4202909,SC,Brusque,20,20,True,True
+4203204,SC,Camboriú,20,20,True,True
+4203303,SC,Campo Alegre,20,40,False,False
+4203709,SC,Canelinha,20,20,True,True
+4204509,SC,Corupá,20,20,True,True
+4205100,SC,Dona Emma,20,40,False,False
+4205159,SC,Doutor Pedrinho,20,40,False,False
+4205407,SC,Florianópolis,20,30,False,True
+4205704,SC,Garopaba,20,20,True,True
+4205803,SC,Garuva,20,20,True,True
+4205902,SC,Gaspar,20,20,True,True
+4206009,SC,Governador Celso Ramos,20,20,True,True
+4206306,SC,Guabiruba,20,20,True,True
+4206504,SC,Guaramirim,20,20,True,True
+4206900,SC,Ibirama,20,20,True,True
+4207106,SC,Ilhota,20,20,True,True
+4207205,SC,Imaruí,20,30,False,True
+4207304,SC,Imbituba,20,20,True,True
+4207502,SC,Indaial,20,20,True,True
+4208203,SC,Itajaí,20,20,True,True
+4208302,SC,Itapema,20,20,True,True
+4208450,SC,Itapoá,20,20,True,True
+4208906,SC,Jaraguá do Sul,20,20,True,True
+4209102,SC,Joinville,20,20,True,True
+4209151,SC,José Boiteux,20,30,False,True
+4209805,SC,Leoberto Leal,20,40,False,False
+4209904,SC,Lontras,20,30,False,True
+4210001,SC,Luiz Alves,20,20,True,True
+4210209,SC,Major Gercino,20,20,True,True
+4210605,SC,Massaranduba,20,20,True,True
+4211306,SC,Navegantes,20,20,True,True
+4211504,SC,Nova Trento,20,20,True,True
+4211900,SC,Palhoça,20,20,True,True
+4212254,SC,Passo de Torres,20,40,False,False
+4212304,SC,Paulo Lopes,20,20,True,True
+4212502,SC,Penha,20,20,True,True
+4212650,SC,Pescaria Brava,20,40,False,False
+4212809,SC,Balneário Piçarras,20,20,True,True
+4213203,SC,Pomerode,20,20,True,True
+4213500,SC,Porto Belo,20,20,True,True
+4213807,SC,Praia Grande,20,30,False,True
+4214003,SC,Presidente Getúlio,20,30,False,True
+4214102,SC,Presidente Nereu,20,30,False,True
+4214706,SC,Rio dos Cedros,20,30,False,True
+4215109,SC,Rodeio,20,20,True,True
+4215653,SC,Santa Rosa do Sul,20,40,False,False
+4215703,SC,Santo Amaro da Imperatriz,20,20,True,True
+4215802,SC,São Bento do Sul,20,40,False,False
+4215901,SC,São Bonifácio,20,40,False,False
+4216206,SC,São Francisco do Sul,20,20,True,True
+4216305,SC,São João Batista,20,20,True,True
+4216354,SC,São João do Itaperiú,20,20,True,True
+4216404,SC,São João do Sul,20,30,False,True
+4216602,SC,São José,20,20,True,True
+4217105,SC,São Martinho,20,40,False,False
+4217253,SC,São Pedro de Alcântara,20,20,True,True
+4217402,SC,Schroeder,20,20,True,True
+4218004,SC,Tijucas,20,20,True,True
+4218202,SC,Timbó,20,20,True,True
+4219200,SC,Vidal Ramos,20,40,False,False
+4219358,SC,Vitor Meireles,20,30,False,True
+4219408,SC,Witmarsum,20,40,False,False
+4300604,RS,Alvorada,20,30,False,True
+4300851,RS,Arambaré,20,40,False,False
+4300877,RS,Araricá,20,20,True,True
+4301057,RS,Arroio do Sal,20,20,True,True
+4301107,RS,Arroio dos Ratos,20,40,False,False
+4301636,RS,Balneário Pinhal,20,30,False,True
+4301909,RS,Barra do Ribeiro,20,30,False,True
+4302352,RS,Bom Princípio,20,30,False,True
+4302709,RS,Butiá,20,40,False,False
+4303103,RS,Cachoeirinha,20,30,False,True
+4303905,RS,Campo Bom,20,20,True,True
+4304606,RS,Canoas,20,30,False,True
+4304630,RS,Capão da Canoa,20,20,True,True
+4304671,RS,Capivari do Sul,20,30,False,True
+4304689,RS,Capela de Santana,20,30,False,True
+4304713,RS,Caraá,20,30,False,True
+4305355,RS,Charqueadas,20,30,False,True
+4305454,RS,Cidreira,20,30,False,True
+4306551,RS,Dom Pedro de Alcântara,20,30,False,True
+4306767,RS,Eldorado do Sul,20,30,False,True
+4307609,RS,Estância Velha,20,30,False,True
+4307708,RS,Esteio,20,30,False,True
+4308102,RS,Feliz,20,30,False,True
+4308805,RS,General Câmara,20,40,False,False
+4309050,RS,Glorinha,20,30,False,True
+4309209,RS,Gravataí,20,30,False,True
+4309308,RS,Guaíba,20,30,False,True
+4309555,RS,Harmonia,20,40,False,False
+4310108,RS,Igrejinha,20,30,False,True
+4310330,RS,Imbé,20,30,False,True
+4310652,RS,Itati,20,30,False,True
+4310801,RS,Ivoti,20,40,False,False
+4311627,RS,Lindolfo Collor,20,30,False,True
+4311734,RS,Mampituba,20,30,False,True
+4311775,RS,Maquiné,20,20,True,True
+4311981,RS,Mariana Pimentel,20,40,False,False
+4312401,RS,Montenegro,20,40,False,False
+4312443,RS,Morrinhos do Sul,20,30,False,True
+4312500,RS,Mostardas,20,30,False,True
+4313060,RS,Nova Hartz,20,20,True,True
+4313375,RS,Nova Santa Rita,20,30,False,True
+4313409,RS,Novo Hamburgo,20,20,True,True
+4313508,RS,Osório,20,30,False,True
+4313656,RS,Palmares do Sul,20,30,False,True
+4314035,RS,Pareci Novo,20,40,False,False
+4314050,RS,Parobé,20,20,True,True
+4314803,RS,Portão,20,30,False,True
+4314902,RS,Porto Alegre,20,30,False,True
+4315149,RS,Presidente Lucena,20,30,False,True
+4315750,RS,Riozinho,20,40,False,False
+4316006,RS,Rolante,20,20,True,True
+4317608,RS,Santo Antônio da Patrulha,20,30,False,True
+4318408,RS,São Jerônimo,20,40,False,False
+4318481,RS,São José do Hortêncio,20,30,False,True
+4318705,RS,São Leopoldo,20,20,True,True
+4319505,RS,São Sebastião do Caí,20,30,False,True
+4319901,RS,Sapiranga,20,20,True,True
+4320008,RS,Sapucaia do Sul,20,30,False,True
+4320354,RS,Sentinela do Sul,20,40,False,False
+4320552,RS,Sertão Santana,20,40,False,False
+4321105,RS,Tapes,20,30,False,True
+4321204,RS,Taquara,20,20,True,True
+4321352,RS,Tavares,20,40,False,False
+4321436,RS,Terra de Areia,20,20,True,True
+4321501,RS,Torres,20,30,False,True
+4321600,RS,Tramandaí,20,30,False,True
+4321667,RS,Três Cachoeiras,20,20,True,True
+4321709,RS,Três Coroas,20,30,False,True
+4321832,RS,Três Forquilhas,20,30,False,True
+4322004,RS,Triunfo,20,30,False,True
+4322533,RS,Vale do Sol,20,40,False,False
+4323002,RS,Viamão,20,30,False,True
+4323804,RS,Xangri-Lá,20,20,True,True
+5000203,MS,Água Clara,20,20,True,True
+5000252,MS,Alcinópolis,20,20,True,True
+5000609,MS,Amambai,20,30,False,True
+5000708,MS,Anastácio,20,20,True,True
+5000807,MS,Anaurilândia,20,20,True,True
+5000856,MS,Angélica,20,20,True,True
+5000906,MS,Antônio João,20,20,True,True
+5001003,MS,Aparecida do Taboado,20,20,True,True
+5001102,MS,Aquidauana,20,20,True,True
+5001243,MS,Aral Moreira,20,20,True,True
+5001508,MS,Bandeirantes,20,20,True,True
+5001904,MS,Bataguassu,20,20,True,True
+5002001,MS,Batayporã,20,20,True,True
+5002100,MS,Bela Vista,20,20,True,True
+5002159,MS,Bodoquena,20,20,True,True
+5002209,MS,Bonito,20,20,True,True
+5002308,MS,Brasilândia,20,20,True,True
+5002407,MS,Caarapó,20,20,True,True
+5002605,MS,Camapuã,20,20,True,True
+5002704,MS,Campo Grande,20,20,True,True
+5002803,MS,Caracol,20,20,True,True
+5002902,MS,Cassilândia,20,20,True,True
+5002951,MS,Chapadão do Sul,20,20,True,True
+5003108,MS,Corguinho,20,20,True,True
+5003157,MS,Coronel Sapucaia,20,30,False,True
+5003207,MS,Corumbá,20,20,True,True
+5003256,MS,Costa Rica,20,20,True,True
+5003306,MS,Coxim,20,20,True,True
+5003454,MS,Deodápolis,20,20,True,True
+5003488,MS,Dois Irmãos do Buriti,20,20,True,True
+5003504,MS,Douradina,20,20,True,True
+5003702,MS,Dourados,20,20,True,True
+5003751,MS,Eldorado,20,40,False,False
+5003801,MS,Fátima do Sul,20,20,True,True
+5003900,MS,Figueirão,20,20,True,True
+5004007,MS,Glória de Dourados,20,20,True,True
+5004106,MS,Guia Lopes da Laguna,20,20,True,True
+5004304,MS,Iguatemi,20,30,False,True
+5004403,MS,Inocência,20,20,True,True
+5004502,MS,Itaporã,20,20,True,True
+5004601,MS,Itaquiraí,20,30,False,True
+5004700,MS,Ivinhema,20,20,True,True
+5004809,MS,Japorã,20,30,False,True
+5004908,MS,Jaraguari,20,20,True,True
+5005004,MS,Jardim,20,20,True,True
+5005103,MS,Jateí,20,20,True,True
+5005152,MS,Jutí,20,20,True,True
+5005202,MS,Ladário,20,20,True,True
+5005251,MS,Laguna Carapã,20,20,True,True
+5005400,MS,Maracaju,20,20,True,True
+5005608,MS,Miranda,20,20,True,True
+5005681,MS,Mundo Novo,20,40,False,False
+5005707,MS,Naviraí,20,20,True,True
+5005806,MS,Nioaque,20,20,True,True
+5006002,MS,Nova Alvorada do Sul,20,20,True,True
+5006200,MS,Nova Andradina,20,20,True,True
+5006259,MS,Novo Horizonte do Sul,20,20,True,True
+5006275,MS,Paraíso das Águas,20,20,True,True
+5006309,MS,Paranaíba,20,20,True,True
+5006358,MS,Paranhos,20,30,False,True
+5006408,MS,Pedro Gomes,20,20,True,True
+5006606,MS,Ponta Porã,20,20,True,True
+5006903,MS,Porto Murtinho,20,20,True,True
+5007109,MS,Ribas do Rio Pardo,20,20,True,True
+5007208,MS,Rio Brilhante,20,20,True,True
+5007307,MS,Rio Negro,20,20,True,True
+5007406,MS,Rio Verde de Mato Grosso,20,20,True,True
+5007505,MS,Rochedo,20,20,True,True
+5007554,MS,Santa Rita do Pardo,20,20,True,True
+5007695,MS,São Gabriel do Oeste,20,20,True,True
+5007703,MS,Sete Quedas,20,30,False,True
+5007802,MS,Selvíria,20,20,True,True
+5007901,MS,Sidrolândia,20,20,True,True
+5007935,MS,Sonora,20,20,True,True
+5007950,MS,Tacuru,20,30,False,True
+5007976,MS,Taquarussu,20,20,True,True
+5008008,MS,Terenos,20,20,True,True
+5008305,MS,Três Lagoas,20,20,True,True
+5008404,MS,Vicentina,20,20,True,True
+5100102,MT,Acorizal,20,20,True,True
+5100201,MT,Água Boa,20,20,True,True
+5100250,MT,Alta Floresta,20,20,True,True
+5100300,MT,Alto Araguaia,20,20,True,True
+5100359,MT,Alto Boa Vista,20,20,True,True
+5100409,MT,Alto Garças,20,20,True,True
+5100508,MT,Alto Paraguai,20,20,True,True
+5100607,MT,Alto Taquari,20,20,True,True
+5100805,MT,Apiacás,20,20,True,True
+5101001,MT,Araguaiana,20,20,True,True
+5101209,MT,Araguainha,20,20,True,True
+5101258,MT,Araputanga,20,20,True,True
+5101308,MT,Arenápolis,20,20,True,True
+5101407,MT,Aripuanã,20,20,True,True
+5101605,MT,Barão de Melgaço,20,20,True,True
+5101704,MT,Barra do Bugres,20,20,True,True
+5101803,MT,Barra do Garças,20,20,True,True
+5101837,MT,Boa Esperança do Norte,20,20,True,True
+5101852,MT,Bom Jesus do Araguaia,20,20,True,True
+5101902,MT,Brasnorte,20,20,True,True
+5102504,MT,Cáceres,20,20,True,True
+5102603,MT,Campinápolis,20,20,True,True
+5102637,MT,Campo Novo do Parecis,20,20,True,True
+5102678,MT,Campo Verde,20,20,True,True
+5102686,MT,Campos de Júlio,20,20,True,True
+5102694,MT,Canabrava do Norte,20,20,True,True
+5102702,MT,Canarana,20,20,True,True
+5102793,MT,Carlinda,20,20,True,True
+5102850,MT,Castanheira,20,20,True,True
+5103007,MT,Chapada dos Guimarães,20,20,True,True
+5103056,MT,Cláudia,20,20,True,True
+5103106,MT,Cocalinho,20,20,True,True
+5103205,MT,Colíder,20,20,True,True
+5103254,MT,Colniza,20,20,True,True
+5103304,MT,Comodoro,20,20,True,True
+5103353,MT,Confresa,20,20,True,True
+5103361,MT,Conquista D'Oeste,20,20,True,True
+5103379,MT,Cotriguaçu,20,20,True,True
+5103403,MT,Cuiabá,20,20,True,True
+5103437,MT,Curvelândia,20,20,True,True
+5103452,MT,Denise,20,20,True,True
+5103502,MT,Diamantino,20,20,True,True
+5103601,MT,Dom Aquino,20,20,True,True
+5103700,MT,Feliz Natal,20,20,True,True
+5103809,MT,Figueirópolis D'Oeste,20,20,True,True
+5103858,MT,Gaúcha do Norte,20,20,True,True
+5103908,MT,General Carneiro,20,20,True,True
+5103957,MT,Glória D'Oeste,20,20,True,True
+5104104,MT,Guarantã do Norte,20,20,True,True
+5104203,MT,Guiratinga,20,20,True,True
+5104500,MT,Indiavaí,20,20,True,True
+5104526,MT,Ipiranga do Norte,20,20,True,True
+5104542,MT,Itanhangá,20,20,True,True
+5104559,MT,Itaúba,20,20,True,True
+5104609,MT,Itiquira,20,20,True,True
+5104807,MT,Jaciara,20,20,True,True
+5104906,MT,Jangada,20,20,True,True
+5105002,MT,Jauru,20,20,True,True
+5105101,MT,Juara,20,20,True,True
+5105150,MT,Juína,20,20,True,True
+5105176,MT,Juruena,20,20,True,True
+5105200,MT,Juscimeira,20,20,True,True
+5105234,MT,Lambari D'Oeste,20,20,True,True
+5105259,MT,Lucas do Rio Verde,20,20,True,True
+5105309,MT,Luciara,20,20,True,True
+5105507,MT,Vila Bela da Santíssima Trindade,20,20,True,True
+5105580,MT,Marcelândia,20,20,True,True
+5105606,MT,Matupá,20,20,True,True
+5105622,MT,Mirassol D'Oeste,20,20,True,True
+5105903,MT,Nobres,20,20,True,True
+5106000,MT,Nortelândia,20,20,True,True
+5106109,MT,Nossa Senhora do Livramento,20,20,True,True
+5106158,MT,Nova Bandeirantes,20,20,True,True
+5106174,MT,Nova Nazaré,20,20,True,True
+5106182,MT,Nova Lacerda,20,20,True,True
+5106190,MT,Nova Santa Helena,20,20,True,True
+5106208,MT,Nova Brasilândia,20,20,True,True
+5106216,MT,Nova Canaã do Norte,20,20,True,True
+5106224,MT,Nova Mutum,20,20,True,True
+5106232,MT,Nova Olímpia,20,20,True,True
+5106240,MT,Nova Ubiratã,20,20,True,True
+5106257,MT,Nova Xavantina,20,20,True,True
+5106265,MT,Novo Mundo,20,20,True,True
+5106273,MT,Novo Horizonte do Norte,20,20,True,True
+5106281,MT,Novo São Joaquim,20,20,True,True
+5106299,MT,Paranaita,20,20,True,True
+5106307,MT,Paranatinga,20,20,True,True
+5106315,MT,Novo Santo Antônio,20,20,True,True
+5106372,MT,Pedra Preta,20,20,True,True
+5106422,MT,Peixoto de Azevedo,20,20,True,True
+5106455,MT,Planalto da Serra,20,20,True,True
+5106505,MT,Poconé,20,20,True,True
+5106653,MT,Pontal do Araguaia,20,20,True,True
+5106703,MT,Ponte Branca,20,20,True,True
+5106752,MT,Pontes e Lacerda,20,20,True,True
+5106778,MT,Porto Alegre do Norte,20,20,True,True
+5106802,MT,Porto dos Gaúchos,20,20,True,True
+5106828,MT,Porto Esperidião,20,20,True,True
+5106851,MT,Porto Estrela,20,20,True,True
+5107008,MT,Poxoréu,20,20,True,True
+5107040,MT,Primavera do Leste,20,20,True,True
+5107065,MT,Querência,20,20,True,True
+5107107,MT,São José dos Quatro Marcos,20,20,True,True
+5107156,MT,Reserva do Cabaçal,20,20,True,True
+5107180,MT,Ribeirão Cascalheira,20,20,True,True
+5107198,MT,Ribeirãozinho,20,20,True,True
+5107206,MT,Rio Branco,20,20,True,True
+5107248,MT,Santa Carmem,20,20,True,True
+5107263,MT,Santo Afonso,20,20,True,True
+5107297,MT,São José do Povo,20,20,True,True
+5107305,MT,São José do Rio Claro,20,20,True,True
+5107354,MT,São José do Xingu,20,20,True,True
+5107404,MT,São Pedro da Cipa,20,20,True,True
+5107578,MT,Rondolândia,20,20,True,True
+5107602,MT,Rondonópolis,20,20,True,True
+5107701,MT,Rosário Oeste,20,20,True,True
+5107743,MT,Santa Cruz do Xingu,20,20,True,True
+5107750,MT,Salto do Céu,20,20,True,True
+5107768,MT,Santa Rita do Trivelato,20,20,True,True
+5107776,MT,Santa Terezinha,20,20,True,True
+5107792,MT,Santo Antônio do Leste,20,20,True,True
+5107800,MT,Santo Antônio do Leverger,20,20,True,True
+5107859,MT,São Félix do Araguaia,20,20,True,True
+5107875,MT,Sapezal,20,20,True,True
+5107883,MT,Serra Nova Dourada,20,20,True,True
+5107909,MT,Sinop,20,20,True,True
+5107925,MT,Sorriso,20,20,True,True
+5107941,MT,Tabaporã,20,20,True,True
+5107958,MT,Tangará da Serra,20,20,True,True
+5108006,MT,Tapurah,20,20,True,True
+5108055,MT,Terra Nova do Norte,20,20,True,True
+5108105,MT,Tesouro,20,20,True,True
+5108204,MT,Torixoréu,20,20,True,True
+5108303,MT,União do Sul,20,20,True,True
+5108352,MT,Vale de São Domingos,20,20,True,True
+5108402,MT,Várzea Grande,20,20,True,True
+5108501,MT,Vera,20,20,True,True
+5108600,MT,Vila Rica,20,20,True,True
+5108808,MT,Nova Guarita,20,20,True,True
+5108857,MT,Nova Marilândia,20,20,True,True
+5108907,MT,Nova Maringá,20,20,True,True
+5108956,MT,Nova Monte Verde,20,20,True,True
+5200050,GO,Abadia de Goiás,20,20,True,True
+5200100,GO,Abadiânia,20,20,True,True
+5200134,GO,Acreúna,20,20,True,True
+5200159,GO,Adelândia,20,20,True,True
+5200175,GO,Água Fria de Goiás,20,20,True,True
+5200209,GO,Água Limpa,20,20,True,True
+5200258,GO,Águas Lindas de Goiás,20,20,True,True
+5200308,GO,Alexânia,20,20,True,True
+5200506,GO,Aloândia,20,20,True,True
+5200555,GO,Alto Horizonte,20,20,True,True
+5200605,GO,Alto Paraíso de Goiás,20,20,True,True
+5200803,GO,Alvorada do Norte,20,20,True,True
+5200829,GO,Amaralina,20,20,True,True
+5200852,GO,Americano do Brasil,20,20,True,True
+5200902,GO,Amorinópolis,20,20,True,True
+5201108,GO,Anápolis,20,20,True,True
+5201207,GO,Anhangüera,20,20,True,True
+5201306,GO,Anicuns,20,20,True,True
+5201405,GO,Aparecida de Goiânia,20,20,True,True
+5201454,GO,Aparecida do Rio Doce,20,20,True,True
+5201504,GO,Aporé,20,20,True,True
+5201603,GO,Araçu,20,20,True,True
+5201702,GO,Aragarças,20,20,True,True
+5201801,GO,Aragoiania,20,20,True,True
+5202155,GO,Araguapaz,20,20,True,True
+5202353,GO,Arenópolis,20,20,True,True
+5202502,GO,Aruanã,20,20,True,True
+5202601,GO,Aurilândia,20,20,True,True
+5202809,GO,Avelinópolis,20,20,True,True
+5203104,GO,Baliza,20,20,True,True
+5203203,GO,Barro Alto,20,20,True,True
+5203302,GO,Bela Vista de Goiás,20,20,True,True
+5203401,GO,Bom Jardim de Goiás,20,20,True,True
+5203500,GO,Bom Jesus de Goiás,20,20,True,True
+5203559,GO,Bonfinópolis,20,20,True,True
+5203575,GO,Bonópolis,20,20,True,True
+5203609,GO,Brazabrantes,20,20,True,True
+5203807,GO,Britânia,20,20,True,True
+5203906,GO,Buriti Alegre,20,20,True,True
+5203939,GO,Buriti de Goiás,20,20,True,True
+5203962,GO,Buritinópolis,20,20,True,True
+5204003,GO,Cabeceiras,20,20,True,True
+5204102,GO,Cachoeira Alta,20,20,True,True
+5204201,GO,Cachoeira de Goiás,20,20,True,True
+5204250,GO,Cachoeira Dourada,20,20,True,True
+5204300,GO,Caçu,20,20,True,True
+5204409,GO,Caiapônia,20,20,True,True
+5204508,GO,Caldas Novas,20,20,True,True
+5204557,GO,Caldazinha,20,20,True,True
+5204607,GO,Campestre de Goiás,20,20,True,True
+5204656,GO,Campinaçu,20,20,True,True
+5204706,GO,Campinorte,20,20,True,True
+5204805,GO,Campo Alegre de Goiás,20,20,True,True
+5204854,GO,Campo Limpo de Goiás,20,20,True,True
+5204904,GO,Campos Belos,20,20,True,True
+5204953,GO,Campos Verdes,20,20,True,True
+5205000,GO,Carmo do Rio Verde,20,20,True,True
+5205059,GO,Castelândia,20,20,True,True
+5205109,GO,Catalão,20,20,True,True
+5205208,GO,Caturaí,20,20,True,True
+5205307,GO,Cavalcante,20,20,True,True
+5205406,GO,Ceres,20,20,True,True
+5205455,GO,Cezarina,20,20,True,True
+5205471,GO,Chapadão do Céu,20,20,True,True
+5205497,GO,Cidade Ocidental,20,20,True,True
+5205513,GO,Cocalzinho de Goiás,20,20,True,True
+5205521,GO,Colinas do Sul,20,20,True,True
+5205703,GO,Córrego do Ouro,20,20,True,True
+5205802,GO,Corumbá de Goiás,20,20,True,True
+5205901,GO,Corumbaíba,20,20,True,True
+5206206,GO,Cristalina,20,20,True,True
+5206305,GO,Cristianópolis,20,20,True,True
+5206404,GO,Crixás,20,20,True,True
+5206503,GO,Cromínia,20,20,True,True
+5206602,GO,Cumari,20,20,True,True
+5206701,GO,Damianópolis,20,20,True,True
+5206800,GO,Damolândia,20,20,True,True
+5206909,GO,Davinópolis,20,20,True,True
+5207105,GO,Diorama,20,20,True,True
+5207253,GO,Doverlândia,20,20,True,True
+5207352,GO,Edealina,20,20,True,True
+5207402,GO,Edéia,20,20,True,True
+5207501,GO,Estrela do Norte,20,20,True,True
+5207535,GO,Faina,20,20,True,True
+5207600,GO,Fazenda Nova,20,20,True,True
+5207808,GO,Firminópolis,20,20,True,True
+5207907,GO,Flores de Goiás,20,20,True,True
+5208004,GO,Formosa,20,20,True,True
+5208103,GO,Formoso,20,20,True,True
+5208152,GO,Gameleira de Goiás,20,20,True,True
+5208301,GO,Divinópolis de Goiás,20,20,True,True
+5208400,GO,Goianápolis,20,20,True,True
+5208509,GO,Goiandira,20,20,True,True
+5208608,GO,Goianésia,20,20,True,True
+5208707,GO,Goiânia,20,20,True,True
+5208806,GO,Goianira,20,20,True,True
+5208905,GO,Goiás,20,20,True,True
+5209101,GO,Goiatuba,20,20,True,True
+5209150,GO,Gouvelândia,20,20,True,True
+5209200,GO,Guapó,20,20,True,True
+5209291,GO,Guaraíta,20,20,True,True
+5209408,GO,Guarani de Goiás,20,20,True,True
+5209457,GO,Guarinos,20,20,True,True
+5209606,GO,Heitoraí,20,20,True,True
+5209705,GO,Hidrolândia,20,20,True,True
+5209804,GO,Hidrolina,20,20,True,True
+5209903,GO,Iaciara,20,20,True,True
+5209937,GO,Inaciolândia,20,20,True,True
+5209952,GO,Indiara,20,20,True,True
+5210000,GO,Inhumas,20,20,True,True
+5210109,GO,Ipameri,20,20,True,True
+5210158,GO,Ipiranga de Goiás,20,20,True,True
+5210208,GO,Iporá,20,20,True,True
+5210307,GO,Israelândia,20,20,True,True
+5210406,GO,Itaberaí,20,20,True,True
+5210562,GO,Itaguari,20,20,True,True
+5210604,GO,Itaguaru,20,20,True,True
+5210802,GO,Itajá,20,20,True,True
+5210901,GO,Itapaci,20,20,True,True
+5211008,GO,Itapirapuã,20,20,True,True
+5211206,GO,Itapuranga,20,20,True,True
+5211305,GO,Itarumã,20,20,True,True
+5211404,GO,Itauçu,20,20,True,True
+5211503,GO,Itumbiara,20,20,True,True
+5211602,GO,Ivolândia,20,20,True,True
+5211701,GO,Jandaia,20,20,True,True
+5211800,GO,Jaraguá,20,20,True,True
+5211909,GO,Jataí,20,20,True,True
+5212006,GO,Jaupaci,20,20,True,True
+5212055,GO,Jesúpolis,20,20,True,True
+5212105,GO,Joviânia,20,20,True,True
+5212204,GO,Jussara,20,20,True,True
+5212253,GO,Lagoa Santa,20,20,True,True
+5212303,GO,Leopoldo de Bulhões,20,20,True,True
+5212501,GO,Luziânia,20,20,True,True
+5212600,GO,Mairipotaba,20,20,True,True
+5212709,GO,Mambaí,20,20,True,True
+5212808,GO,Mara Rosa,20,20,True,True
+5212907,GO,Marzagão,20,20,True,True
+5212956,GO,Matrinchã,20,20,True,True
+5213004,GO,Maurilândia,20,20,True,True
+5213053,GO,Mimoso de Goiás,20,20,True,True
+5213087,GO,Minaçu,20,20,True,True
+5213103,GO,Mineiros,20,20,True,True
+5213400,GO,Moiporá,20,20,True,True
+5213509,GO,Monte Alegre de Goiás,20,20,True,True
+5213707,GO,Montes Claros de Goiás,20,20,True,True
+5213756,GO,Montividiu,20,20,True,True
+5213772,GO,Montividiu do Norte,20,20,True,True
+5213806,GO,Morrinhos,20,20,True,True
+5213855,GO,Morro Agudo de Goiás,20,20,True,True
+5213905,GO,Mossâmedes,20,20,True,True
+5214002,GO,Mozarlândia,20,20,True,True
+5214051,GO,Mundo Novo,20,20,True,True
+5214101,GO,Mutunópolis,20,20,True,True
+5214408,GO,Nazário,20,20,True,True
+5214507,GO,Nerópolis,20,20,True,True
+5214606,GO,Niquelândia,20,20,True,True
+5214705,GO,Nova América,20,20,True,True
+5214804,GO,Nova Aurora,20,20,True,True
+5214838,GO,Nova Crixás,20,20,True,True
+5214861,GO,Nova Glória,20,20,True,True
+5214879,GO,Nova Iguaçu de Goiás,20,20,True,True
+5214903,GO,Nova Roma,20,20,True,True
+5215009,GO,Nova Veneza,20,20,True,True
+5215207,GO,Novo Brasil,20,20,True,True
+5215231,GO,Novo Gama,20,20,True,True
+5215256,GO,Novo Planalto,20,20,True,True
+5215306,GO,Orizona,20,20,True,True
+5215405,GO,Ouro Verde de Goiás,20,20,True,True
+5215504,GO,Ouvidor,20,20,True,True
+5215603,GO,Padre Bernardo,20,20,True,True
+5215652,GO,Palestina de Goiás,20,20,True,True
+5215702,GO,Palmeiras de Goiás,20,20,True,True
+5215801,GO,Palmelo,20,20,True,True
+5215900,GO,Palminópolis,20,20,True,True
+5216007,GO,Panamá,20,20,True,True
+5216304,GO,Paranaiguara,20,20,True,True
+5216403,GO,Paraúna,20,20,True,True
+5216452,GO,Perolândia,20,20,True,True
+5216809,GO,Petrolina de Goiás,20,20,True,True
+5216908,GO,Pilar de Goiás,20,20,True,True
+5217104,GO,Piracanjuba,20,20,True,True
+5217203,GO,Piranhas,20,20,True,True
+5217302,GO,Pirenópolis,20,20,True,True
+5217401,GO,Pires do Rio,20,20,True,True
+5217609,GO,Planaltina,20,20,True,True
+5217708,GO,Pontalina,20,20,True,True
+5218003,GO,Porangatu,20,20,True,True
+5218052,GO,Porteirão,20,20,True,True
+5218102,GO,Portelândia,20,20,True,True
+5218300,GO,Posse,20,20,True,True
+5218391,GO,Professor Jamil,20,20,True,True
+5218508,GO,Quirinópolis,20,20,True,True
+5218607,GO,Rialma,20,20,True,True
+5218706,GO,Rianápolis,20,20,True,True
+5218789,GO,Rio Quente,20,20,True,True
+5218805,GO,Rio Verde,20,20,True,True
+5218904,GO,Rubiataba,20,20,True,True
+5219001,GO,Sanclerlândia,20,20,True,True
+5219100,GO,Santa Bárbara de Goiás,20,20,True,True
+5219209,GO,Santa Cruz de Goiás,20,20,True,True
+5219258,GO,Santa Fé de Goiás,20,20,True,True
+5219308,GO,Santa Helena de Goiás,20,20,True,True
+5219357,GO,Santa Isabel,20,20,True,True
+5219407,GO,Santa Rita do Araguaia,20,20,True,True
+5219456,GO,Santa Rita do Novo Destino,20,20,True,True
+5219506,GO,Santa Rosa de Goiás,20,20,True,True
+5219605,GO,Santa Tereza de Goiás,20,20,True,True
+5219704,GO,Santa Terezinha de Goiás,20,20,True,True
+5219712,GO,Santo Antônio da Barra,20,20,True,True
+5219738,GO,Santo Antônio de Goiás,20,20,True,True
+5219753,GO,Santo Antônio do Descoberto,20,20,True,True
+5219803,GO,São Domingos,20,20,True,True
+5219902,GO,São Francisco de Goiás,20,20,True,True
+5220009,GO,São João D'Aliança,20,20,True,True
+5220058,GO,São João da Paraúna,20,20,True,True
+5220108,GO,São Luís de Montes Belos,20,20,True,True
+5220157,GO,São Luiz do Norte,20,20,True,True
+5220207,GO,São Miguel do Araguaia,20,20,True,True
+5220264,GO,São Miguel do Passa Quatro,20,20,True,True
+5220280,GO,São Patrício,20,20,True,True
+5220405,GO,São Simão,20,20,True,True
+5220454,GO,Senador Canedo,20,20,True,True
+5220504,GO,Serranópolis,20,20,True,True
+5220603,GO,Silvânia,20,20,True,True
+5220686,GO,Simolândia,20,20,True,True
+5220702,GO,Sítio D'Abadia,20,20,True,True
+5221007,GO,Taquaral de Goiás,20,20,True,True
+5221080,GO,Teresina de Goiás,20,20,True,True
+5221197,GO,Terezópolis de Goiás,20,20,True,True
+5221304,GO,Três Ranchos,20,20,True,True
+5221403,GO,Trindade,20,20,True,True
+5221452,GO,Trombas,20,20,True,True
+5221502,GO,Turvânia,20,20,True,True
+5221551,GO,Turvelândia,20,20,True,True
+5221577,GO,Uirapuru,20,20,True,True
+5221601,GO,Uruaçu,20,20,True,True
+5221700,GO,Uruana,20,20,True,True
+5221809,GO,Urutaí,20,20,True,True
+5221858,GO,Valparaíso de Goiás,20,20,True,True
+5221908,GO,Varjão,20,20,True,True
+5222005,GO,Vianópolis,20,20,True,True
+5222054,GO,Vicentinópolis,20,20,True,True
+5222203,GO,Vila Boa,20,20,True,True
+5222302,GO,Vila Propício,20,20,True,True
+5300108,DF,Brasília,20,20,True,True

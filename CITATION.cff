@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MacaubaSAF-Opt: bi-objective optimisation of SAF-HEFA supply chains from macaúba on degraded pastures in Brazil"
+version: 0.6.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/biochainplatform/macauba-saf-opt"
+authors:
+  - family-names: Ribeiro
+    given-names: Tainara Mendes
+    affiliation: Federal University of Lavras
+  - family-names: Khalid
+    given-names: Halima
+    affiliation: Federal University of Lavras
+  - family-names: Infante Cuan
+    given-names: Jorge Eduardo
+    affiliation: Federal University of Lavras
+  - family-names: Palacios
+    given-names: Reynaldo
+    affiliation: Federal University of ABC
+  - family-names: Ensinas
+    given-names: Adriano Viana
+    affiliation: Federal University of Lavras
+    orcid: "https://orcid.org/0000-0002-8354-4948"
