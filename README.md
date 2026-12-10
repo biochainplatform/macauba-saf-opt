@@ -8,6 +8,8 @@ This repository accompanies the manuscript:
 
 > Ribeiro TM, Khalid H, Infante Cuan JE, Palacios R, Ensinas AV. *Multi-objective optimisation of sustainable aviation fuel from macaúba pulp oil on degraded pastures in Brazil.* Submitted to Energy Conversion and Management (2026).
 
+Project page: https://biochainplatform.github.io/macauba-saf-opt/
+
 A Portuguese version of this README is in [README.pt-BR.md](README.pt-BR.md).
 
 ## What the model decides

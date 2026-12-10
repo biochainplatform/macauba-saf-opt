@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacaubaSAF-Opt · BioChain Platform</title>
+<meta name="description" content="Open-source bi-objective optimisation of SAF-HEFA supply chains from macaúba grown on degraded pastures in Brazil.">
+<style>
+  :root { --ink:#1d2327; --muted:#5b6670; --line:#e3e7ea; --accent:#2e7d4f; --accent2:#3b6fb6; --bg:#fbfcfb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#16352a; color:#fff; padding:56px 20px 44px; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header .kicker { font-size:13px; letter-spacing:.08em; text-transform:uppercase; opacity:.75; margin:0 0 10px; }
+  header h1 { font-size:clamp(28px,4.5vw,42px); line-height:1.15; margin:0 0 14px; font-weight:700; }
+  header p.lead { font-size:18px; max-width:720px; margin:0 0 24px; opacity:.92; }
+  .btns a { display:inline-block; margin:0 10px 10px 0; padding:10px 18px; border-radius:6px; text-decoration:none; font-weight:600; font-size:15px; }
+  .btn1 { background:#fff; color:#16352a; }
+  .btn2 { border:1px solid rgba(255,255,255,.5); color:#fff; }
+  section { padding:44px 0; border-bottom:1px solid var(--line); }
+  h2 { font-size:24px; margin:0 0 16px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-top:8px; }
+  .stat { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px; }
+  .stat b { display:block; font-size:28px; color:var(--accent); line-height:1.1; }
+  .stat span { color:var(--muted); font-size:14px; }
+  figure { margin:24px 0 0; background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px; }
+  figure img { width:100%; height:auto; display:block; }
+  figcaption { color:var(--muted); font-size:14px; margin-top:10px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:760px) { .two { grid-template-columns:1fr; } }
+  ul.dec li { margin-bottom:6px; }
+  pre { background:#1d2327; color:#e8ecef; padding:16px; border-radius:8px; overflow-x:auto; font-size:14px; line-height:1.5; }
+  code { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .cite { background:#fff; border-left:4px solid var(--accent); padding:14px 18px; border-radius:4px; }
+  footer { padding:28px 0 48px; color:var(--muted); font-size:14px; }
+  a { color:var(--accent2); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">BioChain Platform · Federal University of Lavras</p>
+    <h1>MacaubaSAF-Opt</h1>
+    <p class="lead">Open-source bi-objective optimisation of sustainable aviation fuel (HEFA) supply chains from macaúba palm grown on degraded pastures in Brazil: maximum net present value versus minimum life-cycle emissions.</p>
+    <div class="btns">
+      <a class="btn1" href="https://github.com/biochainplatform/macauba-saf-opt">Code on GitHub</a>
+      <a class="btn2" href="https://github.com/biochainplatform/macauba-saf-opt/archive/refs/heads/main.zip">Download (.zip)</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>What it answers</h2>
+    <p>Where should Brazil plant macaúba, refine its oil and deliver the fuel, if half of the 2050 jet fuel demand is to come from macaúba grown on degraded pasture? MacaubaSAF-Opt is a mixed-integer linear programme (Pyomo + HiGHS) that decides:</p>
+    <ul class="dec">
+      <li>which of 215 apt microregions to plant, and on which pasture degradation class;</li>
+      <li>where to place extraction mills and HEFA refineries (existing refineries or greenfield sites) and at what scale;</li>
+      <li>which hydrogen route (grey, blue or green) and process heat source to use;</li>
+      <li>how to ship oil and SAF by road to 44 airports.</li>
+    </ul>
+    <p>The Pareto front between NPV and 30-year chain emissions, including the carbon recovered in soil and biomass, is built with the augmented ε-constraint method.</p>
+  </section>
+
+  <section>
+    <h2>Main results (base case)</h2>
+    <div class="stats">
+      <div class="stat"><b>24.1 Mha</b><span>apt degraded pasture outside the Legal Amazon and protected areas</span></div>
+      <div class="stat"><b>5.2 Mha</b><span>of macaúba supply 6.19 Mt/yr of SAF, 50% of 2050 demand</span></div>
+      <div class="stat"><b>US$ 26.5–29.9 bn</b><span>NPV across the Pareto front (IRR 16–17%)</span></div>
+      <div class="stat"><b>−28.6 to −41.1</b><span>g CO₂e/MJ SAF carbon intensity, carbon stock gains included</span></div>
+    </div>
+    <figure>
+      <img src="img/map.png" alt="Maps of the optimal chain at maximum NPV and at minimum emissions">
+      <figcaption>Optimal chain layouts at (a) maximum NPV, with grey hydrogen, and (b) minimum emissions, with green hydrogen and two inland greenfield refineries. Grey circles: apt degraded pasture; green: area converted to macaúba; lines: pulp oil flows; squares: HEFA refineries; triangles: airports.</figcaption>
+    </figure>
+    <div class="two">
+      <figure>
+        <img src="img/pareto.png" alt="Pareto front between NPV and 30-year emissions">
+        <figcaption>The trade-off is driven by the hydrogen route: moving from grey to green hydrogen costs about US$ 25 per tonne of CO₂e avoided.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/land.png" alt="Apt degraded pasture after each filter">
+        <figcaption>Degraded pasture left after each exclusion and aptitude filter (MapBiomas 2025, protected areas, slope, soil and the official climatic risk zoning for macaúba).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Run it</h2>
+<pre><code>git clone https://github.com/biochainplatform/macauba-saf-opt
+cd macauba-saf-opt
+pip install -r requirements.txt
+
+# Pareto front of the paper (11 points)
+PYTHONPATH=src python -m macauba_saf.run --points 11 --out results/base
+
+# change any parameter without editing the YAML
+PYTHONPATH=src python -m macauba_saf.run --set prices.saf_usd_t=2600 --out results/saf2600
+
+# sensitivity analysis and paper figures
+PYTHONPATH=src python tools/sensitivity.py
+python tools/paper_figures.py</code></pre>
+    <p>Every parameter is listed in <code>config/parameters.yaml</code> with its unit, source and status (sourced, derived or assumed), so you can replace assumptions with your own data and rerun the front.</p>
+  </section>
+
+  <section>
+    <h2>How to cite</h2>
+    <div class="cite">Ribeiro TM, Khalid H, Infante Cuan JE, Palacios R, Ensinas AV. Multi-objective optimisation of sustainable aviation fuel from macaúba pulp oil on degraded pastures in Brazil. Submitted to <i>Energy Conversion and Management</i>, 2026.</div>
+    <p>Software citation metadata: <a href="https://github.com/biochainplatform/macauba-saf-opt/blob/main/CITATION.cff">CITATION.cff</a>.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Federal University of Lavras (UFLA) and Federal University of ABC (UFABC). Supported by FAPEMIG (APQ-02805-24), CAPES and CNPq (405602/2023-5, 442025/2023-8, 313613/2023-0). Code released under the MIT licence; third-party data keep their original licences.</p>
+  <p>Contact: Adriano Viana Ensinas · <a href="mailto:adriano.ensinas@ufla.br">adriano.ensinas@ufla.br</a></p>
+</footer>
+</body>
+</html>
