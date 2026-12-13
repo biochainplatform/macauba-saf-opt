@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
+abstract: "Open-source tool and data accompanying the manuscript: From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain (Ribeiro and Ensinas, 2026)."
 title: "MacaubaSAF-Opt: bi-objective optimisation of SAF-HEFA supply chains from macaúba on degraded pastures in Brazil"
 version: 1.1.0
 date-released: 2026-12-13
@@ -17,14 +18,3 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25070876
     description: Concept DOI (all versions)
-preferred-citation:
-  type: article
-  title: "From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain"
-  journal: "Biofuels, Bioproducts and Biorefining"
-  status: submitted
-  year: 2026
-  authors:
-    - family-names: Ribeiro
-      given-names: Tainara Mendes
-    - family-names: Ensinas
-      given-names: Adriano Viana

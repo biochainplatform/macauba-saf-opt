@@ -6,7 +6,7 @@ The model is a mixed-integer linear programme (MILP) written in [Pyomo](https://
 
 This repository accompanies the manuscript:
 
-> Ribeiro TM, Ensinas AV. *From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain.* Submitted to Biofuels, Bioproducts and Biorefining (2026).
+> Ribeiro TM, Ensinas AV. *From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain.* Manuscript, 2026.
 
 Archived release: https://doi.org/10.5281/zenodo.25070876 (all versions).
 

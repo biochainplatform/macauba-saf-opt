@@ -1,4 +1,4 @@
-"""Build the Supporting Information workbook (Data S1, Tables S1-S6) of the Biofpr article.
+"""Build the Supporting Information workbook (Data S1, Tables S1-S6) of the article.
 
 Usage: python tools/build_supporting_information.py [output.xlsx]
 Requires pandas, openpyxl and PyYAML.
@@ -118,7 +118,7 @@ em=pd.DataFrame({'Stage':['Agriculture','Hydrogen','Transport','Extraction mills
  'Max NPV (Mt CO2e)':[sol['max_npv']['emissions_Mt'][k] for k in ['E_ag','E_h2','E_transport','E_mill','E_hefa_el','E_heat','E_stock']],
  'Min emissions (Mt CO2e)':[sol['min_ghg']['emissions_Mt'][k] for k in ['E_ag','E_h2','E_transport','E_mill','E_hefa_el','E_heat','E_stock']]})
 readme=pd.DataFrame({'Item':['Article','Authors','Contents','S1','S2','S3','S4','S5','S6','Source','Licence'],
- 'Description':["From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain (Biofuels, Bioproducts and Biorefining, submitted)",
+ 'Description':["From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain (Ribeiro and Ensinas, manuscript, 2026)",
  'Tainara Mendes Ribeiro, Adriano Viana Ensinas (Federal University of Lavras)','Data S1: supporting tables',
  'Table S1. Model parameters with unit, source and status (sourced, derived, assumed)',
  'Table S2. The 11 Pareto-optimal points (AUGMECON), base case',
