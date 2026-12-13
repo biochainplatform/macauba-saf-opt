@@ -2,6 +2,8 @@
 
 Ferramenta aberta em Python para otimizar, com dois objetivos (**maximizar o VPL** e **minimizar as emissões de CO₂e da cadeia**), a produção de SAF pela rota HEFA a partir de óleo de polpa de macaúba cultivada em pastagens degradadas no Brasil.
 
+Acompanha o artigo: Ribeiro TM, Ensinas AV. *From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain.* Submetido à Biofuels, Bioproducts and Biorefining (2026). Versão arquivada: https://doi.org/10.5281/zenodo.25070876.
+
 Modelo MILP em **Pyomo**, resolvido com **HiGHS** (solver aberto). A fronteira de Pareto é gerada pelo **ε-restrito aumentado (AUGMECON)**.
 
 ## Instalação

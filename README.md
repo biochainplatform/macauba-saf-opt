@@ -6,7 +6,9 @@ The model is a mixed-integer linear programme (MILP) written in [Pyomo](https://
 
 This repository accompanies the manuscript:
 
-> Ribeiro TM, Khalid H, Infante Cuan JE, Palacios R, Ensinas AV. *Multi-objective optimisation of sustainable aviation fuel from macaúba pulp oil on degraded pastures in Brazil.* Submitted to Energy Conversion and Management (2026).
+> Ribeiro TM, Ensinas AV. *From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain.* Submitted to Biofuels, Bioproducts and Biorefining (2026).
+
+Archived release: https://doi.org/10.5281/zenodo.25070876 (all versions).
 
 Project page: https://biochainplatform.github.io/macauba-saf-opt/
 
@@ -76,6 +78,8 @@ tools/
   build_regions_aptidao.py         applies Legal Amazon, protected-area, Indigenous-land, slope, soil, stoniness and ZARC filters
   sensitivity.py                   sensitivity analysis of the paper
   paper_figures.py                 reproduces Figs. 1-4 of the paper into figures/
+  build_supporting_information.py  writes paper/Supporting_Information_S1.xlsx (Tables S1-S6) from config/ and results/
+paper/                   Supporting Information of the article (Data S1)
 tests/test_model.py      checks the MILP against the rebuilt yearly cash flow
 ```
 
@@ -88,7 +92,7 @@ tests/test_model.py      checks the MILP against the rebuilt yearly cash flow
 - slope up to gently rolling, apt soils and stoniness from the IBGE 1:250,000 pedology map;
 - municipalities apt for rain-fed *A. aculeata* in the official climatic risk zoning (ZARC, Portaria SPA/MAPA nº 2/2024), at ≤ 20% risk. Use `--zarc data/raw/zarc_macauba_aptos_risco30.csv` for ≤ 30% or `--zarc none` to switch it off.
 
-The result is 24.1 Mha in 215 microregions.
+The result is 24.1 Mha of apt degraded pasture at municipality level; the 215 microregions with at least 10,000 ha (23.7 Mha) form the model input.
 
 ## Limitations
 
@@ -98,7 +102,7 @@ The result is 24.1 Mha in 215 microregions.
 
 ## How to cite
 
-See [CITATION.cff](CITATION.cff). Please cite the paper once published.
+See [CITATION.cff](CITATION.cff). Software: Ribeiro TM, Ensinas AV. MacaubaSAF-Opt (v1.1.0). Zenodo, 2026, https://doi.org/10.5281/zenodo.25070876. Please cite the paper once published.
 
 ## Funding
 

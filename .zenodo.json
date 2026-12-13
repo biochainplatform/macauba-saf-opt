@@ -1,20 +1,40 @@
 {
   "upload_type": "software",
   "title": "MacaubaSAF-Opt: bi-objective optimisation of SAF-HEFA supply chains from macaúba on degraded pastures in Brazil",
-  "description": "<p>Open-source Python tool (Pyomo + HiGHS) that designs the macaúba (<i>Acrocomia aculeata</i>) to sustainable aviation fuel (SAF) chain on degraded pastures in Brazil: where to plant, where to place oil mills and HEFA refineries, which hydrogen route and heat source to use, and how to supply jet fuel demand at airports. Net present value and life-cycle greenhouse gas emissions are traded off with the augmented ε-constraint method (AUGMECON). Includes input data, scripts and results that reproduce all figures and tables of the article “Multi-objective optimisation of sustainable aviation fuel from macaúba pulp oil on degraded pastures in Brazil” (Ribeiro et al., submitted to Energy Conversion and Management).</p>",
+  "description": "<p>Open-source Python tool (Pyomo + HiGHS) that designs the macaúba (<i>Acrocomia aculeata</i>) to sustainable aviation fuel (SAF) chain on degraded pastures in Brazil: where to plant, where to place oil mills and HEFA refineries, which hydrogen route and heat source to use, and how to supply jet fuel demand at airports. Net present value and life-cycle greenhouse gas emissions are traded off with the augmented ε-constraint method (AUGMECON). Includes input data, scripts, results and the Supporting Information (Data S1, Tables S1–S6) that reproduce all figures and tables of the article “From degraded pasture to jet fuel: a profit–climate design of Brazil's macaúba SAF supply chain” (Ribeiro and Ensinas, submitted to Biofuels, Bioproducts and Biorefining).</p><p>Version 1.1.0: metadata and citation updated for the Biofpr submission (authors T.M. Ribeiro and A.V. Ensinas); Supporting Information workbook and its build script added. Model, data and results are unchanged from v1.0.0.</p>",
   "creators": [
-    {"name": "Ribeiro, Tainara Mendes", "affiliation": "Federal University of Lavras"},
-    {"name": "Khalid, Halima", "affiliation": "Federal University of Lavras"},
-    {"name": "Infante Cuan, Jorge Eduardo", "affiliation": "Federal University of Lavras"},
-    {"name": "Palacios, Reynaldo", "affiliation": "Federal University of ABC"},
-    {"name": "Ensinas, Adriano Viana", "affiliation": "Federal University of Lavras", "orcid": "0000-0002-8354-4948"}
+    {
+      "name": "Ribeiro, Tainara Mendes",
+      "affiliation": "Federal University of Lavras"
+    },
+    {
+      "name": "Ensinas, Adriano Viana",
+      "affiliation": "Federal University of Lavras",
+      "orcid": "0000-0002-8354-4948"
+    }
   ],
   "license": "MIT",
   "access_right": "open",
-  "keywords": ["sustainable aviation fuel", "macaúba", "Acrocomia aculeata", "HEFA", "degraded pasture", "supply chain optimisation", "multi-objective optimisation", "Brazil"],
+  "keywords": [
+    "sustainable aviation fuel",
+    "macaúba",
+    "Acrocomia aculeata",
+    "HEFA",
+    "degraded pasture",
+    "supply chain optimisation",
+    "multi-objective optimisation",
+    "Brazil",
+    "green hydrogen",
+    "Pareto front"
+  ],
   "related_identifiers": [
-    {"identifier": "https://github.com/biochainplatform/macauba-saf-opt", "relation": "isSupplementTo", "scheme": "url"}
+    {
+      "identifier": "https://github.com/biochainplatform/macauba-saf-opt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ],
   "notes": "Funding: FAPEMIG (APQ-02805-24), CAPES, and CNPq (405602/2023-5, 442025/2023-8, 313613/2023-0).",
-  "language": "eng"
+  "language": "eng",
+  "version": "1.1.0"
 }
